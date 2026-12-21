@@ -1,0 +1,501 @@
+Employee_ID,Job_Class,Gender,Race_Ethnicity,Age,Disability_Self_ID,Hire_Date,Years_of_Service,Employment_Status,Hours_Per_Week,Location,Union_CBA,Compensation_2026,Compensation_2025,Ownership_Pct,Officer,Family_of_5pct_Owner,HCE,Key_Employee,HCI_105h,Excludable_105h,HCE_125,Eligible,Plan_Option,Coverage_Tier,Total_Premium_$,Employer_Premium_$,Employee_Premium_$,Employer_HSA_$,FSA_Election_$,Enrolled,Cafeteria_NonTaxable_$
+E0001,Supervisor,Male,Black or African American,53,Y,2024-09-09,2.31,Full-time,40,Main Hospital,N,80890,76400,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0002,Hourly Operations,Female,White,31,N,2026-11-26,0.1,Full-time,42,Main Hospital,N,33570,32220,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0003,Professional/Technical,Male,Black or African American,29,N,2016-01-01,11,Full-time,40,Outpatient Center,N,127510,122710,0,N,N,N,N,Y,N,N,Y,PPO,Employee + Child(ren),18180,11272,6908,0,0,Y,11272
+E0004,Hourly Operations,Female,Two or More Races,35,N,2018-03-19,8.79,Full-time,37.5,Outpatient Center,N,35230,34370,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,600,Y,19076
+E0005,Administrative,Male,Black or African American,27,N,2023-06-25,3.52,Full-time,40,Admin Campus,N,69290,66390,0,N,Y,Y,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0006,Professional/Technical,Male,White,47,N,2011-09-05,15.32,Full-time,40,Outpatient Center,N,83010,80810,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,600,Y,8478
+E0007,Professional/Technical,Male,White,37,N,2021-02-19,5.86,Full-time,40,Outpatient Center,N,116320,113100,0,N,N,N,N,Y,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0008,Administrative,Female,Asian,54,N,2017-06-17,9.54,Full-time,40,Admin Campus,N,55390,52340,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,1200,Y,19676
+E0009,Supervisor,Male,White,44,N,2025-09-05,1.32,Full-time,40,Outpatient Center,N,91910,88660,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0010,Hourly Operations,Female,Black or African American,45,N,2024-11-19,2.11,Full-time,42,Main Hospital,N,36030,34380,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0011,Hourly Operations,Female,Hispanic or Latino,51,N,2025-11-12,1.13,Full-time,37.5,Outpatient Center,N,38000,37190,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Spouse,20700,12834,7866,0,2750,Y,15584
+E0012,Professional/Technical,Female,White,27,Y,2017-12-31,9,Full-time,42,Admin Campus,N,132670,128850,0,N,N,N,N,Y,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0013,Professional/Technical,Male,White,51,N,2013-06-28,13.51,Full-time,37.5,Admin Campus,N,100360,97000,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0014,Professional/Technical,Female,White,24,N,2024-12-30,2,Full-time,42,Outpatient Center,N,111590,105940,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0015,Hourly Operations,Female,Black or African American,18,N,2026-12-13,0.05,Full-time,37.5,Main Hospital,N,38690,36720,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0016,Supervisor,Female,Black or African American,35,N,2024-12-06,2.07,Full-time,42,Admin Campus,N,44160,41980,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,1200,Y,19676
+E0017,Administrative,Female,White,38,N,2026-09-26,0.26,Full-time,42,Main Hospital,N,48060,45570,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0018,Professional/Technical,Male,White,44,N,2026-04-15,0.71,Full-time,42,Main Hospital,N,79440,77070,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0019,Hourly Operations,Female,Black or African American,38,N,2022-05-06,4.65,Part-time,21,Admin Campus,N,18440,17840,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0020,Professional/Technical,Male,White,39,N,2005-12-31,21,Full-time,40,Main Hospital,N,132850,126120,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,1200,N,1200
+E0021,Professional/Technical,Female,White,42,N,2010-07-07,16.48,Full-time,37.5,Admin Campus,N,97530,94180,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0022,Hourly Operations,Male,Hispanic or Latino,40,N,2025-09-10,1.31,Full-time,42,Main Hospital,N,33280,32220,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0023,Senior Management,Male,White,63,N,2020-04-19,6.7,Full-time,40,Outpatient Center,N,274610,269040,1.5,Y,N,Y,Y,Y,N,Y,Y,PPO,Employee + Spouse,20700,12834,7866,0,0,Y,12834
+E0024,Administrative,Female,White,30,N,2014-12-31,12,Full-time,42,Main Hospital,N,56860,54530,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,2750,Y,10628
+E0025,Hourly Operations,Male,White,18,N,2026-12-13,0.05,Full-time,37.5,Outpatient Center,N,34740,33560,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0026,Senior Management,Male,White,54,N,2022-04-29,4.67,Full-time,40,Outpatient Center,N,162890,157470,1.5,Y,N,N,Y,Y,N,Y,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0027,Professional/Technical,Male,White,26,N,2024-02-19,2.86,Full-time,42,Main Hospital,N,117320,112230,0,N,N,N,N,Y,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0028,Administrative,Male,Hispanic or Latino,41,N,2022-12-08,4.06,Full-time,40,Outpatient Center,N,40210,38670,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0029,Administrative,Female,White,43,N,2023-08-22,3.36,Full-time,42,Main Hospital,N,62760,60560,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,2750,Y,21226
+E0030,Senior Management,Male,Black or African American,47,N,2025-02-08,1.89,Full-time,40,Outpatient Center,N,223130,217260,0,Y,N,Y,N,Y,Y,Y,Y,,,0,0,0,0,2000,N,2000
+E0031,Professional/Technical,Male,White,40,N,2024-06-10,2.56,Full-time,37.5,Outpatient Center,N,90640,86570,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0032,Professional/Technical,Male,White,33,N,2026-05-15,0.63,Full-time,42,Main Hospital,N,121590,118840,0,N,N,N,N,Y,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0033,Supervisor,Female,Black or African American,23,Y,2024-05-21,2.61,Full-time,42,Main Hospital,N,69850,67090,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0034,Administrative,Male,White,45,Y,2010-12-08,16.06,Full-time,40,Outpatient Center,N,43720,42570,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0035,Supervisor,Male,Hispanic or Latino,24,N,2020-12-31,6,Full-time,40,Admin Campus,N,66890,63650,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0036,Administrative,Female,White,44,Y,2021-05-06,5.65,Full-time,40,Main Hospital,N,47880,45360,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0037,Professional/Technical,Male,White,34,N,2022-11-12,4.13,Full-time,40,Outpatient Center,N,101050,96990,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0038,Professional/Technical,Female,White,40,N,2011-08-21,15.36,Full-time,40,Admin Campus,N,103920,101020,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0039,Professional/Technical,Female,Two or More Races,49,N,2009-07-21,17.45,Full-time,40,Admin Campus,N,96750,94550,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0040,Hourly Operations,Female,Black or African American,40,N,2024-08-30,2.34,Full-time,40,Outpatient Center,N,36940,35180,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0041,Hourly Operations,Female,White,40,N,2011-10-31,15.17,Full-time,37.5,Admin Campus,N,43660,41510,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0042,Professional/Technical,Male,White,39,N,2023-09-19,3.28,Full-time,40,Outpatient Center,N,102660,97080,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0043,Professional/Technical,Male,White,36,N,2024-11-03,2.16,Full-time,40,Main Hospital,N,119180,114850,0,N,N,N,N,Y,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0044,Hourly Operations,Female,White,70,N,2023-02-02,3.91,Full-time,40,Outpatient Center,N,37990,36760,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0045,Hourly Operations,Female,White,37,N,2021-08-04,5.41,Part-time,23,Main Hospital,N,26120,24700,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0046,Supervisor,Female,Hispanic or Latino,42,N,2002-12-31,24,Full-time,40,Outpatient Center,N,102910,99550,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0047,Supervisor,Female,White,47,N,2025-08-09,1.39,Full-time,42,Main Hospital,N,80920,78380,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0048,Administrative,Female,White,28,N,2016-12-31,10,Full-time,37.5,Outpatient Center,N,43460,41080,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0049,Professional/Technical,Male,Asian,38,N,2023-02-17,3.87,Full-time,42,Admin Campus,N,105250,99570,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0050,Supervisor,Female,White,42,Y,2021-06-20,5.53,Full-time,40,Main Hospital,N,79360,75820,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0051,Hourly Operations,Female,White,29,N,2016-12-27,10.01,Full-time,40,Admin Campus,N,47820,46860,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0052,Hourly Operations,Female,White,28,N,2022-12-06,4.07,Full-time,42,Admin Campus,N,40770,39500,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0053,Hourly Operations,Female,Black or African American,39,N,2025-04-21,1.69,Full-time,42,Admin Campus,N,40880,38680,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0054,Hourly Operations,Male,Black or African American,30,N,2025-11-05,1.15,Full-time,37.5,Admin Campus,N,28550,26950,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,2000,N,2000
+E0055,Professional/Technical,Female,Hispanic or Latino,28,N,2024-01-23,2.94,Full-time,40,Outpatient Center,N,149620,146520,0,N,N,N,N,Y,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0056,Hourly Operations,Female,White,41,N,2024-04-08,2.73,Full-time,37.5,Main Hospital,N,46660,45640,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0057,Professional/Technical,Male,Asian,50,N,2024-09-23,2.27,Full-time,40,Main Hospital,N,110890,104850,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0058,Hourly Operations,Male,Black or African American,38,N,2023-05-10,3.64,Part-time,23,Admin Campus,N,21700,20730,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0059,Hourly Operations,Female,White,40,N,2026-12-02,0.08,Full-time,40,Outpatient Center,N,51940,49570,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,600,Y,8478
+E0060,Professional/Technical,Female,Hispanic or Latino,32,N,2021-05-28,5.59,Full-time,37.5,Outpatient Center,N,111970,105780,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0061,Administrative,Male,Black or African American,44,N,2026-03-08,0.82,Full-time,37.5,Main Hospital,N,37140,35610,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0062,Professional/Technical,Female,Hispanic or Latino,44,N,2023-01-25,3.93,Full-time,40,Main Hospital,N,107300,101230,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0063,Supervisor,Male,White,32,N,2020-11-23,6.1,Full-time,40,Admin Campus,N,64020,62470,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0064,Professional/Technical,Female,White,48,N,2019-01-23,7.94,Full-time,37.5,Admin Campus,N,111090,105620,0,N,N,N,N,N,N,N,Y,PPO,Employee + Child(ren),18180,11272,6908,0,0,Y,11272
+E0065,Senior Management,Male,White,56,N,1997-05-23,29.61,Full-time,40,Admin Campus,N,193370,187470,0,Y,N,Y,N,Y,N,Y,Y,,,0,0,0,0,2750,N,2750
+E0066,Hourly Operations,Female,White,57,N,2022-08-12,4.39,Full-time,42,Outpatient Center,N,30000,28500,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0067,Professional/Technical,Female,White,30,N,2020-10-24,6.18,Full-time,37.5,Main Hospital,N,112580,107700,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0068,Senior Management,Female,White,43,N,2021-09-18,5.28,Full-time,42,Admin Campus,N,146810,139710,0,Y,N,N,N,Y,N,Y,Y,PPO,Employee + Child(ren),18180,11272,6908,0,1200,Y,12472
+E0069,Hourly Operations,Male,White,38,Y,2026-10-17,0.21,Full-time,40,Admin Campus,N,34290,32450,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0070,Supervisor,Female,White,54,N,2002-12-28,24.01,Full-time,40,Main Hospital,N,68440,65830,0,N,N,N,N,N,N,N,Y,PPO,Employee + Spouse,20700,12834,7866,0,0,Y,12834
+E0071,Professional/Technical,Female,Black or African American,37,N,2016-10-12,10.22,Full-time,40,Outpatient Center,N,97600,95640,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,600,Y,8478
+E0072,Hourly Operations,Female,Black or African American,51,N,2025-10-31,1.17,Full-time,40,Admin Campus,N,42660,41640,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0073,Professional/Technical,Female,White,53,N,2025-07-15,1.46,Full-time,42,Outpatient Center,N,87670,83130,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Child(ren),18180,11272,6908,0,0,Y,11272
+E0074,Professional/Technical,Female,White,57,N,2026-09-17,0.29,Full-time,37.5,Outpatient Center,N,140300,132850,0,N,N,N,N,Y,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0075,Supervisor,Female,White,26,N,2018-12-31,8,Full-time,37.5,Admin Campus,N,74160,70500,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0076,Senior Management,Male,Two or More Races,56,N,2022-06-12,4.55,Full-time,37.5,Outpatient Center,N,164050,158890,0,Y,N,N,N,Y,N,Y,Y,PPO,Family,29800,18476,11324,0,600,Y,19076
+E0077,Professional/Technical,Female,White,31,N,2022-04-04,4.74,Full-time,40,Admin Campus,N,80380,77150,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0078,Senior Management,Male,White,30,N,2018-11-10,8.14,Full-time,42,Main Hospital,N,194270,184740,0,Y,N,Y,N,Y,N,Y,Y,PPO,Employee + Spouse,20700,12834,7866,0,600,Y,13434
+E0079,Professional/Technical,Male,White,42,N,2020-06-08,6.56,Full-time,40,Main Hospital,N,114400,110740,0,N,N,N,N,Y,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0080,Professional/Technical,Male,White,38,N,2026-02-11,0.88,Full-time,40,Admin Campus,N,101680,97400,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,2000,N,2000
+E0081,Administrative,Male,Hispanic or Latino,39,N,2026-07-01,0.5,Full-time,40,Main Hospital,N,48830,47060,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Child(ren),18180,11272,6908,0,0,Y,11272
+E0082,Hourly Operations,Female,Hispanic or Latino,42,N,2023-10-06,3.24,Seasonal,25,Admin Campus,N,22760,21840,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0083,Administrative,Male,Asian,58,Y,2026-06-24,0.52,Full-time,40,Admin Campus,N,51710,49150,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0084,Professional/Technical,Female,White,32,N,2023-11-02,3.16,Full-time,40,Admin Campus,N,119260,115580,0,N,N,N,N,Y,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0085,Hourly Operations,Male,Hispanic or Latino,37,N,2019-05-17,7.62,Full-time,42,Admin Campus,N,40950,38960,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0086,Supervisor,Male,Hispanic or Latino,38,N,2011-01-25,15.93,Full-time,40,Outpatient Center,N,76680,72750,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0087,Professional/Technical,Male,Black or African American,35,N,2025-07-20,1.45,Full-time,37.5,Main Hospital,N,178320,168290,0,N,N,Y,N,Y,Y,Y,Y,PPO,Employee + Spouse,20700,12834,7866,0,3400,Y,16234
+E0088,Professional/Technical,Male,White,32,N,2021-05-22,5.61,Full-time,37.5,Admin Campus,N,84790,81100,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,2750,Y,10628
+E0089,Hourly Operations,Female,Hispanic or Latino,42,N,2026-05-01,0.67,Full-time,37.5,Main Hospital,N,47680,46170,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0090,Professional/Technical,Female,White,45,N,2015-04-17,11.71,Full-time,37.5,Admin Campus,N,107790,103760,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0091,Professional/Technical,Male,White,33,N,2025-08-23,1.36,Full-time,42,Main Hospital,N,127990,125100,0,N,N,N,N,Y,Y,N,Y,,,0,0,0,0,0,N,0
+E0092,Professional/Technical,Male,White,40,Y,2017-06-21,9.53,Full-time,40,Admin Campus,N,92040,87070,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0093,Administrative,Male,Black or African American,45,N,2026-10-12,0.22,Full-time,40,Admin Campus,N,46560,44650,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Child(ren),18180,11272,6908,0,0,Y,11272
+E0094,Supervisor,Male,Black or African American,41,N,2026-10-23,0.19,Full-time,40,Outpatient Center,N,75850,73440,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,1200,N,1200
+E0095,Professional/Technical,Female,White,45,N,2026-05-31,0.59,Full-time,40,Outpatient Center,N,110410,104310,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0096,Administrative,Male,White,30,N,2026-06-15,0.54,Full-time,40,Outpatient Center,N,55480,53760,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,600,Y,19076
+E0097,Administrative,Female,White,38,N,2022-11-14,4.13,Full-time,40,Main Hospital,N,61040,57800,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,2000,Y,9878
+E0098,Professional/Technical,Female,White,22,N,2022-12-31,4,Full-time,40,Outpatient Center,N,142850,135350,0,N,N,N,N,Y,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0099,Senior Management,Male,Hispanic or Latino,51,N,2024-03-13,2.8,Full-time,40,Admin Campus,N,229300,222740,0,Y,N,Y,N,Y,Y,Y,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0100,Professional/Technical,Female,White,25,Y,2026-12-13,0.05,Full-time,37.5,Outpatient Center,N,77310,75060,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0101,Executive,Male,White,42,N,2010-05-15,16.63,Full-time,40,Admin Campus,N,426770,407700,22,Y,N,Y,Y,Y,N,Y,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0102,Administrative,Female,White,43,N,2025-08-07,1.4,Full-time,40,Outpatient Center,N,51440,50080,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,1200,Y,9078
+E0103,Supervisor,Female,White,40,N,2004-12-31,22,Full-time,40,Main Hospital,N,69220,66890,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,2000,N,2000
+E0104,Hourly Operations,Female,Hispanic or Latino,33,N,2025-06-09,1.56,Full-time,42,Outpatient Center,N,44740,42490,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,2000,N,2000
+E0105,Professional/Technical,Male,Two or More Races,25,N,2022-11-25,4.1,Full-time,37.5,Outpatient Center,N,100510,98160,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0106,Professional/Technical,Male,White,45,N,2022-02-11,4.88,Full-time,40,Outpatient Center,N,114570,110660,0,N,N,N,N,Y,N,N,Y,PPO,Family,29800,18476,11324,0,2750,Y,21226
+E0107,Professional/Technical,Male,Asian,44,N,2023-09-21,3.28,Full-time,42,Main Hospital,N,109170,103310,0,N,N,N,N,N,N,N,Y,PPO,Employee + Spouse,20700,12834,7866,0,0,Y,12834
+E0108,Professional/Technical,Female,White,34,N,2024-11-09,2.14,Full-time,40,Main Hospital,N,117560,111340,0,N,N,N,N,Y,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0109,Hourly Operations,Female,Hispanic or Latino,44,N,2022-04-15,4.71,Seasonal,33,Admin Campus,N,32290,30770,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0110,Supervisor,Female,Asian,38,N,2018-08-13,8.38,Full-time,42,Admin Campus,N,81320,78320,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0111,Administrative,Male,White,46,N,2024-11-21,2.11,Full-time,40,Outpatient Center,N,56230,53260,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0112,Hourly Operations,Female,Black or African American,34,N,2019-06-13,7.55,Full-time,40,Admin Campus,N,46750,44330,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0113,Supervisor,Male,White,43,N,2018-12-28,8.01,Full-time,40,Admin Campus,N,79440,77850,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,1200,Y,9078
+E0114,Professional/Technical,Male,White,44,Y,2024-06-16,2.54,Full-time,40,Main Hospital,N,117250,110680,0,N,N,N,N,Y,Y,N,Y,,,0,0,0,0,0,N,0
+E0115,Professional/Technical,Female,White,45,N,2026-04-30,0.67,Full-time,40,Main Hospital,N,125900,120690,0,N,N,N,N,Y,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0116,Supervisor,Female,White,31,N,2018-10-27,8.18,Full-time,42,Main Hospital,N,72120,69060,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0117,Professional/Technical,Female,Two or More Races,46,N,2018-05-29,8.59,Full-time,40,Outpatient Center,N,124010,119800,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,0,N,0
+E0118,Professional/Technical,Male,Black or African American,29,N,2016-01-01,11,Full-time,40,Admin Campus,N,128660,125540,0,N,N,N,N,Y,N,N,Y,PPO,Employee + Child(ren),18180,11272,6908,0,0,Y,11272
+E0119,Professional/Technical,Male,Asian,37,N,2021-02-09,5.89,Full-time,40,Outpatient Center,N,160530,155340,0,N,N,N,N,Y,N,N,Y,PPO,Family,29800,18476,11324,0,1200,Y,19676
+E0120,Supervisor,Male,White,39,N,2022-11-10,4.14,Full-time,40,Admin Campus,N,63240,60540,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0121,Administrative,Female,Black or African American,60,N,2025-01-03,1.99,Full-time,42,Outpatient Center,N,66640,65220,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Child(ren),18180,11272,6908,0,1200,Y,12472
+E0122,Professional/Technical,Female,White,47,N,2024-08-20,2.36,Full-time,42,Admin Campus,N,85170,81410,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,2750,Y,21226
+E0123,Supervisor,Male,Asian,53,N,2025-12-16,1.04,Full-time,40,Main Hospital,N,64210,61970,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,2000,Y,20476
+E0124,Administrative,Female,Hispanic or Latino,34,N,2016-01-31,10.92,Full-time,42,Admin Campus,N,60250,57560,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,600,Y,8478
+E0125,Supervisor,Female,Black or African American,35,N,2024-01-06,2.98,Full-time,40,Outpatient Center,N,66880,64750,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Spouse,20700,12834,7866,0,0,Y,12834
+E0126,Professional/Technical,Male,White,41,N,2018-02-01,8.91,Full-time,42,Main Hospital,N,140840,137670,0,N,N,N,N,Y,N,N,Y,PPO,Employee + Spouse,20700,12834,7866,0,2000,Y,14834
+E0127,Supervisor,Female,Asian,37,N,2016-12-14,10.05,Full-time,40,Admin Campus,N,73260,71580,0,N,N,N,N,N,N,N,Y,PPO,Employee + Spouse,20700,12834,7866,0,600,Y,13434
+E0128,Hourly Operations,Male,White,33,N,2026-08-20,0.36,Full-time,40,Admin Campus,N,39730,37890,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0129,Administrative,Female,White,51,N,2022-03-17,4.79,Full-time,40,Main Hospital,N,66030,63310,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0130,Professional/Technical,Female,White,38,N,2022-05-23,4.61,Full-time,40,Outpatient Center,N,107780,102330,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0131,Hourly Operations,Male,White,44,N,2026-09-15,0.29,Part-time,15,Admin Campus,N,17080,16290,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0132,Administrative,Female,White,39,Y,2010-11-10,16.14,Full-time,40,Main Hospital,N,55180,53930,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0133,Professional/Technical,Male,White,27,N,2022-04-28,4.68,Full-time,40,Outpatient Center,N,97100,93150,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0134,Supervisor,Male,Hispanic or Latino,47,N,2013-02-21,13.86,Full-time,40,Outpatient Center,N,63330,60090,0,N,N,N,N,N,N,N,Y,PPO,Employee + Child(ren),18180,11272,6908,0,0,Y,11272
+E0135,Hourly Operations,Female,Black or African American,18,N,2026-12-13,0.05,Full-time,40,Main Hospital,N,36940,36090,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0136,Hourly Operations,Female,Black or African American,18,N,2026-12-13,0.05,Part-time,19,Admin Campus,N,18330,17590,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0137,Hourly Operations,Female,White,40,N,2025-05-12,1.64,Part-time,22,Outpatient Center,N,26950,26260,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0138,Supervisor,Male,Black or African American,51,N,2022-04-13,4.72,Full-time,37.5,Outpatient Center,N,74750,71170,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0139,Administrative,Female,White,26,N,2018-12-31,8,Full-time,37.5,Outpatient Center,N,77190,74390,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,2750,N,2750
+E0140,Professional/Technical,Male,Asian,25,N,2024-12-09,2.06,Full-time,42,Admin Campus,N,111260,105220,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0141,Professional/Technical,Male,White,48,Y,2024-04-16,2.71,Full-time,40,Main Hospital,N,81170,77050,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,2000,N,2000
+E0142,Professional/Technical,Female,Asian,53,N,2026-02-25,0.85,Full-time,42,Outpatient Center,N,133040,129290,0,N,N,N,N,Y,Y,N,Y,PPO,Family,29800,18476,11324,0,2750,Y,21226
+E0143,Professional/Technical,Male,Hispanic or Latino,51,N,2022-10-05,4.24,Full-time,37.5,Main Hospital,N,144430,138050,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,0,N,0
+E0144,Senior Management,Male,White,47,N,2025-12-10,1.06,Full-time,40,Admin Campus,N,227450,221870,0,Y,N,Y,N,Y,Y,Y,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0145,Professional/Technical,Female,Two or More Races,37,N,2016-11-01,10.16,Full-time,37.5,Main Hospital,N,105190,99920,0,N,N,N,N,N,N,N,Y,PPO,Employee + Spouse,20700,12834,7866,0,0,Y,12834
+E0146,Administrative,Female,Black or African American,35,N,2025-02-12,1.88,Full-time,40,Outpatient Center,N,41870,40010,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,2000,Y,20476
+E0147,Hourly Operations,Female,Black or African American,25,N,2023-05-12,3.64,Full-time,37.5,Outpatient Center,N,39890,38930,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0148,Professional/Technical,Male,White,37,N,2025-09-05,1.32,Full-time,40,Outpatient Center,N,118040,113720,0,N,N,N,N,Y,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,600,Y,8478
+E0149,Professional/Technical,Male,White,52,N,2006-04-23,20.69,Full-time,37.5,Main Hospital,N,100400,95430,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0150,Senior Management,Female,White,54,N,2024-04-23,2.69,Full-time,40,Main Hospital,N,237220,230540,0,N,N,Y,N,Y,Y,Y,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0151,Hourly Operations,Male,Black or African American,57,Y,2023-07-18,3.46,Part-time,26,Main Hospital,N,24990,23900,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0152,Professional/Technical,Male,White,23,N,2021-12-31,5,Full-time,40,Main Hospital,N,120750,117840,0,N,N,N,N,Y,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,2750,Y,10628
+E0153,Professional/Technical,Female,Asian,42,N,2026-05-09,0.65,Full-time,42,Admin Campus,N,78920,77070,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0154,Professional/Technical,Male,White,47,N,2020-06-29,6.51,Full-time,42,Main Hospital,N,119730,113940,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,0,N,0
+E0155,Hourly Operations,Male,Black or African American,18,N,2026-12-13,0.05,Full-time,40,Outpatient Center,N,28880,28100,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0156,Hourly Operations,Female,White,61,N,2024-12-12,2.05,Full-time,42,Main Hospital,N,39650,37930,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Spouse,20700,12834,7866,0,0,Y,12834
+E0157,Professional/Technical,Female,Hispanic or Latino,43,N,2018-10-03,8.24,Full-time,40,Outpatient Center,N,129390,124380,0,N,N,N,N,Y,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0158,Hourly Operations,Female,Hispanic or Latino,19,N,2025-12-31,1,Full-time,40,Main Hospital,N,54250,52010,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Spouse,20700,12834,7866,0,2000,Y,14834
+E0159,Supervisor,Female,Black or African American,50,N,2018-09-29,8.25,Full-time,40,Admin Campus,N,74960,71170,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0160,Supervisor,Male,Black or African American,38,Y,2010-09-02,16.33,Full-time,42,Main Hospital,N,79190,74970,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0161,Professional/Technical,Female,White,42,N,2024-07-04,2.49,Full-time,40,Admin Campus,N,110470,106410,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,2750,Y,21226
+E0162,Professional/Technical,Male,Asian,49,Y,2024-07-05,2.49,Full-time,40,Admin Campus,N,94920,92160,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,600,Y,19076
+E0163,Professional/Technical,Male,White,47,N,2022-01-29,4.92,Full-time,40,Main Hospital,N,98470,92920,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0164,Hourly Operations,Female,Asian,36,N,2025-01-24,1.93,Full-time,40,Main Hospital,N,41380,39780,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,1200,Y,19676
+E0165,Professional/Technical,Female,White,49,N,2013-11-13,13.13,Full-time,40,Main Hospital,N,119330,112790,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0166,Professional/Technical,Female,Hispanic or Latino,35,N,2018-03-04,8.83,Full-time,37.5,Admin Campus,N,116180,111020,0,N,N,N,N,Y,N,N,Y,PPO,Employee + Spouse,20700,12834,7866,0,0,Y,12834
+E0167,Administrative,Female,Black or African American,46,N,2024-12-04,2.07,Full-time,40,Outpatient Center,N,36730,34770,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0168,Professional/Technical,Female,Black or African American,44,N,2026-07-25,0.44,Full-time,42,Admin Campus,N,102670,99920,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0169,Professional/Technical,Female,White,19,N,2025-12-31,1,Full-time,40,Outpatient Center,N,132650,125430,0,N,N,N,N,Y,Y,N,Y,PPO,Family,29800,18476,11324,0,2000,Y,20476
+E0170,Professional/Technical,Male,Black or African American,42,N,2025-03-07,1.82,Full-time,42,Outpatient Center,N,119220,114010,0,N,N,N,N,Y,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0171,Administrative,Male,Black or African American,40,N,2022-12-09,4.06,Full-time,40,Admin Campus,N,46950,44610,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,2000,Y,9878
+E0172,Supervisor,Female,White,53,N,2013-01-19,13.95,Full-time,40,Outpatient Center,N,102050,96820,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0173,Supervisor,Female,White,51,N,2023-02-15,3.87,Full-time,40,Main Hospital,N,79300,75170,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,2750,Y,21226
+E0174,Professional/Technical,Female,Two or More Races,52,N,2020-02-18,6.87,Full-time,40,Main Hospital,N,90820,88370,0,N,N,N,N,N,N,N,Y,PPO,Employee + Child(ren),18180,11272,6908,0,2000,Y,13272
+E0175,Professional/Technical,Male,White,33,N,2018-03-26,8.77,Full-time,40,Main Hospital,N,113610,110150,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,0,N,0
+E0176,Professional/Technical,Male,Hispanic or Latino,38,N,2024-09-28,2.26,Full-time,40,Main Hospital,N,74170,71200,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0177,Professional/Technical,Male,Black or African American,35,N,2015-11-19,11.12,Full-time,42,Main Hospital,N,134220,129140,0,N,N,N,N,Y,N,N,Y,PPO,Employee + Child(ren),18180,11272,6908,0,0,Y,11272
+E0178,Professional/Technical,Female,Asian,43,N,2009-11-20,17.11,Full-time,42,Admin Campus,N,118070,115530,0,N,N,N,N,Y,N,N,Y,PPO,Employee + Spouse,20700,12834,7866,0,0,Y,12834
+E0179,Senior Management,Female,White,63,N,2013-08-03,13.41,Full-time,40,Admin Campus,N,161990,155020,0,N,N,N,N,Y,N,N,Y,PPO,Family,29800,18476,11324,0,2750,Y,21226
+E0180,Hourly Operations,Male,White,38,N,2021-01-11,5.97,Full-time,42,Outpatient Center,N,39740,38280,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,2750,Y,21226
+E0181,Hourly Operations,Female,White,36,N,2024-03-27,2.76,Full-time,40,Outpatient Center,N,30170,28470,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Spouse,20700,12834,7866,0,0,Y,12834
+E0182,Hourly Operations,Male,Hispanic or Latino,28,N,2026-01-08,0.98,Full-time,40,Main Hospital,N,35700,34430,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,2000,Y,9878
+E0183,Hourly Operations,Male,Hispanic or Latino,35,N,2021-11-22,5.11,Part-time,25,Main Hospital,N,23320,22390,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0184,Professional/Technical,Female,White,37,N,2025-03-29,1.76,Full-time,40,Outpatient Center,N,79380,77390,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0185,Hourly Operations,Female,White,29,N,2026-04-17,0.71,Part-time,21,Admin Campus,N,24220,22940,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,1200,N,1200
+E0186,Administrative,Female,White,55,N,2020-10-02,6.25,Full-time,40,Main Hospital,N,44790,42900,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0187,Senior Management,Male,Hispanic or Latino,53,N,2024-08-26,2.35,Full-time,40,Outpatient Center,N,198320,193220,0,N,N,Y,N,Y,Y,Y,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0188,Supervisor,Male,White,65,N,2015-02-04,11.9,Full-time,37.5,Admin Campus,N,65900,63370,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0189,Hourly Operations,Female,Hispanic or Latino,47,N,2026-05-06,0.65,Full-time,40,Admin Campus,N,44360,42720,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0190,Administrative,Male,White,41,N,2022-02-03,4.91,Full-time,37.5,Outpatient Center,N,44000,42780,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0191,Professional/Technical,Male,White,30,N,2026-02-15,0.87,Full-time,40,Outpatient Center,N,92500,87490,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,2750,N,2750
+E0192,Professional/Technical,Female,Hispanic or Latino,45,N,2018-01-28,8.92,Full-time,40,Admin Campus,N,139630,134100,0,N,N,N,N,Y,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0193,Hourly Operations,Male,Black or African American,39,N,2026-10-29,0.17,Full-time,42,Main Hospital,N,37230,35400,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,1200,Y,19676
+E0194,Professional/Technical,Male,Asian,54,N,2022-06-04,4.57,Full-time,37.5,Admin Campus,N,119310,115620,0,N,N,N,N,Y,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0195,Professional/Technical,Female,White,50,N,2018-11-28,8.09,Full-time,40,Outpatient Center,N,123380,119390,0,N,N,N,N,Y,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0196,Supervisor,Male,White,43,N,2010-11-13,16.13,Full-time,40,Admin Campus,N,79160,75180,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0197,Professional/Technical,Female,White,43,Y,2008-09-19,18.28,Full-time,42,Outpatient Center,N,124700,119650,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,0,N,0
+E0198,Hourly Operations,Female,Black or African American,27,N,2026-09-19,0.28,Full-time,42,Main Hospital,N,46650,45430,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0199,Hourly Operations,Male,White,27,N,2023-11-28,3.09,Full-time,37.5,Outpatient Center,N,40570,39180,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0200,Hourly Operations,Male,White,28,N,2022-11-05,4.15,Full-time,40,Main Hospital,N,40140,38560,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0201,Professional/Technical,Male,Asian,41,N,2023-02-20,3.86,Full-time,40,Admin Campus,N,97590,95330,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0202,Hourly Operations,Male,White,18,N,2026-12-13,0.05,Full-time,40,Admin Campus,N,51290,48690,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0203,Administrative,Female,Black or African American,43,N,2026-06-19,0.53,Full-time,40,Main Hospital,N,43130,40880,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,2000,Y,20476
+E0204,Supervisor,Male,White,57,N,2017-01-08,9.98,Full-time,40,Outpatient Center,N,67150,65410,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0205,Hourly Operations,Male,White,37,N,2025-05-15,1.63,Full-time,40,Admin Campus,N,37360,36580,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0206,Professional/Technical,Male,White,50,N,2018-06-23,8.52,Full-time,42,Main Hospital,N,99570,96230,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0207,Hourly Operations,Female,White,35,N,2026-07-30,0.42,Part-time,17,Main Hospital,N,17900,16960,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0208,Administrative,Female,White,29,N,2019-10-20,7.2,Full-time,40,Outpatient Center,N,52360,51250,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,2000,Y,9878
+E0209,Hourly Operations,Male,Black or African American,42,N,2024-12-12,2.05,Full-time,40,Outpatient Center,N,34900,33910,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,2750,N,2750
+E0210,Professional/Technical,Female,Asian,27,N,2022-05-02,4.67,Full-time,42,Main Hospital,N,115860,110860,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,0,N,0
+E0211,Hourly Operations,Male,Hispanic or Latino,35,N,2022-09-20,4.28,Full-time,40,Outpatient Center,N,45750,43810,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0212,Professional/Technical,Female,White,33,N,2026-09-23,0.27,Full-time,42,Admin Campus,N,84540,81250,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,2000,Y,9878
+E0213,Supervisor,Male,Black or African American,33,N,2025-06-04,1.57,Full-time,40,Admin Campus,N,89490,85210,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0214,Administrative,Female,White,49,N,2017-02-13,9.88,Full-time,40,Admin Campus,N,60410,57420,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0215,Professional/Technical,Male,White,41,N,2020-12-04,6.07,Full-time,42,Admin Campus,N,96580,94510,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,1200,Y,19676
+E0216,Administrative,Female,Hispanic or Latino,34,N,2012-05-30,14.59,Full-time,40,Main Hospital,N,55510,53470,0,N,N,N,N,N,N,N,Y,PPO,Employee + Child(ren),18180,11272,6908,0,0,Y,11272
+E0217,Professional/Technical,Female,White,50,N,2025-08-21,1.36,Full-time,37.5,Admin Campus,N,86370,84510,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0218,Professional/Technical,Male,White,44,N,2015-07-05,11.49,Full-time,40,Main Hospital,N,101650,96060,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,2750,N,2750
+E0219,Professional/Technical,Female,White,50,Y,2026-03-07,0.82,Full-time,37.5,Outpatient Center,N,101270,95700,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Spouse,20700,12834,7866,0,600,Y,13434
+E0220,Professional/Technical,Male,Asian,44,N,2024-06-12,2.55,Full-time,42,Admin Campus,N,98370,93930,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Child(ren),18180,11272,6908,0,2000,Y,13272
+E0221,Administrative,Female,Hispanic or Latino,33,N,2012-12-20,14.03,Full-time,37.5,Main Hospital,N,47990,45350,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0222,Senior Management,Male,White,51,N,2025-02-23,1.85,Full-time,42,Outpatient Center,N,165080,155880,0,N,N,N,N,Y,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0223,Administrative,Female,Hispanic or Latino,26,N,2025-09-11,1.3,Full-time,37.5,Outpatient Center,N,56260,54850,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0224,Hourly Operations,Female,White,43,N,2023-06-28,3.51,Part-time,27,Main Hospital,N,26570,25070,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,1200,Y,9078
+E0225,Supervisor,Male,White,38,N,2020-12-25,6.02,Full-time,42,Main Hospital,N,66250,62800,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,1200,Y,19676
+E0226,Professional/Technical,Female,White,56,N,2025-02-06,1.9,Full-time,37.5,Admin Campus,N,107490,104000,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Spouse,20700,12834,7866,0,0,Y,12834
+E0227,Professional/Technical,Male,Asian,24,N,2022-04-18,4.7,Full-time,37.5,Main Hospital,N,104440,99760,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,2750,N,2750
+E0228,Professional/Technical,Male,White,18,N,2026-12-13,0.05,Full-time,42,Main Hospital,N,114770,110870,0,N,N,N,N,Y,Y,N,N,,,0,0,0,0,0,N,0
+E0229,Supervisor,Male,Hispanic or Latino,51,N,2025-08-16,1.37,Full-time,40,Admin Campus,N,81490,77570,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Spouse,20700,12834,7866,0,2000,Y,14834
+E0230,Professional/Technical,Female,White,30,N,2024-09-27,2.26,Full-time,40,Outpatient Center,N,116990,112110,0,N,N,N,N,Y,Y,N,Y,PPO,Employee + Spouse,20700,12834,7866,0,0,Y,12834
+E0231,Professional/Technical,Male,White,38,N,2022-01-25,4.93,Full-time,40,Admin Campus,N,131650,128390,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0232,Supervisor,Female,Hispanic or Latino,32,N,2017-10-18,9.2,Full-time,40,Main Hospital,N,85380,80970,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0233,Professional/Technical,Male,White,40,N,2023-07-28,3.43,Full-time,42,Main Hospital,N,110430,107550,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0234,Professional/Technical,Male,Hispanic or Latino,57,N,2025-07-30,1.42,Full-time,37.5,Main Hospital,N,140180,133410,0,N,N,N,N,Y,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0235,Professional/Technical,Female,Hispanic or Latino,31,N,2013-12-31,13,Full-time,37.5,Admin Campus,N,99350,93940,0,N,N,N,N,N,N,N,Y,PPO,Employee + Child(ren),18180,11272,6908,0,1200,Y,12472
+E0236,Professional/Technical,Male,Black or African American,48,N,2026-01-07,0.98,Full-time,40,Admin Campus,N,97410,93830,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0237,Hourly Operations,Female,Black or African American,62,N,2024-09-14,2.29,Full-time,37.5,Main Hospital,N,44130,42760,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0238,Professional/Technical,Female,White,43,N,2026-12-13,0.05,Full-time,37.5,Admin Campus,N,135110,131600,0,N,N,N,N,Y,Y,N,N,,,0,0,0,0,0,N,0
+E0239,Professional/Technical,Female,White,20,N,2026-06-27,0.51,Full-time,42,Main Hospital,N,101810,98060,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,2750,Y,10628
+E0240,Professional/Technical,Female,Hispanic or Latino,42,N,2002-12-31,24,Full-time,40,Main Hospital,N,82280,78360,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0241,Hourly Operations,Female,Black or African American,41,N,2024-03-28,2.76,Part-time,22,Outpatient Center,N,22470,21350,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0242,Administrative,Female,Hispanic or Latino,50,N,2025-03-17,1.79,Full-time,40,Main Hospital,N,53850,52600,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,2750,N,2750
+E0243,Hourly Operations,Female,Other (AIAN/NHPI),37,N,2025-10-14,1.21,Full-time,37.5,Outpatient Center,N,34250,33300,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Child(ren),18180,11272,6908,0,0,Y,11272
+E0244,Hourly Operations,Female,Hispanic or Latino,23,Y,2024-08-17,2.37,Part-time,21,Main Hospital,N,19580,18520,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,2750,Y,10628
+E0245,Professional/Technical,Male,Black or African American,60,N,2026-10-24,0.19,Full-time,37.5,Outpatient Center,N,98190,94260,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0246,Hourly Operations,Female,Hispanic or Latino,44,N,2022-09-08,4.31,Full-time,40,Admin Campus,N,39500,38180,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0247,Hourly Operations,Female,Black or African American,56,N,2025-01-03,1.99,Full-time,42,Admin Campus,N,38670,36490,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Spouse,20700,12834,7866,0,0,Y,12834
+E0248,Professional/Technical,Female,Asian,32,N,2026-06-21,0.53,Full-time,37.5,Main Hospital,N,112130,108470,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0249,Hourly Operations,Female,White,24,N,2026-02-25,0.85,Full-time,40,Outpatient Center,N,51110,48290,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0250,Hourly Operations,Male,Hispanic or Latino,24,N,2024-05-15,2.63,Part-time,16,Admin Campus,N,14570,13750,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0251,Professional/Technical,Male,White,55,N,2024-12-20,2.03,Full-time,40,Main Hospital,N,157840,152180,0,N,N,N,N,Y,Y,N,Y,PPO,Employee + Child(ren),18180,11272,6908,0,0,Y,11272
+E0252,Professional/Technical,Female,White,51,N,2019-04-22,7.69,Full-time,40,Admin Campus,N,115410,111670,0,N,N,N,N,Y,N,N,Y,PPO,Employee + Child(ren),18180,11272,6908,0,0,Y,11272
+E0253,Professional/Technical,Female,White,43,N,2021-11-25,5.1,Full-time,40,Admin Campus,N,120510,117370,0,N,N,N,N,Y,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0254,Professional/Technical,Male,Black or African American,43,N,2023-02-01,3.91,Full-time,42,Admin Campus,N,98210,94180,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0255,Hourly Operations,Female,Black or African American,29,N,2025-12-29,1,Full-time,40,Outpatient Center,N,46440,44370,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0256,Hourly Operations,Female,White,19,N,2026-10-01,0.25,Part-time,21,Outpatient Center,N,19600,18890,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0257,Professional/Technical,Male,White,33,N,2016-08-08,10.4,Full-time,42,Main Hospital,N,106280,101670,0,N,N,N,N,N,N,N,Y,PPO,Employee + Spouse,20700,12834,7866,0,0,Y,12834
+E0258,Hourly Operations,Female,White,27,N,2024-10-08,2.23,Full-time,40,Main Hospital,N,41420,39440,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Spouse,20700,12834,7866,0,0,Y,12834
+E0259,Professional/Technical,Male,Black or African American,35,N,2018-02-19,8.86,Full-time,40,Outpatient Center,N,101190,96270,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0260,Professional/Technical,Female,Asian,61,N,2024-12-16,2.04,Full-time,42,Outpatient Center,N,134230,129660,0,N,N,N,N,Y,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,1200,Y,9078
+E0261,Hourly Operations,Male,White,46,N,2023-06-17,3.54,Full-time,42,Outpatient Center,N,34940,33870,0,N,N,N,N,N,N,N,Y,PPO,Employee + Spouse,20700,12834,7866,0,0,Y,12834
+E0262,Hourly Operations,Female,Black or African American,35,N,2025-12-13,1.05,Full-time,40,Outpatient Center,N,31580,30710,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Spouse,20700,12834,7866,0,0,Y,12834
+E0263,Hourly Operations,Female,White,28,N,2026-04-12,0.72,Part-time,27,Admin Campus,N,19930,19200,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Spouse,20700,12834,7866,0,0,Y,12834
+E0264,Professional/Technical,Male,White,51,N,2018-12-19,8.03,Full-time,40,Main Hospital,N,128550,124910,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,0,N,0
+E0265,Supervisor,Male,White,39,N,2022-04-03,4.74,Full-time,40,Outpatient Center,N,67930,64200,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0266,Professional/Technical,Male,White,26,N,2026-03-20,0.78,Full-time,40,Main Hospital,N,152390,146880,0,N,N,N,N,Y,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0267,Hourly Operations,Female,Black or African American,32,N,2025-09-23,1.27,Full-time,37.5,Main Hospital,N,30930,29940,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0268,Administrative,Female,Hispanic or Latino,37,N,2019-04-26,7.68,Full-time,40,Outpatient Center,N,53010,50810,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0269,Professional/Technical,Female,White,30,N,2026-03-17,0.79,Full-time,40,Outpatient Center,N,142580,136900,0,N,N,N,N,Y,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0270,Professional/Technical,Female,Black or African American,51,N,2024-05-08,2.65,Full-time,37.5,Outpatient Center,N,117090,112670,0,N,N,N,N,Y,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0271,Professional/Technical,Male,White,29,N,2019-09-14,7.3,Full-time,40,Main Hospital,N,126970,123640,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,10100,7878,2222,0,600,Y,8478
+E0272,Supervisor,Female,White,53,N,2020-10-11,6.22,Full-time,40,Outpatient Center,N,65270,63820,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0273,Professional/Technical,Male,Asian,45,N,2024-08-04,2.41,Full-time,40,Outpatient Center,N,106630,103610,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0274,Hourly Operations,Female,White,33,N,2012-02-05,14.9,Full-time,40,Outpatient Center,N,42220,40440,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0275,Professional/Technical,Female,White,38,N,2019-11-17,7.12,Full-time,40,Main Hospital,N,81180,79050,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0276,Professional/Technical,Male,White,30,N,2026-09-11,0.3,Full-time,40,Admin Campus,N,112680,107520,0,N,N,N,N,Y,Y,N,Y,,,0,0,0,0,0,N,0
+E0277,Professional/Technical,Female,White,22,N,2024-01-01,3,Full-time,42,Outpatient Center,N,110610,108090,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0278,Supervisor,Male,White,37,N,2021-12-18,5.03,Full-time,40,Admin Campus,N,75230,72540,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,600,N,600
+E0279,Professional/Technical,Female,White,41,N,2024-01-26,2.93,Full-time,40,Outpatient Center,N,105770,101390,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0280,Hourly Operations,Male,Hispanic or Latino,18,N,2026-12-13,0.05,Part-time,20,Outpatient Center,N,16550,15810,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0281,Hourly Operations,Female,White,37,Y,2026-09-24,0.27,Part-time,22,Main Hospital,N,21850,21080,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Child(ren),18180,11272,6908,0,0,Y,11272
+E0282,Professional/Technical,Male,White,36,N,2015-06-14,11.55,Full-time,40,Main Hospital,N,128970,123780,0,N,N,N,N,Y,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0283,Hourly Operations,Female,Hispanic or Latino,41,N,2025-12-22,1.02,Full-time,40,Main Hospital,N,39470,38690,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0284,Hourly Operations,Female,Black or African American,45,N,2024-09-05,2.32,Full-time,40,Main Hospital,N,34770,33450,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0285,Senior Management,Female,White,31,N,2015-03-14,11.8,Full-time,40,Outpatient Center,N,225090,218080,0,N,N,Y,N,Y,N,Y,Y,PPO,Family,29800,18476,11324,0,600,Y,19076
+E0286,Professional/Technical,Female,Asian,39,N,2009-05-01,17.67,Full-time,40,Outpatient Center,N,114210,109660,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0287,Professional/Technical,Male,White,34,N,2012-03-03,14.83,Full-time,40,Outpatient Center,N,122290,115750,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,0,N,0
+E0288,Supervisor,Female,White,58,Y,2011-07-13,15.47,Full-time,40,Outpatient Center,N,81410,77750,0,N,N,N,N,N,N,N,Y,PPO,Employee + Spouse,20700,12834,7866,0,600,Y,13434
+E0289,Professional/Technical,Female,White,32,N,2024-04-12,2.72,Full-time,40,Admin Campus,N,120170,114380,0,N,N,N,N,Y,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0290,Professional/Technical,Male,White,47,N,2022-12-30,4,Full-time,37.5,Outpatient Center,N,78070,75120,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0291,Hourly Operations,Male,White,41,N,2020-04-08,6.73,Full-time,37.5,Outpatient Center,N,32000,31170,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0292,Hourly Operations,Female,Two or More Races,41,Y,2017-03-21,9.78,Full-time,40,Main Hospital,N,32790,32100,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0293,Administrative,Male,White,32,N,2024-12-30,2,Full-time,37.5,Main Hospital,N,62140,59830,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,600,Y,8478
+E0294,Hourly Operations,Female,White,41,N,2026-11-19,0.11,Full-time,37.5,Main Hospital,N,39140,37260,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0295,Administrative,Female,Asian,34,N,2024-06-14,2.55,Full-time,42,Admin Campus,N,31270,30420,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0296,Supervisor,Male,Asian,48,N,2017-05-23,9.61,Full-time,40,Outpatient Center,N,85350,83120,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0297,Professional/Technical,Male,White,41,N,2026-01-17,0.95,Full-time,40,Admin Campus,N,87040,84370,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Spouse,20700,12834,7866,0,0,Y,12834
+E0298,Professional/Technical,Male,Asian,34,N,2010-12-31,16,Full-time,42,Main Hospital,N,102010,96540,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,600,Y,8478
+E0299,Hourly Operations,Male,White,34,N,2024-01-18,2.95,Full-time,37.5,Admin Campus,N,44020,42780,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,2000,N,2000
+E0300,Hourly Operations,Female,Two or More Races,56,Y,2023-01-15,3.96,Full-time,42,Outpatient Center,N,33180,32130,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0301,Professional/Technical,Male,White,51,N,2024-03-16,2.79,Full-time,37.5,Main Hospital,N,99690,95850,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0302,Hourly Operations,Female,Black or African American,30,N,2026-09-24,0.27,Part-time,18,Admin Campus,N,22320,21530,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0303,Hourly Operations,Female,White,39,N,2026-08-31,0.33,Full-time,42,Outpatient Center,N,34970,33780,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0304,Hourly Operations,Female,White,36,N,2026-11-17,0.12,Full-time,42,Outpatient Center,N,32610,31330,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Child(ren),18180,11272,6908,0,0,Y,11272
+E0305,Supervisor,Male,White,55,N,2022-05-01,4.67,Full-time,42,Admin Campus,N,74810,72050,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0306,Professional/Technical,Male,White,47,N,2008-04-26,18.68,Full-time,37.5,Admin Campus,N,119910,116160,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0307,Hourly Operations,Female,Hispanic or Latino,25,N,2025-12-23,1.02,Full-time,40,Main Hospital,N,36740,35250,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0308,Supervisor,Male,White,48,Y,2025-03-05,1.82,Full-time,40,Main Hospital,N,68240,64640,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Child(ren),18180,11272,6908,0,1200,Y,12472
+E0309,Professional/Technical,Female,White,49,N,2018-05-28,8.59,Full-time,40,Outpatient Center,N,107570,104950,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0310,Administrative,Female,Hispanic or Latino,51,N,2013-01-25,13.93,Full-time,40,Outpatient Center,N,51640,49060,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0311,Supervisor,Male,Black or African American,52,N,2025-04-05,1.74,Full-time,37.5,Outpatient Center,N,76750,75130,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0312,Hourly Operations,Female,Hispanic or Latino,19,N,2025-12-31,1,Full-time,40,Main Hospital,N,34650,33630,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,2750,Y,10628
+E0313,Hourly Operations,Female,White,22,N,2026-04-17,0.71,Part-time,15,Outpatient Center,N,14790,14240,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0314,Professional/Technical,Male,Asian,54,N,2014-11-20,12.11,Full-time,40,Main Hospital,N,88600,85140,0,N,N,N,N,N,N,N,Y,PPO,Employee + Spouse,20700,12834,7866,0,0,Y,12834
+E0315,Administrative,Female,Black or African American,50,N,2024-04-24,2.69,Full-time,42,Main Hospital,N,64770,63340,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,600,Y,8478
+E0316,Professional/Technical,Male,White,31,N,2025-10-09,1.23,Full-time,40,Main Hospital,N,90070,87430,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0317,Hourly Operations,Female,Black or African American,35,N,2026-10-04,0.24,Full-time,40,Main Hospital,N,34590,32920,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0318,Hourly Operations,Female,Two or More Races,18,N,2026-12-13,0.05,Full-time,37.5,Admin Campus,N,34680,33950,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0319,Professional/Technical,Female,White,31,N,2025-12-23,1.02,Full-time,40,Main Hospital,N,147450,139490,0,N,N,N,N,Y,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0320,Professional/Technical,Male,Hispanic or Latino,29,N,2024-08-21,2.36,Full-time,40,Admin Campus,N,90460,85360,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,2750,N,2750
+E0321,Professional/Technical,Male,White,35,N,2022-03-09,4.81,Full-time,37.5,Admin Campus,N,102970,97540,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0322,Professional/Technical,Male,White,33,N,2012-01-01,15,Full-time,40,Admin Campus,N,106010,100130,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0323,Hourly Operations,Male,Hispanic or Latino,30,N,2020-05-05,6.66,Full-time,42,Admin Campus,N,42440,41070,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,2750,N,2750
+E0324,Professional/Technical,Female,White,63,N,2016-11-22,10.11,Full-time,40,Outpatient Center,N,90410,87070,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0325,Professional/Technical,Male,Black or African American,43,N,2021-04-01,5.75,Full-time,42,Outpatient Center,N,122710,120040,0,N,N,N,N,Y,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0326,Administrative,Female,Black or African American,39,N,2023-09-19,3.28,Full-time,37.5,Admin Campus,N,38270,36160,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0327,Administrative,Female,Black or African American,29,N,2023-06-13,3.55,Full-time,40,Main Hospital,N,61880,60450,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0328,Supervisor,Male,White,43,N,2020-05-05,6.66,Full-time,40,Outpatient Center,N,88560,84250,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,2000,N,2000
+E0329,Hourly Operations,Female,Hispanic or Latino,37,N,2023-03-24,3.77,Part-time,29,Admin Campus,N,22630,21660,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,2750,Y,10628
+E0330,Professional/Technical,Male,White,44,N,2014-10-07,12.23,Full-time,40,Main Hospital,N,92320,88450,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0331,Hourly Operations,Male,White,48,N,2020-09-23,6.27,Full-time,40,Main Hospital,N,43670,42790,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0332,Professional/Technical,Male,Two or More Races,32,N,2023-06-24,3.52,Full-time,40,Admin Campus,N,100670,95130,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0333,Professional/Technical,Female,Asian,37,N,2017-05-13,9.63,Full-time,40,Admin Campus,N,119760,115830,0,N,N,N,N,Y,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0334,Supervisor,Male,White,63,N,2026-08-09,0.39,Full-time,42,Main Hospital,N,76160,71850,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0335,Professional/Technical,Male,Hispanic or Latino,33,N,2014-02-21,12.86,Full-time,40,Admin Campus,N,94040,89650,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0336,Senior Management,Male,Asian,56,N,2024-10-15,2.21,Full-time,42,Admin Campus,N,236610,227310,0,N,N,Y,N,Y,Y,Y,Y,PPO,Employee + Spouse,20700,12834,7866,0,600,Y,13434
+E0337,Senior Management,Male,White,58,N,2021-02-06,5.9,Full-time,40,Main Hospital,N,214080,207430,0,N,N,Y,N,Y,N,Y,Y,,,0,0,0,0,3400,N,3400
+E0338,Professional/Technical,Male,Asian,23,N,2026-07-10,0.48,Full-time,40,Outpatient Center,N,102840,98750,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0339,Professional/Technical,Male,Asian,41,N,2013-05-05,13.66,Full-time,40,Main Hospital,N,121250,115100,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,0,N,0
+E0340,Hourly Operations,Female,Hispanic or Latino,26,N,2026-08-07,0.4,Part-time,26,Main Hospital,N,29080,28230,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0341,Administrative,Female,White,45,N,2025-10-05,1.24,Full-time,42,Outpatient Center,N,55470,53570,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,1200,Y,19676
+E0342,Hourly Operations,Female,Hispanic or Latino,49,N,2023-04-30,3.67,Full-time,40,Admin Campus,N,35050,33450,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0343,Administrative,Female,Black or African American,25,N,2025-07-09,1.48,Full-time,42,Main Hospital,N,46310,44600,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,2750,Y,21226
+E0344,Professional/Technical,Male,White,46,N,2023-12-12,3.05,Full-time,40,Admin Campus,N,100530,95490,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0345,Senior Management,Male,White,45,N,2022-10-22,4.19,Full-time,42,Outpatient Center,N,220050,208840,0,N,N,Y,N,Y,N,Y,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0346,Hourly Operations,Female,Black or African American,19,N,2026-07-26,0.43,Full-time,37.5,Admin Campus,N,33700,32300,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0347,Supervisor,Female,Black or African American,40,N,2009-02-10,17.89,Full-time,37.5,Admin Campus,N,86990,83010,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0348,Professional/Technical,Female,Asian,28,N,2023-01-07,3.98,Full-time,42,Main Hospital,N,105690,100140,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,2750,N,2750
+E0349,Senior Management,Male,White,49,N,2019-03-20,7.78,Full-time,40,Admin Campus,N,210130,200260,0,N,N,Y,N,Y,N,Y,Y,PPO,Family,29800,18476,11324,0,3400,Y,21876
+E0350,Senior Management,Male,White,45,N,2000-01-01,27,Full-time,42,Outpatient Center,N,223770,214250,0,N,N,Y,N,Y,N,Y,Y,,,0,0,0,0,0,N,0
+E0351,Administrative,Female,White,38,N,2020-05-19,6.62,Full-time,40,Admin Campus,N,50950,48940,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0352,Professional/Technical,Female,White,24,N,2021-01-01,6,Full-time,40,Admin Campus,N,81370,79170,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,2750,Y,10628
+E0353,Professional/Technical,Male,White,36,N,2026-11-16,0.12,Full-time,42,Outpatient Center,N,128300,123140,0,N,N,N,N,Y,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0354,Professional/Technical,Female,White,38,N,2026-08-20,0.36,Full-time,40,Main Hospital,N,123790,117340,0,N,N,N,N,Y,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0355,Senior Management,Male,White,54,N,2007-10-11,19.22,Full-time,40,Outpatient Center,N,223110,218640,0,N,N,Y,N,Y,N,Y,Y,PPO,Employee Only,10100,7878,2222,0,3400,Y,11278
+E0356,Supervisor,Male,Asian,50,N,2026-06-22,0.53,Full-time,37.5,Main Hospital,N,76810,74890,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0357,Professional/Technical,Female,Black or African American,40,N,2023-10-28,3.18,Full-time,40,Admin Campus,N,112750,110270,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0358,Professional/Technical,Female,White,33,N,2026-10-04,0.24,Full-time,40,Main Hospital,N,115680,111210,0,N,N,N,N,Y,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0359,Professional/Technical,Male,White,26,N,2025-11-22,1.11,Full-time,40,Admin Campus,N,142200,135440,0,N,N,N,N,Y,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0360,Administrative,Female,White,36,N,2019-04-22,7.69,Full-time,40,Main Hospital,N,55290,52680,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,600,Y,19076
+E0361,Professional/Technical,Female,White,39,N,2026-10-15,0.21,Full-time,40,Admin Campus,N,78310,76050,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Spouse,20700,12834,7866,0,0,Y,12834
+E0362,Professional/Technical,Male,White,40,N,2007-07-03,19.5,Full-time,42,Outpatient Center,N,103010,100930,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,600,Y,19076
+E0363,Professional/Technical,Female,White,39,Y,2018-10-30,8.17,Full-time,40,Outpatient Center,N,92500,88440,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0364,Executive,Female,White,54,N,2016-11-12,10.13,Full-time,40,Admin Campus,N,408200,394510,12,Y,N,Y,Y,Y,N,Y,Y,PPO,Family,29800,18476,11324,0,2750,Y,21226
+E0365,Hourly Operations,Female,White,45,N,2024-04-03,2.74,Part-time,18,Admin Campus,N,15840,15250,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0366,Supervisor,Male,White,36,N,2026-01-29,0.92,Full-time,42,Main Hospital,N,66300,64760,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,600,Y,8478
+E0367,Senior Management,Female,White,62,Y,2012-08-17,14.37,Full-time,40,Main Hospital,N,182430,178130,0,N,N,Y,N,Y,N,Y,Y,,,0,0,0,0,2750,N,2750
+E0368,Hourly Operations,Male,Hispanic or Latino,21,N,2026-04-21,0.7,Full-time,40,Admin Campus,N,34550,33490,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0369,Hourly Operations,Female,Black or African American,36,N,2024-11-06,2.15,Full-time,42,Outpatient Center,N,38060,36710,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,1200,N,1200
+E0370,Administrative,Female,Hispanic or Latino,24,N,2024-03-31,2.75,Full-time,37.5,Main Hospital,N,50110,47760,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0371,Administrative,Female,Black or African American,27,N,2025-04-06,1.74,Full-time,37.5,Outpatient Center,N,40680,38450,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,600,N,600
+E0372,Administrative,Female,Asian,56,N,2020-11-10,6.14,Full-time,37.5,Admin Campus,N,64110,61020,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0373,Administrative,Female,Hispanic or Latino,44,N,2016-08-01,10.41,Full-time,42,Admin Campus,N,67540,64580,0,N,N,N,N,N,N,N,Y,PPO,Employee + Spouse,20700,12834,7866,0,0,Y,12834
+E0374,Professional/Technical,Male,Asian,32,N,2017-12-30,9,Full-time,37.5,Main Hospital,N,131070,126410,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0375,Hourly Operations,Female,White,20,N,2026-10-17,0.21,Full-time,37.5,Outpatient Center,N,41090,40200,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,2000,Y,20476
+E0376,Professional/Technical,Female,White,53,N,2025-04-08,1.73,Full-time,40,Main Hospital,N,106750,103840,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0377,Hourly Operations,Male,Black or African American,22,N,2024-11-23,2.1,Full-time,40,Outpatient Center,N,23110,22630,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0378,Administrative,Female,Hispanic or Latino,42,N,2024-06-07,2.57,Full-time,40,Outpatient Center,N,39960,39040,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Spouse,20700,12834,7866,0,1200,Y,14034
+E0379,Supervisor,Male,White,51,N,2003-11-16,23.12,Full-time,40,Admin Campus,N,89480,85590,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0380,Administrative,Female,Two or More Races,42,N,2023-12-19,3.03,Full-time,40,Admin Campus,N,49770,47410,0,N,N,N,N,N,N,N,Y,PPO,Employee + Child(ren),18180,11272,6908,0,0,Y,11272
+E0381,Administrative,Female,Black or African American,49,N,2022-05-05,4.66,Full-time,37.5,Admin Campus,N,57770,55120,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0382,Professional/Technical,Male,White,38,N,2025-05-06,1.65,Full-time,40,Outpatient Center,N,109030,103660,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0383,Professional/Technical,Female,White,35,N,2024-08-16,2.37,Full-time,42,Main Hospital,N,131110,124700,0,N,N,N,N,Y,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0384,Professional/Technical,Male,White,30,N,2023-02-07,3.9,Full-time,42,Outpatient Center,N,79380,75980,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0385,Professional/Technical,Female,Two or More Races,60,N,2024-04-06,2.74,Full-time,40,Outpatient Center,N,108430,104850,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0386,Hourly Operations,Female,Two or More Races,61,N,2024-03-11,2.81,Full-time,42,Outpatient Center,N,37810,36210,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Spouse,20700,12834,7866,0,0,Y,12834
+E0387,Hourly Operations,Female,White,53,N,2025-09-23,1.27,Full-time,40,Main Hospital,N,43140,40800,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0388,Administrative,Male,White,50,N,2016-02-19,10.86,Full-time,40,Main Hospital,N,51500,49460,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0389,Administrative,Female,White,32,N,2023-05-26,3.6,Full-time,40,Admin Campus,N,46820,44460,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,2000,Y,9878
+E0390,Professional/Technical,Male,Hispanic or Latino,31,N,2019-07-27,7.43,Full-time,40,Admin Campus,N,136400,129100,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,10100,7878,2222,0,600,Y,8478
+E0391,Supervisor,Male,White,38,N,2025-11-29,1.09,Full-time,40,Outpatient Center,N,77280,73580,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,2000,N,2000
+E0392,Hourly Operations,Female,White,36,N,2017-07-26,9.43,Full-time,40,Main Hospital,N,51160,49850,0,N,N,N,N,N,N,N,Y,PPO,Employee + Spouse,20700,12834,7866,0,1200,Y,14034
+E0393,Professional/Technical,Male,Hispanic or Latino,44,N,2017-01-01,10,Full-time,37.5,Main Hospital,N,109670,104090,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0394,Professional/Technical,Female,White,51,N,2017-10-02,9.25,Full-time,40,Outpatient Center,N,116240,112010,0,N,N,N,N,Y,N,N,Y,PPO,Employee + Spouse,20700,12834,7866,0,600,Y,13434
+E0395,Senior Management,Male,White,56,Y,2025-06-29,1.51,Full-time,40,Main Hospital,N,210620,199250,0,N,N,Y,N,Y,Y,Y,Y,PPO,Employee Only,10100,7878,2222,0,3400,Y,11278
+E0396,Supervisor,Female,Asian,44,N,2025-10-08,1.23,Full-time,40,Main Hospital,N,74310,71500,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,600,Y,19076
+E0397,Hourly Operations,Female,Hispanic or Latino,18,N,2026-12-13,0.05,Full-time,40,Main Hospital,N,32300,30720,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0398,Administrative,Female,White,45,N,2000-01-01,27,Full-time,40,Admin Campus,N,51030,48910,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0399,Administrative,Female,Asian,43,N,2008-10-11,18.22,Full-time,40,Admin Campus,N,53110,50870,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0400,Professional/Technical,Female,Asian,36,N,2022-08-30,4.34,Full-time,40,Main Hospital,N,98560,93710,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0401,Professional/Technical,Female,White,39,N,2024-01-26,2.93,Full-time,40,Main Hospital,N,104970,99680,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,2000,N,2000
+E0402,Hourly Operations,Female,White,33,N,2023-09-13,3.3,Full-time,40,Main Hospital,N,41830,40270,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,2000,Y,20476
+E0403,Supervisor,Male,White,39,N,2021-02-25,5.85,Full-time,40,Admin Campus,N,68720,67050,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0404,Professional/Technical,Female,White,33,N,2015-01-25,11.93,Full-time,40,Outpatient Center,N,108100,105720,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0405,Hourly Operations,Female,Hispanic or Latino,37,N,2024-09-15,2.29,Full-time,42,Main Hospital,N,32490,31580,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0406,Hourly Operations,Female,Black or African American,33,N,2024-06-17,2.54,Seasonal,37,Main Hospital,N,30800,29560,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0407,Administrative,Female,White,31,N,2026-07-17,0.46,Full-time,40,Admin Campus,N,55840,54490,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,2750,Y,10628
+E0408,Hourly Operations,Female,Black or African American,63,N,2022-11-26,4.1,Full-time,40,Outpatient Center,N,57730,55430,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0409,Hourly Operations,Male,Black or African American,33,N,2012-01-01,15,Full-time,40,Outpatient Center,N,34910,33660,0,N,N,N,N,N,N,N,Y,PPO,Employee + Spouse,20700,12834,7866,0,0,Y,12834
+E0410,Professional/Technical,Male,Asian,52,N,2024-01-30,2.92,Full-time,40,Admin Campus,N,104210,101010,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,1200,Y,9078
+E0411,Professional/Technical,Male,White,33,N,2019-03-18,7.79,Full-time,40,Outpatient Center,N,131410,126890,0,N,N,N,N,Y,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0412,Professional/Technical,Male,Asian,53,Y,2024-04-12,2.72,Full-time,40,Admin Campus,N,97890,95550,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,1200,Y,19676
+E0413,Hourly Operations,Female,Other (AIAN/NHPI),45,N,2024-09-07,2.31,Full-time,42,Admin Campus,N,37150,36270,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Spouse,20700,12834,7866,0,1200,Y,14034
+E0414,Administrative,Male,White,29,N,2021-07-23,5.44,Full-time,42,Admin Campus,N,69240,65910,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0415,Professional/Technical,Female,Hispanic or Latino,48,N,2026-05-30,0.59,Full-time,40,Admin Campus,N,122500,119690,0,N,N,N,N,Y,Y,N,Y,PPO,Employee + Child(ren),18180,11272,6908,0,0,Y,11272
+E0416,Professional/Technical,Female,Black or African American,31,N,2024-06-13,2.55,Full-time,40,Main Hospital,N,116620,113270,0,N,N,N,N,Y,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,1200,Y,9078
+E0417,Hourly Operations,Female,Asian,39,N,2016-07-04,10.49,Part-time,27,Admin Campus,N,27790,26230,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Spouse,20700,12834,7866,0,0,Y,12834
+E0418,Hourly Operations,Female,White,32,N,2026-07-13,0.47,Full-time,40,Admin Campus,N,51650,49640,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0419,Senior Management,Male,White,46,N,2014-05-10,12.64,Full-time,42,Outpatient Center,N,160820,152380,0,N,N,N,N,Y,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0420,Hourly Operations,Female,Two or More Races,37,N,2026-01-03,0.99,Full-time,37.5,Outpatient Center,N,37410,35770,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Spouse,20700,12834,7866,0,2000,Y,14834
+E0421,Professional/Technical,Male,White,41,N,2024-12-16,2.04,Full-time,37.5,Outpatient Center,N,97650,94280,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0422,Supervisor,Female,White,37,N,2015-07-14,11.47,Full-time,40,Admin Campus,N,78340,74610,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0423,Professional/Technical,Male,White,45,N,2022-06-01,4.58,Full-time,37.5,Admin Campus,N,102670,100470,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0424,Hourly Operations,Male,Hispanic or Latino,43,N,2023-04-22,3.69,Part-time,29,Outpatient Center,N,29030,27790,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0425,Hourly Operations,Female,White,48,N,2022-04-05,4.74,Full-time,40,Admin Campus,N,32030,31200,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0426,Professional/Technical,Female,White,29,N,2025-04-27,1.68,Full-time,42,Admin Campus,N,110510,105150,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0427,Hourly Operations,Female,Black or African American,27,N,2026-02-03,0.91,Part-time,20,Admin Campus,N,20220,19820,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0428,Hourly Operations,Female,Black or African American,22,N,2022-12-31,4,Full-time,40,Main Hospital,N,48390,47300,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0429,Senior Management,Male,White,43,N,2021-11-24,5.1,Full-time,40,Outpatient Center,N,226000,213630,0,N,N,Y,N,Y,N,Y,Y,PPO,Employee + Spouse,20700,12834,7866,0,3400,Y,16234
+E0430,Administrative,Male,Hispanic or Latino,69,Y,2016-06-28,10.51,Full-time,40,Main Hospital,N,61640,58350,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0431,Hourly Operations,Female,Black or African American,51,N,2025-05-15,1.63,Full-time,42,Main Hospital,N,37750,36420,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0432,Professional/Technical,Female,Hispanic or Latino,47,N,2016-12-08,10.06,Full-time,40,Admin Campus,N,101170,95840,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,1200,Y,9078
+E0433,Professional/Technical,Male,Black or African American,52,N,2016-12-13,10.05,Full-time,40,Outpatient Center,N,91830,90010,0,N,N,N,N,N,N,N,Y,PPO,Employee + Child(ren),18180,11272,6908,0,600,Y,11872
+E0434,Professional/Technical,Male,White,44,N,2017-05-30,9.59,Full-time,40,Admin Campus,N,119590,114440,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0435,Supervisor,Male,White,59,N,2020-02-02,6.91,Full-time,40,Main Hospital,N,76330,73420,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,2000,Y,20476
+E0436,Professional/Technical,Male,Hispanic or Latino,43,N,2021-05-16,5.63,Full-time,37.5,Outpatient Center,N,124920,119200,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,600,N,600
+E0437,Professional/Technical,Female,Hispanic or Latino,56,N,2018-06-25,8.52,Full-time,37.5,Outpatient Center,N,121150,116530,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0438,Professional/Technical,Male,White,37,N,2022-01-18,4.95,Full-time,40,Main Hospital,N,114410,109870,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0439,Administrative,Female,White,61,N,2026-06-22,0.53,Full-time,37.5,Main Hospital,N,55910,54000,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0440,Supervisor,Male,White,26,N,2018-12-31,8,Full-time,40,Main Hospital,N,67780,64150,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0441,Hourly Operations,Male,White,37,N,2021-08-20,5.36,Full-time,37.5,Main Hospital,N,39200,37580,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,2000,Y,9878
+E0442,Professional/Technical,Female,White,23,N,2022-05-15,4.63,Full-time,40,Main Hospital,N,71310,67320,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0443,Professional/Technical,Female,White,32,N,2024-02-11,2.89,Full-time,37.5,Main Hospital,N,98910,95460,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0444,Professional/Technical,Male,White,58,N,2014-12-15,12.04,Full-time,40,Main Hospital,N,116710,111720,0,N,N,N,N,Y,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0445,Administrative,Male,Asian,54,N,2026-04-05,0.74,Full-time,40,Main Hospital,N,54930,52190,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Child(ren),18180,11272,6908,0,0,Y,11272
+E0446,Supervisor,Male,White,61,N,2026-08-01,0.42,Full-time,40,Outpatient Center,N,85540,82210,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0447,Supervisor,Male,White,66,N,2014-05-17,12.62,Full-time,40,Main Hospital,N,101660,97690,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0448,Hourly Operations,Female,Two or More Races,48,N,2021-04-17,5.71,Full-time,40,Outpatient Center,N,38130,36560,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,2000,Y,20476
+E0449,Hourly Operations,Female,Hispanic or Latino,66,N,2024-04-24,2.69,Full-time,42,Admin Campus,N,27660,26350,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0450,Hourly Operations,Male,Hispanic or Latino,24,N,2020-12-31,6,Full-time,42,Outpatient Center,N,37410,36230,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0451,Administrative,Female,Hispanic or Latino,46,N,2026-11-14,0.13,Full-time,42,Main Hospital,N,65260,62810,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0452,Professional/Technical,Male,White,63,Y,2022-11-07,4.15,Full-time,40,Outpatient Center,N,105600,102170,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0453,Administrative,Female,White,32,N,2023-03-30,3.76,Full-time,40,Admin Campus,N,52560,51020,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0454,Senior Management,Female,White,47,N,2016-05-07,10.65,Full-time,40,Outpatient Center,N,305750,288470,0,N,N,Y,N,Y,N,Y,Y,PPO,Employee Only,10100,7878,2222,0,600,Y,8478
+E0455,Professional/Technical,Male,Asian,38,N,2026-02-05,0.9,Full-time,40,Outpatient Center,N,131420,124450,0,N,N,N,N,Y,Y,N,Y,PPO,Family,29800,18476,11324,0,2750,Y,21226
+E0456,Administrative,Female,Hispanic or Latino,58,N,2018-12-31,8,Full-time,40,Admin Campus,N,66110,63910,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0457,Administrative,Female,Black or African American,52,N,2007-12-30,19,Full-time,37.5,Admin Campus,N,58220,55130,0,N,N,N,N,N,N,N,Y,PPO,Employee + Child(ren),18180,11272,6908,0,0,Y,11272
+E0458,Hourly Operations,Female,Hispanic or Latino,42,N,2026-10-17,0.21,Full-time,37.5,Main Hospital,N,31740,30240,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0459,Professional/Technical,Male,Black or African American,26,N,2021-11-27,5.09,Full-time,40,Admin Campus,N,113040,109830,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0460,Professional/Technical,Male,Asian,33,N,2012-01-01,15,Full-time,40,Outpatient Center,N,90360,88520,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0461,Supervisor,Male,White,33,N,2014-10-08,12.23,Full-time,40,Outpatient Center,N,72510,68680,0,N,N,N,N,N,N,N,Y,PPO,Employee + Spouse,20700,12834,7866,0,0,Y,12834
+E0462,Administrative,Female,White,46,N,2025-01-05,1.98,Full-time,40,Admin Campus,N,41430,39780,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,2750,Y,10628
+E0463,Professional/Technical,Female,Asian,51,N,2020-01-06,6.98,Full-time,42,Outpatient Center,N,112410,107080,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0464,Professional/Technical,Male,White,33,N,2020-05-15,6.63,Full-time,40,Main Hospital,N,104790,100210,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0465,Supervisor,Male,White,43,N,2021-07-02,5.5,Full-time,40,Outpatient Center,N,71770,69410,0,N,N,N,N,N,N,N,Y,PPO,Employee + Spouse,20700,12834,7866,0,0,Y,12834
+E0466,Senior Management,Male,White,52,N,2017-10-05,9.24,Full-time,40,Outpatient Center,N,205860,200710,0,N,N,Y,N,Y,N,Y,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0467,Professional/Technical,Male,White,31,N,2013-12-31,13,Full-time,40,Main Hospital,N,156150,150630,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0468,Professional/Technical,Female,White,25,N,2023-07-30,3.42,Full-time,40,Admin Campus,N,147300,141100,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0469,Professional/Technical,Female,Asian,29,N,2026-10-20,0.2,Full-time,40,Outpatient Center,N,114770,108980,0,N,N,N,N,Y,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0470,Hourly Operations,Male,Black or African American,24,N,2026-05-28,0.59,Full-time,37.5,Main Hospital,N,39310,38330,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,600,N,600
+E0471,Senior Management,Male,Black or African American,57,N,2024-05-04,2.66,Full-time,40,Admin Campus,N,182320,174710,0,N,N,Y,N,Y,Y,Y,Y,PPO,Family,29800,18476,11324,0,3400,Y,21876
+E0472,Administrative,Male,White,58,N,2026-11-02,0.16,Full-time,40,Admin Campus,N,44550,42110,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0473,Professional/Technical,Female,Black or African American,48,N,2022-05-20,4.62,Full-time,40,Admin Campus,N,130240,127020,0,N,N,N,N,Y,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0474,Hourly Operations,Female,Black or African American,61,N,2026-02-13,0.88,Full-time,40,Admin Campus,N,36160,34400,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0475,Professional/Technical,Male,White,65,N,2018-06-10,8.56,Full-time,40,Admin Campus,N,120440,114400,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0476,Administrative,Female,White,36,N,2008-12-31,18,Full-time,40,Admin Campus,N,47710,46580,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0477,Professional/Technical,Male,White,36,N,2012-02-05,14.9,Full-time,40,Outpatient Center,N,105900,101730,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,1200,N,1200
+E0478,Professional/Technical,Male,Black or African American,26,N,2025-11-03,1.16,Full-time,42,Main Hospital,N,128430,123110,0,N,N,N,N,Y,Y,N,Y,PPO,Employee + Spouse,20700,12834,7866,0,0,Y,12834
+E0479,Professional/Technical,Female,White,22,N,2023-03-24,3.77,Full-time,40,Main Hospital,N,98930,95640,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0480,Administrative,Male,Hispanic or Latino,51,N,2026-08-07,0.4,Full-time,40,Main Hospital,N,49100,47190,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Spouse,20700,12834,7866,0,0,Y,12834
+E0481,Administrative,Male,White,29,N,2016-01-01,11,Full-time,40,Admin Campus,N,45290,43750,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0482,Professional/Technical,Male,White,29,N,2025-10-26,1.18,Full-time,40,Main Hospital,N,116030,113600,0,N,N,N,N,Y,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0483,Hourly Operations,Female,Black or African American,34,N,2026-07-17,0.46,Part-time,17,Outpatient Center,N,20460,19670,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0484,Professional/Technical,Male,White,39,N,2024-08-21,2.36,Full-time,40,Admin Campus,N,126070,120740,0,N,N,N,N,Y,Y,N,Y,,,0,0,0,0,0,N,0
+E0485,Supervisor,Female,Black or African American,35,N,2026-10-05,0.24,Full-time,40,Main Hospital,N,77270,73010,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,2000,Y,20476
+E0486,Hourly Operations,Female,Hispanic or Latino,32,N,2026-06-16,0.54,Full-time,40,Main Hospital,N,33060,32310,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0487,Hourly Operations,Female,White,56,Y,2025-06-08,1.56,Full-time,37.5,Outpatient Center,N,44100,42480,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0488,Hourly Operations,Female,White,20,N,2025-06-10,1.56,Full-time,37.5,Outpatient Center,N,34790,33110,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,1200,Y,9078
+E0489,Administrative,Male,White,28,N,2023-09-26,3.26,Full-time,40,Admin Campus,N,34630,33560,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0490,Administrative,Male,White,48,N,2025-12-26,1.01,Full-time,40,Admin Campus,N,54940,51860,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0491,Hourly Operations,Male,White,19,N,2025-12-31,1,Full-time,40,Admin Campus,N,34640,33520,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0492,Professional/Technical,Female,Asian,52,Y,2024-12-12,2.05,Full-time,42,Admin Campus,N,112890,106700,0,N,N,N,N,Y,Y,N,Y,PPO,Family,29800,18476,11324,0,2750,Y,21226
+E0493,Supervisor,Male,White,49,N,2024-11-02,2.16,Full-time,37.5,Admin Campus,N,72290,69500,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0494,Administrative,Male,White,23,N,2025-08-18,1.37,Full-time,40,Main Hospital,N,54500,52720,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0495,Supervisor,Female,White,59,N,2016-10-21,10.19,Full-time,37.5,Outpatient Center,N,66100,63100,0,N,N,N,N,N,N,N,Y,PPO,Employee + Spouse,20700,12834,7866,0,0,Y,12834
+E0496,Administrative,Male,Black or African American,29,N,2016-01-01,11,Full-time,40,Main Hospital,N,51130,48600,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0497,Administrative,Female,White,40,N,2020-04-27,6.68,Full-time,40,Outpatient Center,N,53580,50690,0,N,N,N,N,N,N,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476
+E0498,Professional/Technical,Male,Asian,49,N,2025-03-19,1.79,Full-time,42,Admin Campus,N,155780,150980,0,N,N,N,N,Y,Y,N,Y,PPO,Employee Only,10100,7878,2222,0,0,Y,7878
+E0499,Professional/Technical,Male,Black or African American,35,N,2026-11-13,0.13,Full-time,37.5,Outpatient Center,N,124000,117060,0,N,N,N,N,Y,Y,N,Y,PPO,Employee + Spouse,20700,12834,7866,0,2750,Y,15584
+E0500,Administrative,Male,Black or African American,50,N,2026-04-09,0.73,Full-time,40,Admin Campus,N,45400,42980,0,N,N,N,N,N,Y,N,Y,PPO,Family,29800,18476,11324,0,0,Y,18476

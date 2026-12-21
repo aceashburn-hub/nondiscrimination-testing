@@ -1,0 +1,501 @@
+Employee_ID,Job_Class,Gender,Race_Ethnicity,Age,Disability_Self_ID,Hire_Date,Years_of_Service,Employment_Status,Hours_Per_Week,Location,Union_CBA,Compensation_2026,Compensation_2025,Ownership_Pct,Officer,Family_of_5pct_Owner,HCE,Key_Employee,HCI_105h,Plan_Comp_401a17,Excludable_410b,Eligible,Participating,Deferral_Pct_Elected,Elective_Deferral_$,Catch_Up_$,Employer_Match_$,After_Tax_$,SH_Nonelective_$,PS_Allocation_Group,Profit_Sharing_$,Account_Balance_12_31_2025
+E0001,Professional/Technical,Female,White,28,N,2026-06-26,0.51,Full-time,37.5,Main Campus,N,95970,91570,0,N,N,N,N,N,95970,Y,N,N,0,0,0,0,0,0,,0,0
+E0002,Professional/Technical,Male,Hispanic or Latino,34,N,2025-06-30,1.5,Full-time,40,Main Campus,N,105950,103650,0,N,N,N,N,N,105950,N,Y,Y,5,5298,0,4238,0,0,,0,6202
+E0003,Hourly Operations,Female,White,29,N,2026-08-24,0.35,Full-time,40,Main Campus,N,40170,39270,0,N,N,N,N,N,40170,Y,N,N,0,0,0,0,0,0,,0,0
+E0004,Executive,Male,White,53,N,1995-05-18,31.62,Full-time,40,Main Campus,N,361980,345790,22,Y,N,Y,Y,Y,360000,N,Y,Y,6.81,24500,8000,14400,0,0,,0,1154632
+E0005,Professional/Technical,Male,White,51,N,2024-08-18,2.37,Full-time,40,Main Campus,N,77850,74340,0,N,N,N,N,N,77850,N,Y,Y,6,4671,0,3114,0,0,,0,23626
+E0006,Supervisor,Female,White,45,N,2023-04-18,3.7,Full-time,40,South Clinic,N,77990,73980,0,N,N,N,N,N,77990,N,Y,N,0,0,0,0,0,0,,0,3177
+E0007,Professional/Technical,Male,White,19,N,2025-12-31,1,Full-time,40,Main Campus,N,94700,89650,0,N,N,N,N,N,94700,Y,N,N,0,0,0,0,0,0,,0,0
+E0008,Professional/Technical,Female,Hispanic or Latino,36,N,2020-04-17,6.7,Full-time,40,South Clinic,N,91480,88400,0,N,N,N,N,N,91480,N,Y,Y,3,2744,0,2744,0,0,,0,59163
+E0009,Professional/Technical,Female,White,37,Y,2008-01-01,19,Full-time,40,South Clinic,N,101260,96800,0,N,N,N,N,N,101260,N,Y,Y,6,6076,0,4050,0,0,,0,490244
+E0010,Hourly Operations,Female,Hispanic or Latino,23,N,2026-02-18,0.87,Full-time,40,South Clinic,N,39330,37720,0,N,N,N,N,N,39330,Y,N,N,0,0,0,0,0,0,,0,0
+E0011,Administrative,Female,Hispanic or Latino,32,N,2022-12-19,4.03,Full-time,40,Main Campus,N,37050,35690,0,N,Y,Y,N,N,37050,N,Y,Y,6,2223,0,1482,0,0,,0,12261
+E0012,Supervisor,Male,White,54,N,2022-07-25,4.44,Full-time,42,North Clinic,N,89210,85540,0,N,N,N,N,N,89210,N,Y,Y,5,4460,0,3568,0,0,,0,40047
+E0013,Professional/Technical,Male,White,43,N,2022-12-28,4.01,Full-time,37.5,South Clinic,N,108400,103210,0,N,N,N,N,N,108400,N,Y,Y,6,6504,0,4336,0,0,,0,43170
+E0014,Professional/Technical,Male,White,47,N,2022-08-12,4.39,Full-time,40,South Clinic,N,89850,85520,0,N,N,N,N,N,89850,N,Y,N,0,0,0,0,0,0,,0,0
+E0015,Professional/Technical,Female,Asian,48,N,2026-10-03,0.24,Full-time,40,North Clinic,N,109810,104810,0,N,N,N,N,N,109810,Y,N,N,0,0,0,0,0,0,,0,0
+E0016,Professional/Technical,Female,White,32,N,2012-12-31,14,Full-time,40,Main Campus,N,114560,109650,0,N,N,N,N,Y,114560,N,Y,Y,4,4582,0,4009,0,0,,0,150518
+E0017,Professional/Technical,Male,Asian,38,N,2024-11-05,2.15,Full-time,37.5,North Clinic,N,110140,106780,0,N,N,N,N,N,110140,N,Y,Y,5,5507,0,4406,0,0,,0,33317
+E0018,Professional/Technical,Male,White,52,N,2013-05-29,13.59,Full-time,40,Main Campus,N,103240,100470,0,N,N,N,N,N,103240,N,Y,Y,4,4130,0,3614,0,0,,0,69803
+E0019,Professional/Technical,Male,Asian,51,N,2019-08-01,7.42,Full-time,40,South Clinic,N,107340,104640,0,N,N,N,N,N,107340,N,Y,N,0,0,0,0,0,0,,0,0
+E0020,Professional/Technical,Female,Black or African American,34,N,2024-11-23,2.1,Full-time,40,Main Campus,N,115230,112840,0,N,N,N,N,Y,115230,N,Y,Y,5,5762,0,4609,0,0,,0,6684
+E0021,Professional/Technical,Male,Asian,29,N,2026-06-06,0.57,Full-time,42,Main Campus,N,97220,92620,0,N,N,N,N,N,97220,Y,N,N,0,0,0,0,0,0,,0,0
+E0022,Administrative,Female,White,32,N,2021-05-13,5.63,Full-time,40,South Clinic,N,45260,43150,0,N,N,N,N,N,45260,N,Y,Y,4,1810,0,1584,0,0,,0,11685
+E0023,Professional/Technical,Male,White,23,N,2021-12-31,5,Full-time,40,Main Campus,N,98080,94130,0,N,N,N,N,N,98080,N,Y,N,0,0,0,0,0,0,,0,10443
+E0024,Professional/Technical,Male,White,70,N,2024-01-24,2.93,Full-time,40,South Clinic,N,128310,122130,0,N,N,N,N,Y,128310,N,Y,N,0,0,0,0,0,0,,0,0
+E0025,Senior Management,Male,Black or African American,56,N,2026-10-31,0.17,Full-time,40,South Clinic,N,228340,219600,1.5,Y,N,Y,Y,Y,228340,Y,N,N,0,0,0,0,0,0,,0,0
+E0026,Supervisor,Female,Black or African American,32,N,2022-10-08,4.23,Full-time,42,South Clinic,N,86950,82100,0,N,N,N,N,N,86950,N,Y,Y,6,5217,0,3478,0,0,,0,30081
+E0027,Hourly Operations,Female,Asian,32,N,2025-03-13,1.8,Part-time,29,Main Campus,N,35620,34900,0,N,N,N,N,N,35620,N,Y,N,0,0,0,0,0,0,,0,807
+E0028,Professional/Technical,Female,Asian,41,N,2022-08-22,4.36,Full-time,40,Main Campus,N,96320,94080,0,N,N,N,N,N,96320,N,Y,N,0,0,0,0,0,0,,0,0
+E0029,Hourly Operations,Female,Black or African American,40,N,2023-01-29,3.92,Full-time,40,South Clinic,N,33610,31930,0,N,N,N,N,N,33610,N,Y,N,0,0,0,0,0,0,,0,1863
+E0030,Professional/Technical,Male,Black or African American,28,N,2016-12-31,10,Full-time,40,South Clinic,N,96490,93110,0,N,N,N,N,N,96490,N,Y,Y,8,7719,0,3860,0,0,,0,65336
+E0031,Professional/Technical,Male,Hispanic or Latino,48,N,2003-07-18,23.46,Full-time,40,South Clinic,N,105410,103050,0,N,N,N,N,N,105410,N,Y,N,0,0,0,0,0,0,,0,28472
+E0032,Professional/Technical,Male,White,41,N,2020-07-19,6.45,Full-time,37.5,South Clinic,N,99560,96560,0,N,N,N,N,N,99560,N,Y,Y,5,4978,0,3982,0,0,,0,74476
+E0033,Supervisor,Male,Hispanic or Latino,18,N,2026-12-13,0.05,Full-time,37.5,South Clinic,N,56280,55090,0,N,N,N,N,N,56280,Y,N,N,0,0,0,0,0,0,,0,0
+E0034,Hourly Operations,Male,White,34,N,2021-01-14,5.96,Full-time,37.5,South Clinic,N,47840,46700,0,N,N,N,N,N,47840,N,Y,Y,3,1435,0,1435,0,0,,0,23665
+E0035,Administrative,Female,White,38,N,2026-01-29,0.92,Full-time,42,Main Campus,N,52680,50560,0,N,N,N,N,N,52680,Y,N,N,0,0,0,0,0,0,,0,0
+E0036,Professional/Technical,Female,White,54,N,2016-02-16,10.87,Full-time,37.5,North Clinic,N,100510,96390,0,N,N,N,N,N,100510,N,Y,Y,8,8041,0,4020,0,0,,0,163026
+E0037,Hourly Operations,Female,Hispanic or Latino,48,N,2026-10-18,0.2,Seasonal,32,Main Campus,N,29510,28830,0,N,N,N,N,N,29510,Y,N,N,0,0,0,0,0,0,,0,0
+E0038,Hourly Operations,Female,Hispanic or Latino,42,N,2024-11-14,2.13,Part-time,29,North Clinic,N,20730,20200,0,N,N,N,N,N,20730,N,Y,N,0,0,0,0,0,0,,0,0
+E0039,Hourly Operations,Female,Hispanic or Latino,53,N,2026-10-12,0.22,Full-time,40,Main Campus,N,24430,23470,0,N,N,N,N,N,24430,Y,N,N,0,0,0,0,0,0,,0,0
+E0040,Professional/Technical,Female,White,38,N,2010-03-26,16.77,Full-time,40,North Clinic,N,103690,99670,0,N,N,N,N,N,103690,N,Y,Y,6,6221,0,4148,0,0,,0,178655
+E0041,Supervisor,Male,White,47,N,2025-12-15,1.04,Full-time,40,North Clinic,N,85060,81960,0,N,N,N,N,N,85060,N,Y,Y,6,5104,0,3402,0,0,,0,9512
+E0042,Professional/Technical,Male,White,34,N,2026-08-31,0.33,Full-time,40,North Clinic,N,117380,114530,0,N,N,N,N,Y,117380,Y,N,N,0,0,0,0,0,0,,0,0
+E0043,Professional/Technical,Female,White,39,N,2015-03-27,11.76,Full-time,40,Main Campus,N,85840,83070,0,N,N,N,N,N,85840,N,Y,Y,3,2575,0,2575,0,0,,0,84506
+E0044,Hourly Operations,Female,Hispanic or Latino,29,N,2023-10-05,3.24,Seasonal,28,North Clinic,N,31860,30630,0,N,N,N,N,N,31860,N,N,N,0,0,0,0,0,0,,0,0
+E0045,Supervisor,Male,White,28,N,2023-12-07,3.07,Full-time,40,Main Campus,N,55950,52930,0,N,N,N,N,N,55950,N,Y,Y,3,1678,0,1678,0,0,,0,15872
+E0046,Senior Management,Female,Two or More Races,50,N,1994-12-31,32,Full-time,40,South Clinic,N,196140,188100,1.5,Y,N,Y,Y,Y,196140,N,Y,Y,6,11768,0,7846,0,0,,0,1873718
+E0047,Professional/Technical,Male,White,47,N,2026-11-06,0.15,Full-time,40,Main Campus,N,78700,75410,0,N,N,N,N,N,78700,Y,N,N,0,0,0,0,0,0,,0,0
+E0048,Professional/Technical,Male,Two or More Races,62,N,2012-11-14,14.13,Full-time,42,South Clinic,N,126300,121670,0,N,N,N,N,Y,126300,N,Y,Y,3,3789,0,3789,0,0,,0,160933
+E0049,Hourly Operations,Female,Hispanic or Latino,38,N,2024-04-23,2.69,Part-time,15,South Clinic,N,17230,16440,0,N,N,N,N,N,17230,N,Y,N,0,0,0,0,0,0,,0,0
+E0050,Supervisor,Female,Asian,46,N,2026-06-09,0.56,Full-time,37.5,Main Campus,N,82860,80670,0,N,N,N,N,N,82860,Y,N,N,0,0,0,0,0,0,,0,0
+E0051,Professional/Technical,Male,Asian,48,N,2005-08-28,21.34,Full-time,40,South Clinic,N,105740,100450,0,N,N,N,N,N,105740,N,Y,N,0,0,0,0,0,0,,0,0
+E0052,Professional/Technical,Male,White,21,N,2024-01-01,3,Full-time,42,Main Campus,N,117930,112070,0,N,N,N,N,Y,117930,N,Y,N,0,0,0,0,0,0,,0,7159
+E0053,Administrative,Female,Hispanic or Latino,45,N,2024-09-17,2.29,Full-time,40,Main Campus,N,48040,45930,0,N,N,N,N,N,48040,N,Y,Y,6,2882,0,1922,0,0,,0,5928
+E0054,Professional/Technical,Male,White,37,N,2008-01-01,19,Full-time,40,South Clinic,N,87540,85090,0,N,N,N,N,N,87540,N,Y,Y,4,3502,0,3064,0,0,,0,316033
+E0055,Professional/Technical,Female,Asian,29,N,2026-11-27,0.09,Full-time,37.5,North Clinic,N,125080,118690,0,N,N,N,N,Y,125080,Y,N,N,0,0,0,0,0,0,,0,0
+E0056,Supervisor,Male,Hispanic or Latino,51,N,2020-07-31,6.42,Full-time,40,South Clinic,N,87220,83310,0,N,N,N,N,N,87220,N,Y,N,0,0,0,0,0,0,,0,0
+E0057,Supervisor,Female,Black or African American,38,N,2021-05-18,5.62,Full-time,37.5,South Clinic,N,90340,88540,0,N,N,N,N,N,90340,N,Y,Y,8,7227,0,3614,0,0,,0,101654
+E0058,Hourly Operations,Male,Hispanic or Latino,22,N,2022-12-31,4,Full-time,37.5,North Clinic,N,38520,37190,0,N,N,N,N,N,38520,N,Y,N,0,0,0,0,0,0,,0,0
+E0059,Professional/Technical,Male,White,33,N,2021-04-20,5.7,Full-time,40,Main Campus,N,123420,118190,0,N,N,N,N,Y,123420,N,Y,Y,3,3703,0,3703,0,0,,0,134186
+E0060,Professional/Technical,Male,White,26,N,2026-08-30,0.34,Full-time,40,South Clinic,N,129910,126700,0,N,N,N,N,Y,129910,Y,N,N,0,0,0,0,0,0,,0,0
+E0061,Professional/Technical,Female,White,57,N,2020-10-09,6.23,Full-time,37.5,North Clinic,N,92010,88320,0,N,N,N,N,N,92010,N,Y,N,0,0,0,0,0,0,,0,0
+E0062,Administrative,Female,Black or African American,53,Y,2024-05-07,2.65,Full-time,37.5,Main Campus,N,48200,46020,0,N,N,N,N,N,48200,N,Y,N,0,0,0,0,0,0,,0,0
+E0063,Hourly Operations,Male,Black or African American,27,N,2017-12-31,9,Full-time,40,North Clinic,N,27000,25800,0,N,N,N,N,N,27000,N,Y,Y,3,810,0,810,0,0,,0,30778
+E0064,Senior Management,Female,White,58,N,2018-09-28,8.26,Full-time,37.5,South Clinic,N,170270,162110,0,Y,N,Y,N,Y,170270,N,Y,Y,14.39,24500,8000,6811,0,0,,0,138739
+E0065,Hourly Operations,Female,White,27,N,2026-05-21,0.61,Part-time,21,Main Campus,N,16040,15620,0,N,N,N,N,N,16040,Y,N,N,0,0,0,0,0,0,,0,0
+E0066,Administrative,Female,Hispanic or Latino,45,N,2019-02-08,7.89,Full-time,40,Main Campus,N,46420,43870,0,N,N,N,N,N,46420,N,Y,Y,6,2785,0,1857,0,0,,0,24864
+E0067,Supervisor,Male,White,49,N,1996-01-01,31,Full-time,37.5,North Clinic,N,81980,79400,0,N,N,N,N,N,81980,N,Y,N,0,0,0,0,0,0,,0,0
+E0068,Professional/Technical,Female,White,33,N,2014-05-18,12.62,Full-time,40,South Clinic,N,121070,116730,0,N,N,N,N,Y,121070,N,Y,Y,5,6054,0,4843,0,0,,0,216042
+E0069,Hourly Operations,Female,Hispanic or Latino,47,N,2022-10-24,4.19,Full-time,40,Main Campus,N,28210,27170,0,N,N,N,N,N,28210,N,Y,N,0,0,0,0,0,0,,0,706
+E0070,Supervisor,Male,Hispanic or Latino,68,N,2023-06-03,3.58,Full-time,42,North Clinic,N,83910,81430,0,N,N,N,N,N,83910,N,Y,Y,3,2517,0,2517,0,0,,0,19270
+E0071,Professional/Technical,Female,Hispanic or Latino,33,N,2020-10-31,6.17,Full-time,37.5,North Clinic,N,91960,87370,0,N,N,N,N,N,91960,N,Y,N,0,0,0,0,0,0,,0,0
+E0072,Hourly Operations,Male,Black or African American,42,N,2021-11-30,5.08,Full-time,40,Main Campus,N,37390,35910,0,N,N,N,N,N,37390,N,Y,N,0,0,0,0,0,0,,0,2260
+E0073,Hourly Operations,Female,Hispanic or Latino,49,N,2023-09-07,3.32,Full-time,40,North Clinic,N,30650,29950,0,N,N,N,N,N,30650,N,Y,N,0,0,0,0,0,0,,0,1286
+E0074,Administrative,Female,White,38,N,2021-09-04,5.32,Full-time,42,North Clinic,N,60630,58670,0,N,N,N,N,N,60630,N,Y,N,0,0,0,0,0,0,,0,0
+E0075,Professional/Technical,Female,Asian,56,N,2016-03-10,10.81,Full-time,42,South Clinic,N,100720,98270,0,N,N,N,N,N,100720,N,Y,Y,4,4029,0,3525,0,0,,0,34715
+E0076,Administrative,Female,Black or African American,43,N,2026-10-31,0.17,Full-time,40,South Clinic,N,45800,44060,0,N,N,N,N,N,45800,Y,N,N,0,0,0,0,0,0,,0,0
+E0077,Administrative,Female,Other (AIAN/NHPI),30,N,2020-10-13,6.21,Full-time,40,Main Campus,N,52220,49550,0,N,N,N,N,N,52220,N,Y,Y,3,1567,0,1567,0,0,,0,57584
+E0078,Hourly Operations,Male,White,32,N,2025-03-22,1.78,Full-time,40,Main Campus,N,29140,28560,0,N,N,N,N,N,29140,N,Y,N,0,0,0,0,0,0,,0,0
+E0079,Hourly Operations,Male,Black or African American,34,N,2024-07-17,2.46,Full-time,37.5,Main Campus,N,30990,29770,0,N,N,N,N,N,30990,N,Y,N,0,0,0,0,0,0,,0,0
+E0080,Professional/Technical,Male,White,51,N,2024-11-25,2.1,Full-time,40,South Clinic,N,101880,99310,0,N,N,N,N,N,101880,N,Y,N,0,0,0,0,0,0,,0,0
+E0081,Administrative,Female,White,30,N,2026-10-26,0.18,Full-time,40,South Clinic,N,46470,44380,0,N,N,N,N,N,46470,Y,N,N,0,0,0,0,0,0,,0,0
+E0082,Supervisor,Female,White,34,N,2022-03-05,4.82,Full-time,42,North Clinic,N,91920,89480,0,N,N,N,N,N,91920,N,Y,Y,4,3677,0,3217,0,0,,0,101018
+E0083,Administrative,Female,Hispanic or Latino,37,N,2025-11-19,1.11,Full-time,40,South Clinic,N,46960,45570,0,N,N,N,N,N,46960,N,Y,Y,4,1878,0,1643,0,0,,0,10853
+E0084,Professional/Technical,Male,White,47,N,2013-07-08,13.48,Full-time,42,Main Campus,N,135430,129470,0,N,N,N,N,Y,135430,N,Y,Y,3,4063,0,4063,0,0,,0,194441
+E0085,Hourly Operations,Female,Hispanic or Latino,21,N,2024-01-01,3,Part-time,20,North Clinic,N,19930,18940,0,N,N,N,N,N,19930,N,Y,Y,5,996,0,797,0,0,,0,5447
+E0086,Administrative,Female,White,57,N,2019-02-09,7.89,Full-time,40,North Clinic,N,38260,36310,0,N,N,N,N,N,38260,N,Y,Y,5,1913,0,1530,0,0,,0,19710
+E0087,Professional/Technical,Female,White,51,N,2023-04-06,3.74,Full-time,37.5,North Clinic,N,106740,103630,0,N,N,N,N,N,106740,N,Y,N,0,0,0,0,0,0,,0,0
+E0088,Administrative,Female,Black or African American,30,N,2021-11-16,5.12,Full-time,40,North Clinic,N,51670,49170,0,N,N,N,N,N,51670,N,Y,Y,4,2067,0,1809,0,0,,0,26848
+E0089,Supervisor,Male,White,36,N,2026-01-09,0.97,Full-time,40,South Clinic,N,84300,82640,0,N,N,N,N,N,84300,Y,N,N,0,0,0,0,0,0,,0,0
+E0090,Hourly Operations,Male,White,39,N,2026-03-13,0.8,Seasonal,25,South Clinic,N,25520,24230,0,N,N,N,N,N,25520,Y,N,N,0,0,0,0,0,0,,0,0
+E0091,Professional/Technical,Female,White,60,N,2025-04-18,1.7,Full-time,40,North Clinic,N,129920,126430,0,N,N,N,N,Y,129920,N,Y,Y,5,6496,0,5197,0,0,,0,24877
+E0092,Hourly Operations,Female,White,27,N,2023-02-03,3.91,Full-time,42,Main Campus,N,30070,28440,0,N,N,N,N,N,30070,N,Y,N,0,0,0,0,0,0,,0,0
+E0093,Professional/Technical,Female,White,47,N,2021-12-16,5.04,Full-time,40,Main Campus,N,117850,112230,0,N,N,N,N,Y,117850,N,Y,N,0,0,0,0,0,0,,0,0
+E0094,Administrative,Male,Black or African American,29,N,2020-12-15,6.04,Full-time,40,Main Campus,N,61130,59280,0,N,N,N,N,N,61130,N,Y,N,0,0,0,0,0,0,,0,0
+E0095,Professional/Technical,Male,Asian,23,N,2021-12-31,5,Full-time,37.5,North Clinic,N,96420,93530,0,N,N,N,N,N,96420,N,Y,Y,4,3857,0,3375,0,0,,0,89927
+E0096,Professional/Technical,Male,White,46,Y,2026-11-04,0.16,Full-time,37.5,Main Campus,N,105830,102160,0,N,N,N,N,N,105830,Y,N,N,0,0,0,0,0,0,,0,0
+E0097,Professional/Technical,Female,Asian,38,N,2007-09-18,19.29,Full-time,42,Main Campus,N,104690,99500,0,N,N,N,N,N,104690,N,Y,Y,3,3141,0,3141,0,0,,0,144319
+E0098,Hourly Operations,Female,White,25,N,2020-05-05,6.66,Part-time,18,South Clinic,N,17350,16680,0,N,N,N,N,N,17350,N,Y,Y,6,1041,0,694,0,0,,0,16170
+E0099,Hourly Operations,Female,Hispanic or Latino,33,N,2012-01-01,15,Full-time,40,Main Campus,N,41390,39320,0,N,N,N,N,N,41390,N,Y,Y,5,2070,0,1656,0,0,,0,54224
+E0100,Hourly Operations,Female,Hispanic or Latino,48,N,2025-01-09,1.97,Full-time,42,Main Campus,N,40780,39270,0,N,N,N,N,N,40780,N,Y,Y,3,1223,0,1223,0,0,,0,8319
+E0101,Supervisor,Male,Hispanic or Latino,59,N,2019-07-19,7.45,Full-time,42,South Clinic,N,86810,82770,0,N,N,N,N,N,86810,N,Y,N,0,0,0,0,0,0,,0,0
+E0102,Professional/Technical,Female,White,46,N,2025-12-24,1.02,Full-time,40,South Clinic,N,94420,91110,0,N,N,N,N,N,94420,N,Y,Y,5,4721,0,3777,0,0,,0,18198
+E0103,Administrative,Male,Black or African American,35,N,2026-09-21,0.28,Full-time,40,Main Campus,N,62990,60190,0,N,N,N,N,N,62990,Y,N,N,0,0,0,0,0,0,,0,0
+E0104,Professional/Technical,Female,Black or African American,49,N,2024-05-13,2.63,Full-time,40,North Clinic,N,120660,115500,0,N,N,N,N,Y,120660,N,Y,N,0,0,0,0,0,0,,0,0
+E0105,Professional/Technical,Male,White,40,N,2024-10-14,2.21,Full-time,42,South Clinic,N,97730,93930,0,N,N,N,N,N,97730,N,Y,N,0,0,0,0,0,0,,0,2130
+E0106,Professional/Technical,Male,White,46,N,2026-11-16,0.12,Full-time,40,North Clinic,N,93710,88590,0,N,N,N,N,N,93710,Y,N,N,0,0,0,0,0,0,,0,0
+E0107,Senior Management,Male,White,51,N,2011-07-30,15.42,Full-time,40,Main Campus,N,162930,155650,0,Y,N,N,N,Y,162930,N,Y,Y,3,4888,0,4888,0,0,,0,353749
+E0108,Hourly Operations,Female,White,31,N,2026-06-15,0.54,Full-time,42,Main Campus,N,32800,31370,0,N,N,N,N,N,32800,Y,N,N,0,0,0,0,0,0,,0,0
+E0109,Supervisor,Male,White,57,N,2020-09-23,6.27,Full-time,40,South Clinic,N,83620,79810,0,N,N,N,N,N,83620,N,Y,Y,3,2509,0,2509,0,0,,0,57900
+E0110,Hourly Operations,Female,White,18,N,2026-12-13,0.05,Full-time,37.5,South Clinic,N,51010,49070,0,N,N,N,N,N,51010,Y,N,N,0,0,0,0,0,0,,0,0
+E0111,Supervisor,Male,Asian,31,N,2024-10-12,2.22,Full-time,40,North Clinic,N,86930,84070,0,N,N,N,N,N,86930,N,Y,Y,6,5216,0,3477,0,0,,0,9509
+E0112,Professional/Technical,Female,White,44,N,2022-01-31,4.91,Full-time,40,North Clinic,N,117040,113920,0,N,N,N,N,Y,117040,N,Y,N,0,0,0,0,0,0,,0,0
+E0113,Professional/Technical,Female,White,64,N,2026-09-06,0.32,Full-time,40,North Clinic,N,111980,106300,0,N,N,N,N,Y,111980,Y,N,N,0,0,0,0,0,0,,0,0
+E0114,Hourly Operations,Female,Hispanic or Latino,52,N,2026-12-13,0.05,Full-time,40,South Clinic,N,39090,36980,0,N,N,N,N,N,39090,Y,N,N,0,0,0,0,0,0,,0,0
+E0115,Professional/Technical,Male,White,49,Y,2024-04-07,2.73,Full-time,40,South Clinic,N,100960,95760,0,N,N,N,N,N,100960,N,Y,Y,6,6058,0,4038,0,0,,0,31168
+E0116,Hourly Operations,Female,Hispanic or Latino,39,N,2023-08-31,3.33,Full-time,40,Main Campus,N,32920,31540,0,N,N,N,N,N,32920,N,Y,Y,4,1317,0,1152,0,0,,0,7638
+E0117,Hourly Operations,Female,White,39,N,2026-11-28,0.09,Full-time,40,South Clinic,N,38780,38020,0,N,N,N,N,N,38780,Y,N,N,0,0,0,0,0,0,,0,0
+E0118,Administrative,Male,Asian,51,N,2012-02-12,14.88,Full-time,42,North Clinic,N,47120,45420,0,N,N,N,N,N,47120,N,Y,Y,3,1414,0,1414,0,0,,0,69862
+E0119,Professional/Technical,Male,Asian,50,Y,2026-09-15,0.29,Full-time,40,North Clinic,N,127140,124370,0,N,N,N,N,Y,127140,Y,N,N,0,0,0,0,0,0,,0,0
+E0120,Hourly Operations,Male,Hispanic or Latino,35,N,2024-10-27,2.18,Full-time,37.5,South Clinic,N,27520,26580,0,N,N,N,N,N,27520,N,Y,Y,4,1101,0,963,0,0,,0,4349
+E0121,Hourly Operations,Female,Black or African American,35,N,2026-06-27,0.51,Full-time,40,South Clinic,N,40380,39130,0,N,N,N,N,N,40380,Y,N,N,0,0,0,0,0,0,,0,0
+E0122,Professional/Technical,Female,White,20,N,2026-08-20,0.36,Full-time,37.5,North Clinic,N,93660,90930,0,N,N,N,N,N,93660,Y,N,N,0,0,0,0,0,0,,0,0
+E0123,Professional/Technical,Male,White,39,N,2024-03-27,2.76,Full-time,37.5,North Clinic,N,119380,113900,0,N,N,N,N,Y,119380,N,Y,Y,6,7163,0,4775,0,0,,0,66684
+E0124,Hourly Operations,Female,White,21,N,2024-11-06,2.15,Full-time,40,North Clinic,N,38600,37480,0,N,N,N,N,N,38600,N,Y,N,0,0,0,0,0,0,,0,1437
+E0125,Hourly Operations,Female,Hispanic or Latino,51,Y,2025-12-21,1.03,Part-time,27,North Clinic,N,23430,22780,0,N,N,N,N,N,23430,N,Y,Y,4,937,0,820,0,0,,0,2305
+E0126,Professional/Technical,Male,White,41,N,2022-10-28,4.18,Full-time,40,Main Campus,N,99450,94430,0,N,N,N,N,N,99450,N,Y,N,0,0,0,0,0,0,,0,0
+E0127,Professional/Technical,Male,Black or African American,32,N,2012-12-31,14,Full-time,40,North Clinic,N,125500,120680,0,N,N,N,N,Y,125500,N,Y,N,0,0,0,0,0,0,,0,0
+E0128,Professional/Technical,Female,White,33,N,2023-10-29,3.17,Full-time,42,South Clinic,N,109830,107370,0,N,N,N,N,N,109830,N,Y,Y,6,6590,0,4393,0,0,,0,67216
+E0129,Professional/Technical,Male,White,36,N,2024-07-01,2.5,Full-time,37.5,Main Campus,N,99030,94510,0,N,N,N,N,N,99030,N,Y,Y,4,3961,0,3466,0,0,,0,37744
+E0130,Hourly Operations,Male,White,42,N,2025-10-25,1.18,Full-time,40,South Clinic,N,43460,42460,0,N,N,N,N,N,43460,N,Y,Y,4,1738,0,1521,0,0,,0,10407
+E0131,Supervisor,Male,White,35,N,2020-09-19,6.28,Full-time,42,Main Campus,N,62800,60450,0,N,N,N,N,N,62800,N,Y,N,0,0,0,0,0,0,,0,3752
+E0132,Supervisor,Male,White,57,N,2025-10-20,1.2,Full-time,40,Main Campus,N,62320,60390,0,N,N,N,N,N,62320,N,Y,N,0,0,0,0,0,0,,0,2406
+E0133,Professional/Technical,Female,Asian,44,N,2020-12-30,6,Full-time,40,North Clinic,N,101320,97960,0,N,N,N,N,N,101320,N,Y,N,0,0,0,0,0,0,,0,0
+E0134,Supervisor,Female,White,65,N,2025-12-01,1.08,Full-time,42,Main Campus,N,75950,73580,0,N,N,N,N,N,75950,N,Y,N,0,0,0,0,0,0,,0,0
+E0135,Senior Management,Male,White,44,Y,2004-05-13,22.63,Full-time,42,Main Campus,N,191740,181790,0,Y,N,Y,N,Y,191740,N,Y,Y,8,15339,0,7670,0,0,,0,418801
+E0136,Professional/Technical,Male,Hispanic or Latino,49,N,2026-11-29,0.09,Full-time,40,Main Campus,N,119060,116530,0,N,N,N,N,Y,119060,Y,N,N,0,0,0,0,0,0,,0,0
+E0137,Administrative,Female,Hispanic or Latino,52,N,2025-04-16,1.71,Full-time,40,Main Campus,N,57220,55500,0,N,N,N,N,N,57220,N,Y,Y,4,2289,0,2003,0,0,,0,4697
+E0138,Professional/Technical,Male,White,47,N,2022-10-10,4.22,Full-time,40,South Clinic,N,100130,95280,0,N,N,N,N,N,100130,N,Y,N,0,0,0,0,0,0,,0,6519
+E0139,Professional/Technical,Male,Black or African American,47,N,2016-05-26,10.6,Full-time,40,South Clinic,N,112720,107950,0,N,N,N,N,Y,112720,N,Y,N,0,0,0,0,0,0,,0,27352
+E0140,Professional/Technical,Male,White,42,N,2012-06-14,14.55,Full-time,40,South Clinic,N,115740,112500,0,N,N,N,N,Y,115740,N,Y,Y,3,3472,0,3472,0,0,,0,103147
+E0141,Hourly Operations,Female,Hispanic or Latino,39,N,2021-08-01,5.42,Full-time,42,Main Campus,N,47710,45560,0,N,N,N,N,N,47710,N,Y,N,0,0,0,0,0,0,,0,0
+E0142,Professional/Technical,Male,White,46,N,2005-12-18,21.03,Full-time,40,North Clinic,N,110600,106450,0,N,N,N,N,Y,110600,N,Y,N,0,0,0,0,0,0,,0,0
+E0143,Professional/Technical,Female,White,42,N,2025-10-18,1.2,Full-time,40,North Clinic,N,166420,160970,0,N,N,Y,N,Y,166420,N,Y,Y,6,9985,0,6657,0,0,,0,24077
+E0144,Hourly Operations,Female,Hispanic or Latino,36,N,2026-11-09,0.14,Full-time,40,Main Campus,N,37230,35820,0,N,N,N,N,N,37230,Y,N,N,0,0,0,0,0,0,,0,0
+E0145,Administrative,Female,White,45,N,2019-05-19,7.62,Full-time,40,Main Campus,N,53910,52840,0,N,N,N,N,N,53910,N,Y,Y,4,2156,0,1887,0,0,,0,28197
+E0146,Professional/Technical,Female,White,50,N,2025-06-25,1.52,Full-time,40,North Clinic,N,116030,109600,0,N,N,N,N,Y,116030,N,Y,Y,6,6962,0,4641,0,0,,0,13609
+E0147,Professional/Technical,Female,Asian,43,Y,2018-06-16,8.54,Full-time,40,South Clinic,N,75510,71730,0,N,N,N,N,N,75510,N,Y,N,0,0,0,0,0,0,,0,11479
+E0148,Hourly Operations,Male,Black or African American,36,N,2022-02-11,4.88,Full-time,40,Main Campus,N,41300,40090,0,N,N,N,N,N,41300,N,Y,Y,6,2478,0,1652,0,0,,0,15618
+E0149,Administrative,Female,Black or African American,37,N,2010-04-11,16.72,Full-time,42,Main Campus,N,54010,51130,0,N,N,N,N,N,54010,N,Y,Y,6,3241,0,2160,0,0,,0,66992
+E0150,Professional/Technical,Male,White,47,Y,2026-12-13,0.05,Full-time,40,North Clinic,N,104870,102580,0,N,N,N,N,N,104870,Y,N,N,0,0,0,0,0,0,,0,0
+E0151,Senior Management,Male,White,47,N,2021-02-26,5.84,Full-time,37.5,South Clinic,N,151600,144900,0,Y,N,N,N,Y,151600,N,Y,Y,5,7580,0,6064,0,0,,0,91006
+E0152,Professional/Technical,Male,White,25,N,2025-11-14,1.13,Full-time,40,North Clinic,N,91080,86160,0,N,N,N,N,N,91080,N,Y,Y,3,2732,0,2732,0,0,,0,8707
+E0153,Professional/Technical,Female,White,29,N,2021-02-05,5.9,Full-time,37.5,North Clinic,N,93150,88060,0,N,N,N,N,N,93150,N,Y,Y,8,7452,0,3726,0,0,,0,33227
+E0154,Administrative,Male,Hispanic or Latino,42,N,2017-11-04,9.16,Full-time,40,North Clinic,N,47970,46080,0,N,N,N,N,N,47970,N,Y,N,0,0,0,0,0,0,,0,0
+E0155,Professional/Technical,Male,White,26,N,2021-04-15,5.71,Full-time,42,South Clinic,N,98460,94140,0,N,N,N,N,N,98460,N,Y,Y,3,2954,0,2954,0,0,,0,60490
+E0156,Supervisor,Male,White,34,N,2024-04-03,2.74,Full-time,40,South Clinic,N,61310,59420,0,N,N,N,N,N,61310,N,Y,Y,3,1839,0,1839,0,0,,0,16785
+E0157,Professional/Technical,Male,White,25,N,2024-05-25,2.6,Full-time,40,South Clinic,N,128730,125130,0,N,N,N,N,Y,128730,N,Y,Y,5,6436,0,5149,0,0,,0,58224
+E0158,Professional/Technical,Male,Asian,45,N,2021-01-26,5.93,Full-time,40,North Clinic,N,89930,87950,0,N,N,N,N,N,89930,N,Y,Y,3,2698,0,2698,0,0,,0,30623
+E0159,Administrative,Male,White,36,N,2014-12-18,12.04,Full-time,42,North Clinic,N,78880,76080,0,N,N,N,N,N,78880,N,Y,N,0,0,0,0,0,0,,0,10952
+E0160,Professional/Technical,Female,White,45,N,2020-12-11,6.05,Full-time,42,North Clinic,N,98490,93930,0,N,N,N,N,N,98490,N,Y,Y,5,4924,0,3939,0,0,,0,107474
+E0161,Administrative,Female,White,39,N,2023-05-19,3.62,Full-time,40,South Clinic,N,43530,41530,0,N,N,N,N,N,43530,N,Y,Y,3,1306,0,1306,0,0,,0,15995
+E0162,Professional/Technical,Male,White,43,N,2025-08-18,1.37,Full-time,37.5,South Clinic,N,90300,85220,0,N,N,N,N,N,90300,N,Y,Y,8,7224,0,3612,0,0,,0,12941
+E0163,Administrative,Female,Hispanic or Latino,46,N,2016-02-05,10.9,Full-time,40,South Clinic,N,58900,56370,0,N,N,N,N,N,58900,N,Y,Y,6,3534,0,2356,0,0,,0,63326
+E0164,Professional/Technical,Male,White,30,N,2020-07-28,6.43,Full-time,42,Main Campus,N,128160,124900,0,N,N,N,N,Y,128160,N,Y,Y,4,5126,0,4485,0,0,,0,103344
+E0165,Professional/Technical,Male,Hispanic or Latino,53,N,2018-12-19,8.03,Full-time,40,North Clinic,N,135460,131540,0,N,N,N,N,Y,135460,N,Y,Y,3,4064,0,4064,0,0,,0,169719
+E0166,Hourly Operations,Female,Asian,49,N,2014-09-13,12.3,Full-time,37.5,South Clinic,N,37230,36300,0,N,N,N,N,N,37230,N,Y,Y,8,2978,0,1489,0,0,,0,73813
+E0167,Senior Management,Female,White,53,N,2006-10-17,20.21,Full-time,40,Main Campus,N,176180,169320,0,Y,N,Y,N,Y,176180,N,Y,Y,8,14094,0,7047,0,0,,0,112037
+E0168,Hourly Operations,Male,White,37,N,2025-01-16,1.95,Full-time,37.5,North Clinic,N,37600,35740,0,N,N,N,N,N,37600,N,Y,N,0,0,0,0,0,0,,0,0
+E0169,Senior Management,Male,White,53,Y,2013-04-20,13.7,Full-time,40,North Clinic,N,200840,195900,0,Y,N,Y,N,Y,200840,N,Y,Y,6,12050,0,8034,0,0,,0,169958
+E0170,Professional/Technical,Male,White,37,N,2019-01-13,7.96,Full-time,40,South Clinic,N,111060,105880,0,N,N,N,N,Y,111060,N,Y,N,0,0,0,0,0,0,,0,0
+E0171,Professional/Technical,Male,White,38,N,2006-12-31,20,Full-time,40,North Clinic,N,149240,142010,0,N,N,N,N,Y,149240,N,Y,N,0,0,0,0,0,0,,0,0
+E0172,Senior Management,Male,White,53,N,2023-03-24,3.77,Full-time,37.5,North Clinic,N,171810,165930,0,N,N,Y,N,Y,171810,N,Y,Y,6,10309,0,6872,0,0,,0,32908
+E0173,Supervisor,Female,Hispanic or Latino,29,N,2022-04-16,4.71,Full-time,42,North Clinic,N,99380,95150,0,N,N,N,N,N,99380,N,Y,Y,6,5963,0,3975,0,0,,0,53604
+E0174,Hourly Operations,Female,White,37,N,2025-10-23,1.19,Full-time,40,South Clinic,N,39470,37410,0,N,N,N,N,N,39470,N,Y,N,0,0,0,0,0,0,,0,1358
+E0175,Hourly Operations,Female,Two or More Races,35,N,2013-05-17,13.62,Full-time,40,North Clinic,N,34610,32690,0,N,N,N,N,N,34610,N,Y,N,0,0,0,0,0,0,,0,0
+E0176,Professional/Technical,Male,Black or African American,42,N,2023-06-09,3.56,Full-time,42,Main Campus,N,124670,118720,0,N,N,N,N,Y,124670,N,Y,Y,4,4987,0,4364,0,0,,0,26383
+E0177,Professional/Technical,Female,White,45,N,2024-04-03,2.74,Full-time,40,Main Campus,N,111600,106980,0,N,N,N,N,Y,111600,N,Y,Y,6,6696,0,4464,0,0,,0,13395
+E0178,Professional/Technical,Male,White,36,N,2018-06-08,8.56,Full-time,40,South Clinic,N,116300,110070,0,N,N,N,N,Y,116300,N,Y,Y,6,6978,0,4652,0,0,,0,200425
+E0179,Professional/Technical,Female,White,42,N,2018-08-30,8.34,Full-time,42,Main Campus,N,127040,123770,0,N,N,N,N,Y,127040,N,Y,N,0,0,0,0,0,0,,0,35554
+E0180,Professional/Technical,Male,White,30,N,2025-01-08,1.98,Full-time,40,North Clinic,N,88670,86410,0,N,N,N,N,N,88670,N,Y,Y,3,2660,0,2660,0,0,,0,23247
+E0181,Professional/Technical,Male,White,33,N,2016-11-01,10.16,Full-time,40,North Clinic,N,96990,94680,0,N,N,N,N,N,96990,N,Y,Y,6,5819,0,3880,0,0,,0,106258
+E0182,Hourly Operations,Female,Asian,36,N,2024-07-19,2.45,Full-time,40,South Clinic,N,39930,37850,0,N,N,N,N,N,39930,N,Y,Y,3,1198,0,1198,0,0,,0,10152
+E0183,Senior Management,Male,White,58,N,2024-01-29,2.92,Full-time,40,North Clinic,N,163800,155110,0,N,N,N,N,Y,163800,N,Y,Y,8,13104,0,6552,0,0,,0,117126
+E0184,Professional/Technical,Female,Asian,39,N,2026-10-12,0.22,Full-time,40,South Clinic,N,78010,73860,0,N,N,N,N,N,78010,Y,N,N,0,0,0,0,0,0,,0,0
+E0185,Hourly Operations,Female,White,43,N,2024-05-31,2.58,Part-time,17,South Clinic,N,12710,12150,0,N,N,N,N,N,12710,N,Y,Y,5,636,0,508,0,0,,0,2598
+E0186,Professional/Technical,Female,Asian,39,N,2015-07-13,11.47,Full-time,40,Main Campus,N,121070,116380,0,N,N,N,N,Y,121070,N,Y,Y,4,4843,0,4238,0,0,,0,197030
+E0187,Hourly Operations,Male,Black or African American,31,N,2020-05-23,6.61,Full-time,37.5,North Clinic,N,44500,42500,0,N,N,N,N,N,44500,N,Y,N,0,0,0,0,0,0,,0,0
+E0188,Hourly Operations,Female,Hispanic or Latino,43,N,2025-06-04,1.57,Part-time,20,North Clinic,N,14540,14030,0,N,N,N,N,N,14540,N,Y,Y,3,436,0,436,0,0,,0,1243
+E0189,Hourly Operations,Female,Black or African American,35,N,2016-09-01,10.33,Full-time,40,North Clinic,N,41990,40470,0,N,N,N,N,N,41990,N,Y,Y,3,1260,0,1260,0,0,,0,31715
+E0190,Professional/Technical,Female,Black or African American,28,N,2023-06-12,3.55,Full-time,40,Main Campus,N,109150,103740,0,N,N,N,N,N,109150,N,Y,Y,4,4366,0,3820,0,0,,0,59608
+E0191,Hourly Operations,Male,Hispanic or Latino,26,Y,2023-05-05,3.66,Part-time,27,Main Campus,N,24160,22940,0,N,N,N,N,N,24160,N,Y,N,0,0,0,0,0,0,,0,0
+E0192,Professional/Technical,Male,Asian,39,N,2014-04-01,12.75,Full-time,37.5,South Clinic,N,81890,77690,0,N,N,N,N,N,81890,N,Y,N,0,0,0,0,0,0,,0,0
+E0193,Professional/Technical,Male,White,19,N,2025-12-31,1,Full-time,40,North Clinic,N,119120,115830,0,N,N,N,N,Y,119120,Y,N,N,0,0,0,0,0,0,,0,0
+E0194,Professional/Technical,Male,White,44,Y,2018-11-19,8.11,Full-time,37.5,Main Campus,N,114430,111250,0,N,N,N,N,Y,114430,N,Y,Y,6,6866,0,4577,0,0,,0,38726
+E0195,Hourly Operations,Female,White,35,N,2026-01-28,0.92,Full-time,40,South Clinic,N,39520,37610,0,N,N,N,N,N,39520,Y,N,N,0,0,0,0,0,0,,0,0
+E0196,Professional/Technical,Male,White,37,N,2010-05-28,16.59,Full-time,40,Main Campus,N,91530,86450,0,N,N,N,N,N,91530,N,Y,N,0,0,0,0,0,0,,0,17326
+E0197,Administrative,Male,White,34,N,2021-03-12,5.8,Full-time,42,North Clinic,N,46190,43580,0,N,N,N,N,N,46190,N,Y,Y,5,2310,0,1848,0,0,,0,24088
+E0198,Professional/Technical,Male,Black or African American,55,N,2020-08-31,6.33,Full-time,37.5,North Clinic,N,112240,108060,0,N,N,N,N,Y,112240,N,Y,N,0,0,0,0,0,0,,0,0
+E0199,Professional/Technical,Female,Hispanic or Latino,28,N,2017-11-21,9.11,Full-time,40,Main Campus,N,127800,121330,0,N,N,N,N,Y,127800,N,Y,N,0,0,0,0,0,0,,0,0
+E0200,Administrative,Female,White,52,N,2024-03-26,2.77,Full-time,37.5,South Clinic,N,63100,60550,0,N,N,N,N,N,63100,N,Y,N,0,0,0,0,0,0,,0,3093
+E0201,Professional/Technical,Male,White,38,N,2019-06-08,7.56,Full-time,40,South Clinic,N,97270,94850,0,N,N,N,N,N,97270,N,Y,Y,4,3891,0,3405,0,0,,0,170761
+E0202,Hourly Operations,Female,Black or African American,35,N,2023-10-11,3.22,Full-time,40,North Clinic,N,28550,27520,0,N,N,N,N,N,28550,N,Y,Y,3,856,0,856,0,0,,0,2499
+E0203,Professional/Technical,Female,White,39,N,2010-08-23,16.36,Full-time,37.5,Main Campus,N,95100,91790,0,N,N,N,N,N,95100,N,Y,Y,3,2853,0,2853,0,0,,0,310442
+E0204,Senior Management,Male,White,46,N,2018-04-03,8.74,Full-time,40,Main Campus,N,166320,162620,0,N,N,Y,N,Y,166320,N,Y,Y,8,13306,0,6653,0,0,,0,125843
+E0205,Supervisor,Female,White,53,N,2026-12-13,0.05,Full-time,37.5,Main Campus,N,89620,84810,0,N,N,N,N,N,89620,Y,N,N,0,0,0,0,0,0,,0,0
+E0206,Professional/Technical,Male,White,52,N,2022-08-16,4.38,Full-time,40,Main Campus,N,132330,126200,0,N,N,N,N,Y,132330,N,Y,Y,5,6616,0,5293,0,0,,0,113154
+E0207,Supervisor,Female,Hispanic or Latino,52,N,2012-10-04,14.24,Full-time,40,North Clinic,N,85670,83110,0,N,N,N,N,N,85670,N,Y,Y,6,5140,0,3427,0,0,,0,224944
+E0208,Professional/Technical,Male,White,28,N,2021-03-19,5.79,Full-time,37.5,North Clinic,N,98930,95400,0,N,N,N,N,N,98930,N,Y,Y,6,5936,0,3957,0,0,,0,120489
+E0209,Professional/Technical,Male,White,35,N,2021-07-25,5.43,Full-time,40,Main Campus,N,132870,128340,0,N,N,N,N,Y,132870,N,Y,Y,6,7972,0,5315,0,0,,0,82459
+E0210,Professional/Technical,Male,White,48,N,2024-04-23,2.69,Full-time,40,South Clinic,N,106290,100750,0,N,N,N,N,N,106290,N,Y,Y,3,3189,0,3189,0,0,,0,20415
+E0211,Hourly Operations,Female,Hispanic or Latino,23,N,2025-11-08,1.14,Full-time,37.5,Main Campus,N,38430,36330,0,N,N,N,N,N,38430,N,Y,Y,4,1537,0,1345,0,0,,0,3868
+E0212,Supervisor,Female,Two or More Races,50,N,2020-11-02,6.16,Full-time,40,North Clinic,N,79700,76520,0,N,N,N,N,N,79700,N,Y,N,0,0,0,0,0,0,,0,0
+E0213,Hourly Operations,Female,Black or African American,36,N,2026-07-04,0.49,Full-time,42,North Clinic,N,25330,24230,0,N,N,N,N,N,25330,Y,N,N,0,0,0,0,0,0,,0,0
+E0214,Hourly Operations,Female,Black or African American,29,N,2016-01-01,11,Full-time,40,Main Campus,N,36380,35070,0,N,N,N,N,N,36380,N,Y,Y,3,1091,0,1091,0,0,,0,66276
+E0215,Professional/Technical,Male,White,50,N,2023-09-03,3.33,Full-time,40,Main Campus,N,82380,79230,0,N,N,N,N,N,82380,N,Y,N,0,0,0,0,0,0,,0,2907
+E0216,Professional/Technical,Female,White,28,N,2023-07-26,3.43,Full-time,40,South Clinic,N,86160,82010,0,N,N,N,N,N,86160,N,Y,Y,4,3446,0,3015,0,0,,0,36129
+E0217,Professional/Technical,Male,White,44,N,2025-03-30,1.75,Full-time,40,North Clinic,N,92550,88140,0,N,N,N,N,N,92550,N,Y,Y,6,5553,0,3702,0,0,,0,19508
+E0218,Hourly Operations,Female,Black or African American,36,N,2026-03-24,0.77,Part-time,23,North Clinic,N,21950,21030,0,N,N,N,N,N,21950,Y,N,N,0,0,0,0,0,0,,0,0
+E0219,Professional/Technical,Male,White,45,N,2024-09-26,2.26,Full-time,37.5,South Clinic,N,85570,80970,0,N,N,N,N,N,85570,N,Y,N,0,0,0,0,0,0,,0,3009
+E0220,Professional/Technical,Female,Black or African American,49,N,2024-09-05,2.32,Full-time,42,North Clinic,N,112140,107620,0,N,N,N,N,Y,112140,N,Y,Y,3,3364,0,3364,0,0,,0,12186
+E0221,Supervisor,Female,White,27,Y,2024-10-15,2.21,Full-time,42,North Clinic,N,68100,66030,0,N,N,N,N,N,68100,N,Y,Y,4,2724,0,2384,0,0,,0,16546
+E0222,Professional/Technical,Female,Hispanic or Latino,38,N,2026-03-09,0.81,Full-time,40,Main Campus,N,133300,130170,0,N,N,N,N,Y,133300,Y,N,N,0,0,0,0,0,0,,0,0
+E0223,Administrative,Female,White,29,N,2016-01-01,11,Full-time,42,North Clinic,N,52540,51160,0,N,N,N,N,N,52540,N,Y,Y,5,2627,0,2102,0,0,,0,124605
+E0224,Hourly Operations,Female,White,20,N,2024-12-31,2,Part-time,18,Main Campus,N,23430,22810,0,N,N,N,N,N,23430,Y,N,N,0,0,0,0,0,0,,0,0
+E0225,Supervisor,Male,White,44,N,2015-02-11,11.89,Full-time,40,South Clinic,N,61760,59440,0,N,N,N,N,N,61760,N,Y,Y,3,1853,0,1853,0,0,,0,173664
+E0226,Hourly Operations,Female,Hispanic or Latino,27,N,2026-08-26,0.35,Full-time,40,South Clinic,N,35110,33300,0,N,N,N,N,N,35110,Y,N,N,0,0,0,0,0,0,,0,0
+E0227,Administrative,Male,White,37,N,2025-06-30,1.5,Full-time,37.5,Main Campus,N,59640,56700,0,N,N,N,N,N,59640,N,Y,Y,8,4771,0,2386,0,0,,0,14218
+E0228,Administrative,Male,White,49,N,2024-01-21,2.94,Full-time,40,Main Campus,N,63790,60190,0,N,N,N,N,N,63790,N,Y,N,0,0,0,0,0,0,,0,5889
+E0229,Supervisor,Male,Asian,32,N,2013-01-24,13.93,Full-time,40,North Clinic,N,67800,66010,0,N,N,N,N,N,67800,N,Y,Y,4,2712,0,2373,0,0,,0,68551
+E0230,Supervisor,Male,White,44,N,2022-01-28,4.92,Full-time,42,North Clinic,N,84660,81530,0,N,N,N,N,N,84660,N,Y,Y,6,5080,0,3386,0,0,,0,40269
+E0231,Professional/Technical,Male,White,32,N,2019-12-11,7.06,Full-time,37.5,South Clinic,N,90760,88370,0,N,N,N,N,N,90760,N,Y,Y,6,5446,0,3630,0,0,,0,50178
+E0232,Hourly Operations,Female,Two or More Races,32,N,2023-03-03,3.83,Full-time,40,South Clinic,N,44590,42280,0,N,N,N,N,N,44590,N,Y,Y,3,1338,0,1338,0,0,,0,27304
+E0233,Hourly Operations,Male,White,30,N,2026-03-18,0.79,Full-time,37.5,Main Campus,N,31810,30850,0,N,N,N,N,N,31810,Y,N,N,0,0,0,0,0,0,,0,0
+E0234,Administrative,Female,White,25,N,2025-04-04,1.74,Full-time,40,South Clinic,N,51870,49590,0,N,N,N,N,N,51870,N,Y,Y,6,3112,0,2075,0,0,,0,6805
+E0235,Hourly Operations,Female,Black or African American,53,N,2016-06-12,10.55,Part-time,16,South Clinic,N,13830,13100,0,N,N,N,N,N,13830,N,Y,N,0,0,0,0,0,0,,0,2209
+E0236,Professional/Technical,Female,White,41,N,2017-03-08,9.82,Full-time,42,Main Campus,N,126870,120120,0,N,N,N,N,Y,126870,N,Y,N,0,0,0,0,0,0,,0,10981
+E0237,Professional/Technical,Female,White,45,N,2022-09-08,4.31,Full-time,42,North Clinic,N,89860,86650,0,N,N,N,N,N,89860,N,Y,Y,4,3594,0,3145,0,0,,0,35556
+E0238,Professional/Technical,Male,White,43,N,2024-01-10,2.97,Full-time,40,South Clinic,N,103550,101370,0,N,N,N,N,N,103550,N,Y,Y,3,3106,0,3106,0,0,,0,29279
+E0239,Professional/Technical,Female,White,32,N,2017-08-27,9.34,Full-time,42,South Clinic,N,110370,104260,0,N,N,N,N,Y,110370,N,Y,N,0,0,0,0,0,0,,0,9656
+E0240,Professional/Technical,Female,White,41,N,2025-07-03,1.49,Full-time,40,South Clinic,N,106960,101910,0,N,N,N,N,N,106960,N,Y,Y,4,4278,0,3743,0,0,,0,5831
+E0241,Administrative,Female,White,36,N,2024-09-23,2.27,Full-time,37.5,Main Campus,N,44530,43600,0,N,N,N,N,N,44530,N,Y,N,0,0,0,0,0,0,,0,0
+E0242,Professional/Technical,Male,Hispanic or Latino,24,N,2023-04-03,3.75,Full-time,40,North Clinic,N,109070,106440,0,N,N,N,N,N,109070,N,Y,Y,8,8726,0,4363,0,0,,0,51638
+E0243,Professional/Technical,Male,White,38,N,2009-11-15,17.13,Full-time,42,North Clinic,N,110120,107230,0,N,N,N,N,N,110120,N,Y,N,0,0,0,0,0,0,,0,84099
+E0244,Hourly Operations,Female,Black or African American,31,N,2025-06-13,1.55,Full-time,40,Main Campus,N,33170,31870,0,N,N,N,N,N,33170,N,Y,N,0,0,0,0,0,0,,0,458
+E0245,Supervisor,Male,Two or More Races,33,N,2024-07-17,2.46,Full-time,40,North Clinic,N,67590,65480,0,N,N,N,N,N,67590,N,Y,Y,5,3380,0,2704,0,0,,0,19878
+E0246,Professional/Technical,Female,Hispanic or Latino,32,N,2020-02-01,6.91,Full-time,40,South Clinic,N,90130,85350,0,N,N,N,N,N,90130,N,Y,Y,5,4506,0,3605,0,0,,0,62544
+E0247,Professional/Technical,Male,White,30,Y,2019-12-15,7.04,Full-time,40,North Clinic,N,109650,105770,0,N,N,N,N,N,109650,N,Y,N,0,0,0,0,0,0,,0,8019
+E0248,Professional/Technical,Female,White,47,N,2011-03-14,15.8,Full-time,42,Main Campus,N,109410,104630,0,N,N,N,N,N,109410,N,Y,N,0,0,0,0,0,0,,0,22150
+E0249,Professional/Technical,Male,Black or African American,37,N,2026-12-11,0.05,Full-time,40,South Clinic,N,143720,138110,0,N,N,N,N,Y,143720,Y,N,N,0,0,0,0,0,0,,0,0
+E0250,Hourly Operations,Female,Hispanic or Latino,23,Y,2022-08-23,4.36,Full-time,40,South Clinic,N,32990,31370,0,N,N,N,N,N,32990,N,Y,Y,5,1650,0,1320,0,0,,0,14350
+E0251,Hourly Operations,Female,Asian,27,N,2024-12-23,2.02,Full-time,37.5,South Clinic,N,37340,36200,0,N,N,N,N,N,37340,N,Y,Y,5,1867,0,1494,0,0,,0,10184
+E0252,Professional/Technical,Male,White,34,N,2025-02-24,1.85,Full-time,37.5,North Clinic,N,126030,119200,0,N,N,N,N,Y,126030,N,Y,Y,4,5041,0,4411,0,0,,0,20669
+E0253,Professional/Technical,Male,White,47,N,2026-07-09,0.48,Full-time,40,South Clinic,N,109950,104540,0,N,N,N,N,N,109950,Y,N,N,0,0,0,0,0,0,,0,0
+E0254,Hourly Operations,Female,Hispanic or Latino,34,N,2025-02-05,1.9,Part-time,20,North Clinic,N,16130,15250,0,N,N,N,N,N,16130,N,Y,Y,3,484,0,484,0,0,,0,1930
+E0255,Hourly Operations,Female,White,18,N,2026-12-13,0.05,Full-time,37.5,North Clinic,N,37120,35020,0,N,N,N,N,N,37120,Y,N,N,0,0,0,0,0,0,,0,0
+E0256,Professional/Technical,Male,White,36,N,2021-04-07,5.73,Full-time,42,South Clinic,N,112050,108260,0,N,N,N,N,Y,112050,N,Y,Y,8,8964,0,4482,0,0,,0,127763
+E0257,Supervisor,Male,Hispanic or Latino,49,N,2022-12-19,4.03,Full-time,37.5,South Clinic,N,75110,72520,0,N,N,N,N,N,75110,N,Y,N,0,0,0,0,0,0,,0,0
+E0258,Hourly Operations,Female,Black or African American,44,N,2024-10-14,2.21,Full-time,37.5,North Clinic,N,33120,32220,0,N,N,N,N,N,33120,N,Y,Y,5,1656,0,1325,0,0,,0,8011
+E0259,Hourly Operations,Female,Hispanic or Latino,35,N,2009-12-31,17,Full-time,40,South Clinic,N,33510,31960,0,N,N,N,N,N,33510,N,Y,N,0,0,0,0,0,0,,0,0
+E0260,Professional/Technical,Female,White,41,N,2023-12-25,3.02,Full-time,42,South Clinic,N,111490,105670,0,N,N,N,N,Y,111490,N,Y,Y,4,4460,0,3902,0,0,,0,23815
+E0261,Professional/Technical,Female,Hispanic or Latino,39,N,2026-09-29,0.25,Full-time,40,South Clinic,N,101010,96250,0,N,N,N,N,N,101010,Y,N,N,0,0,0,0,0,0,,0,0
+E0262,Hourly Operations,Female,Hispanic or Latino,51,N,2024-02-11,2.89,Full-time,40,South Clinic,N,50040,48060,0,N,N,N,N,N,50040,N,Y,N,0,0,0,0,0,0,,0,2103
+E0263,Hourly Operations,Female,White,41,N,2023-11-02,3.16,Full-time,40,South Clinic,N,46260,43770,0,N,N,N,N,N,46260,N,Y,N,0,0,0,0,0,0,,0,4420
+E0264,Professional/Technical,Male,White,41,Y,2020-12-19,6.03,Full-time,40,South Clinic,N,98490,94570,0,N,N,N,N,N,98490,N,Y,Y,5,4924,0,3939,0,0,,0,34778
+E0265,Administrative,Female,White,47,N,2025-07-28,1.43,Full-time,42,Main Campus,N,52310,50570,0,N,N,N,N,N,52310,N,Y,N,0,0,0,0,0,0,,0,1655
+E0266,Administrative,Female,Hispanic or Latino,35,N,2021-11-27,5.09,Full-time,40,North Clinic,N,45510,43350,0,N,N,N,N,N,45510,N,Y,Y,3,1365,0,1365,0,0,,0,13808
+E0267,Hourly Operations,Female,Hispanic or Latino,36,Y,2025-07-12,1.47,Full-time,42,North Clinic,N,48450,46810,0,N,N,N,N,N,48450,N,Y,N,0,0,0,0,0,0,,0,0
+E0268,Hourly Operations,Female,Black or African American,27,N,2021-02-09,5.89,Part-time,18,North Clinic,N,21650,20840,0,N,N,N,N,N,21650,N,Y,N,0,0,0,0,0,0,,0,1897
+E0269,Professional/Technical,Male,Asian,44,Y,2025-11-21,1.11,Full-time,40,South Clinic,N,114960,112170,0,N,N,N,N,Y,114960,N,Y,Y,5,5748,0,4598,0,0,,0,15185
+E0270,Professional/Technical,Female,White,19,Y,2025-12-31,1,Full-time,42,Main Campus,N,78610,75210,0,N,N,N,N,N,78610,Y,N,N,0,0,0,0,0,0,,0,0
+E0271,Administrative,Female,Black or African American,40,N,2020-05-13,6.63,Full-time,40,North Clinic,N,64430,61610,0,N,N,N,N,N,64430,N,Y,Y,5,3222,0,2577,0,0,,0,37793
+E0272,Professional/Technical,Male,White,38,N,2024-11-03,2.16,Full-time,40,Main Campus,N,100640,98430,0,N,N,N,N,N,100640,N,Y,Y,4,4026,0,3523,0,0,,0,19057
+E0273,Professional/Technical,Female,Asian,34,N,2025-04-27,1.68,Full-time,40,North Clinic,N,149630,145860,0,N,N,N,N,Y,149630,N,Y,N,0,0,0,0,0,0,,0,4623
+E0274,Professional/Technical,Male,White,37,N,2010-02-26,16.84,Full-time,37.5,South Clinic,N,100190,96090,0,N,N,N,N,N,100190,N,Y,N,0,0,0,0,0,0,,0,74958
+E0275,Professional/Technical,Male,White,42,N,2014-11-12,12.13,Full-time,37.5,North Clinic,N,114760,112010,0,N,N,N,N,Y,114760,N,Y,N,0,0,0,0,0,0,,0,18169
+E0276,Hourly Operations,Female,Black or African American,30,N,2024-10-11,2.22,Full-time,40,South Clinic,N,34830,33150,0,N,N,N,N,N,34830,N,Y,N,0,0,0,0,0,0,,0,496
+E0277,Professional/Technical,Male,Hispanic or Latino,39,N,2017-10-15,9.21,Full-time,37.5,Main Campus,N,114720,109350,0,N,N,N,N,Y,114720,N,Y,N,0,0,0,0,0,0,,0,0
+E0278,Hourly Operations,Female,White,39,N,2025-09-04,1.32,Full-time,42,Main Campus,N,40520,38390,0,N,N,N,N,N,40520,N,Y,Y,5,2026,0,1621,0,0,,0,8942
+E0279,Hourly Operations,Female,White,28,N,2025-04-10,1.72,Full-time,40,South Clinic,N,34800,33390,0,N,N,N,N,N,34800,N,Y,N,0,0,0,0,0,0,,0,385
+E0280,Professional/Technical,Female,White,54,N,2026-02-21,0.86,Full-time,37.5,Main Campus,N,95360,91100,0,N,N,N,N,N,95360,Y,N,N,0,0,0,0,0,0,,0,0
+E0281,Supervisor,Male,White,38,N,2012-11-30,14.08,Full-time,40,North Clinic,N,63310,60370,0,N,N,N,N,N,63310,N,Y,Y,5,3166,0,2532,0,0,,0,58043
+E0282,Hourly Operations,Female,White,20,N,2026-04-23,0.69,Part-time,24,South Clinic,N,19090,18210,0,N,N,N,N,N,19090,Y,N,N,0,0,0,0,0,0,,0,0
+E0283,Supervisor,Male,Hispanic or Latino,50,Y,2015-04-13,11.72,Full-time,40,North Clinic,N,54880,52740,0,N,N,N,N,N,54880,N,Y,Y,3,1646,0,1646,0,0,,0,85773
+E0284,Professional/Technical,Female,White,52,N,2013-12-18,13.03,Full-time,42,South Clinic,N,84800,82290,0,N,N,N,N,N,84800,N,Y,N,0,0,0,0,0,0,,0,0
+E0285,Professional/Technical,Female,White,36,N,2025-01-03,1.99,Full-time,42,South Clinic,N,121380,118760,0,N,N,N,N,Y,121380,N,Y,Y,5,6069,0,4855,0,0,,0,48111
+E0286,Hourly Operations,Male,White,52,N,2026-01-26,0.93,Full-time,42,Main Campus,N,49510,48190,0,N,N,N,N,N,49510,Y,N,N,0,0,0,0,0,0,,0,0
+E0287,Supervisor,Female,White,40,N,2024-01-20,2.95,Full-time,40,Main Campus,N,82500,79080,0,N,N,N,N,N,82500,N,Y,Y,6,4950,0,3300,0,0,,0,11522
+E0288,Professional/Technical,Female,White,33,N,2022-01-27,4.93,Full-time,40,North Clinic,N,136060,128620,0,N,N,N,N,Y,136060,N,Y,Y,3,4082,0,4082,0,0,,0,81779
+E0289,Professional/Technical,Male,White,32,Y,2012-12-31,14,Full-time,40,South Clinic,N,122880,119120,0,N,N,N,N,Y,122880,N,Y,N,0,0,0,0,0,0,,0,0
+E0290,Professional/Technical,Male,White,43,N,2026-09-03,0.33,Full-time,40,Main Campus,N,109960,104440,0,N,N,N,N,N,109960,Y,N,N,0,0,0,0,0,0,,0,0
+E0291,Professional/Technical,Male,Two or More Races,40,N,2004-12-31,22,Full-time,40,Main Campus,N,109100,104900,0,N,N,N,N,N,109100,N,Y,N,0,0,0,0,0,0,,0,46913
+E0292,Professional/Technical,Female,White,26,N,2026-01-03,0.99,Full-time,40,North Clinic,N,122260,115810,0,N,N,N,N,Y,122260,Y,N,N,0,0,0,0,0,0,,0,0
+E0293,Administrative,Male,White,52,N,2024-03-10,2.81,Full-time,40,North Clinic,N,38610,37530,0,N,N,N,N,N,38610,N,Y,Y,4,1544,0,1351,0,0,,0,10957
+E0294,Professional/Technical,Male,White,51,N,2021-08-14,5.38,Full-time,40,North Clinic,N,112500,106260,0,N,N,N,N,Y,112500,N,Y,Y,5,5625,0,4500,0,0,,0,55137
+E0295,Professional/Technical,Male,White,50,N,2023-09-20,3.28,Full-time,37.5,Main Campus,N,112860,108850,0,N,N,N,N,Y,112860,N,Y,Y,3,3386,0,3386,0,0,,0,49323
+E0296,Supervisor,Male,White,61,N,2018-08-24,8.35,Full-time,40,North Clinic,N,60530,57820,0,N,N,N,N,N,60530,N,Y,Y,5,3026,0,2421,0,0,,0,58404
+E0297,Professional/Technical,Female,White,36,N,2026-10-18,0.2,Full-time,40,Main Campus,N,114970,111570,0,N,N,N,N,Y,114970,Y,N,N,0,0,0,0,0,0,,0,0
+E0298,Administrative,Male,White,31,N,2022-06-13,4.55,Full-time,40,Main Campus,N,39840,38300,0,N,N,N,N,N,39840,N,Y,N,0,0,0,0,0,0,,0,2160
+E0299,Professional/Technical,Male,White,25,N,2020-01-01,7,Full-time,40,South Clinic,N,95610,92050,0,N,N,N,N,N,95610,N,Y,Y,3,2868,0,2868,0,0,,0,57245
+E0300,Administrative,Male,Black or African American,41,N,2021-08-02,5.41,Full-time,40,North Clinic,N,49570,48460,0,N,N,N,N,N,49570,N,Y,N,0,0,0,0,0,0,,0,5790
+E0301,Administrative,Female,Black or African American,33,N,2019-09-28,7.26,Full-time,42,North Clinic,N,35230,34030,0,N,N,N,N,N,35230,N,Y,Y,8,2818,0,1409,0,0,,0,39620
+E0302,Professional/Technical,Female,White,36,N,2008-12-31,18,Full-time,40,North Clinic,N,122020,118870,0,N,N,N,N,Y,122020,N,Y,Y,4,4881,0,4271,0,0,,0,139164
+E0303,Professional/Technical,Male,Black or African American,33,N,2026-09-24,0.27,Full-time,40,North Clinic,N,97520,92420,0,N,N,N,N,N,97520,Y,N,N,0,0,0,0,0,0,,0,0
+E0304,Administrative,Female,Hispanic or Latino,32,N,2024-06-17,2.54,Full-time,40,North Clinic,N,74500,71710,0,N,N,N,N,N,74500,N,Y,N,0,0,0,0,0,0,,0,0
+E0305,Professional/Technical,Male,Asian,41,N,2025-10-09,1.23,Full-time,40,North Clinic,N,91550,88100,0,N,N,N,N,N,91550,N,Y,Y,3,2746,0,2746,0,0,,0,5699
+E0306,Hourly Operations,Female,Hispanic or Latino,34,N,2018-09-12,8.3,Full-time,40,North Clinic,N,34400,33510,0,N,N,N,N,N,34400,N,Y,Y,3,1032,0,1032,0,0,,0,35536
+E0307,Administrative,Female,White,46,N,2025-12-16,1.04,Full-time,40,Main Campus,N,47030,45240,0,N,N,N,N,N,47030,N,Y,N,0,0,0,0,0,0,,0,0
+E0308,Hourly Operations,Female,Hispanic or Latino,36,N,2025-02-16,1.87,Full-time,42,South Clinic,N,36070,34360,0,N,N,N,N,N,36070,N,Y,Y,5,1804,0,1443,0,0,,0,15344
+E0309,Supervisor,Female,Black or African American,53,N,2025-12-24,1.02,Full-time,40,South Clinic,N,80790,76500,0,N,N,N,N,N,80790,N,Y,Y,4,3232,0,2828,0,0,,0,15861
+E0310,Hourly Operations,Female,Hispanic or Latino,37,N,2024-01-13,2.97,Full-time,37.5,South Clinic,N,42340,40090,0,N,N,N,N,N,42340,N,Y,Y,8,3387,0,1694,0,0,,0,13054
+E0311,Professional/Technical,Female,Black or African American,55,Y,2025-05-04,1.66,Full-time,40,North Clinic,N,113510,110990,0,N,N,N,N,Y,113510,N,Y,Y,3,3405,0,3405,0,0,,0,24360
+E0312,Supervisor,Male,White,31,N,2013-12-31,13,Full-time,40,Main Campus,N,66170,63090,0,N,N,N,N,N,66170,N,Y,Y,3,1985,0,1985,0,0,,0,152791
+E0313,Professional/Technical,Male,White,55,N,2024-11-18,2.12,Full-time,40,Main Campus,N,117670,111310,0,N,N,N,N,Y,117670,N,Y,N,0,0,0,0,0,0,,0,3661
+E0314,Professional/Technical,Male,Asian,38,N,2025-12-26,1.01,Full-time,40,North Clinic,N,106810,102830,0,N,N,N,N,N,106810,N,Y,Y,3,3204,0,3204,0,0,,0,12687
+E0315,Professional/Technical,Female,White,47,Y,2019-09-24,7.27,Full-time,42,Main Campus,N,77770,75700,0,N,N,N,N,N,77770,N,Y,Y,6,4666,0,3111,0,0,,0,51627
+E0316,Professional/Technical,Female,Two or More Races,43,N,2022-05-27,4.6,Full-time,40,South Clinic,N,99550,94740,0,N,N,N,N,N,99550,N,Y,Y,4,3982,0,3484,0,0,,0,17936
+E0317,Hourly Operations,Female,Hispanic or Latino,32,N,2023-06-29,3.51,Full-time,42,South Clinic,N,32420,31190,0,N,N,N,N,N,32420,N,Y,N,0,0,0,0,0,0,,0,0
+E0318,Hourly Operations,Female,White,60,N,2018-12-05,8.07,Full-time,40,Main Campus,N,38100,37170,0,N,N,N,N,N,38100,N,Y,Y,3,1143,0,1143,0,0,,0,57979
+E0319,Professional/Technical,Male,Asian,51,N,2023-01-02,3.99,Full-time,40,South Clinic,N,116190,113400,0,N,N,N,N,Y,116190,N,Y,Y,5,5810,0,4648,0,0,,0,31665
+E0320,Hourly Operations,Female,White,35,N,2026-07-27,0.43,Full-time,42,North Clinic,N,42050,40190,0,N,N,N,N,N,42050,Y,N,N,0,0,0,0,0,0,,0,0
+E0321,Professional/Technical,Female,Asian,52,N,1999-03-24,27.77,Full-time,40,North Clinic,N,87690,83120,0,N,N,N,N,N,87690,N,Y,N,0,0,0,0,0,0,,0,0
+E0322,Professional/Technical,Female,White,42,N,2025-10-06,1.23,Full-time,40,Main Campus,N,101820,97780,0,N,N,N,N,N,101820,N,Y,Y,6,6109,0,4073,0,0,,0,7356
+E0323,Professional/Technical,Female,White,36,N,2008-12-31,18,Full-time,40,South Clinic,N,101880,97930,0,N,N,N,N,N,101880,N,Y,N,0,0,0,0,0,0,,0,0
+E0324,Supervisor,Female,White,58,N,2017-04-06,9.74,Full-time,40,North Clinic,N,101930,99660,0,N,N,N,N,N,101930,N,Y,Y,5,5096,0,4077,0,0,,0,45543
+E0325,Professional/Technical,Female,White,21,N,2024-01-01,3,Full-time,42,North Clinic,N,108000,104320,0,N,N,N,N,N,108000,N,Y,N,0,0,0,0,0,0,,0,0
+E0326,Executive,Male,White,58,N,2024-04-29,2.67,Full-time,40,South Clinic,N,589050,567910,12,Y,N,Y,Y,Y,360000,N,Y,Y,6,21600,0,14400,0,0,,0,114631
+E0327,Professional/Technical,Male,White,37,Y,2021-01-05,5.98,Full-time,42,Main Campus,N,91040,88430,0,N,N,N,N,N,91040,N,Y,N,0,0,0,0,0,0,,0,0
+E0328,Hourly Operations,Male,Black or African American,33,N,2023-05-12,3.64,Full-time,40,South Clinic,N,37600,36390,0,N,N,N,N,N,37600,N,Y,Y,6,2256,0,1504,0,0,,0,14526
+E0329,Administrative,Female,Hispanic or Latino,23,N,2021-12-31,5,Full-time,40,North Clinic,N,57060,55420,0,N,N,N,N,N,57060,N,Y,N,0,0,0,0,0,0,,0,4777
+E0330,Senior Management,Male,White,47,N,2019-09-07,7.32,Full-time,42,South Clinic,N,160230,156600,0,N,N,N,N,Y,160230,N,Y,N,0,0,0,0,0,0,,0,21601
+E0331,Administrative,Female,Hispanic or Latino,20,N,2025-11-26,1.1,Full-time,40,North Clinic,N,42810,41300,0,N,N,N,N,N,42810,Y,N,N,0,0,0,0,0,0,,0,0
+E0332,Administrative,Female,Hispanic or Latino,38,N,2024-11-06,2.15,Full-time,40,Main Campus,N,49980,48760,0,N,N,N,N,N,49980,N,Y,Y,5,2499,0,1999,0,0,,0,14795
+E0333,Professional/Technical,Male,Asian,49,N,2014-11-15,12.13,Full-time,37.5,Main Campus,N,92110,87880,0,N,N,N,N,N,92110,N,Y,Y,3,2763,0,2763,0,0,,0,100192
+E0334,Professional/Technical,Male,White,49,N,2006-09-01,20.33,Full-time,40,Main Campus,N,117720,112080,0,N,N,N,N,Y,117720,N,Y,Y,3,3532,0,3532,0,0,,0,164878
+E0335,Hourly Operations,Male,Black or African American,30,N,2023-11-09,3.14,Part-time,16,South Clinic,N,16220,15620,0,N,N,N,N,N,16220,N,Y,N,0,0,0,0,0,0,,0,0
+E0336,Hourly Operations,Male,White,35,N,2018-04-21,8.7,Full-time,40,South Clinic,N,29110,28140,0,N,N,N,N,N,29110,N,Y,Y,6,1747,0,1164,0,0,,0,40671
+E0337,Professional/Technical,Male,Black or African American,48,N,2018-05-16,8.63,Full-time,40,Main Campus,N,116370,112520,0,N,N,N,N,Y,116370,N,Y,N,0,0,0,0,0,0,,0,0
+E0338,Supervisor,Male,Black or African American,36,N,2009-09-13,17.3,Full-time,40,North Clinic,N,68370,66320,0,N,N,N,N,N,68370,N,Y,Y,6,4102,0,2735,0,0,,0,102751
+E0339,Supervisor,Male,Hispanic or Latino,56,N,2022-04-07,4.73,Full-time,40,Main Campus,N,68100,65470,0,N,N,N,N,N,68100,N,Y,Y,4,2724,0,2384,0,0,,0,28998
+E0340,Professional/Technical,Female,Two or More Races,47,N,2020-10-31,6.17,Full-time,42,Main Campus,N,140880,135860,0,N,N,N,N,Y,140880,N,Y,Y,6,8453,0,5635,0,0,,0,126638
+E0341,Hourly Operations,Male,White,30,N,2026-10-08,0.23,Full-time,40,Main Campus,N,29220,28390,0,N,N,N,N,N,29220,Y,N,N,0,0,0,0,0,0,,0,0
+E0342,Professional/Technical,Female,White,49,N,2024-09-21,2.28,Full-time,40,North Clinic,N,99970,96300,0,N,N,N,N,N,99970,N,Y,N,0,0,0,0,0,0,,0,6363
+E0343,Hourly Operations,Female,White,18,N,2026-12-13,0.05,Part-time,19,North Clinic,N,18050,17530,0,N,N,N,N,N,18050,Y,N,N,0,0,0,0,0,0,,0,0
+E0344,Supervisor,Female,White,34,N,2022-12-04,4.07,Full-time,42,Main Campus,N,84860,80900,0,N,N,N,N,N,84860,N,Y,Y,5,4243,0,3394,0,0,,0,21529
+E0345,Hourly Operations,Female,Black or African American,60,N,2026-08-09,0.39,Full-time,40,South Clinic,N,38840,37540,0,N,N,N,N,N,38840,Y,N,N,0,0,0,0,0,0,,0,0
+E0346,Senior Management,Male,White,52,N,2022-11-09,4.14,Full-time,40,Main Campus,N,273640,261110,0,N,N,Y,N,Y,273640,N,Y,Y,6,16418,0,10946,0,0,,0,44816
+E0347,Professional/Technical,Female,Asian,34,N,2026-06-28,0.51,Full-time,40,North Clinic,N,128920,124840,0,N,N,N,N,Y,128920,Y,N,N,0,0,0,0,0,0,,0,0
+E0348,Supervisor,Female,Asian,43,N,2005-08-22,21.36,Full-time,40,North Clinic,N,64720,61500,0,N,N,N,N,N,64720,N,Y,Y,8,5178,0,2589,0,0,,0,144365
+E0349,Senior Management,Male,White,51,N,2022-04-12,4.72,Full-time,42,Main Campus,N,163830,159730,0,N,N,N,N,Y,163830,N,Y,N,0,0,0,0,0,0,,0,8852
+E0350,Senior Management,Male,White,41,N,2008-05-12,18.64,Full-time,37.5,North Clinic,N,166970,158740,0,N,N,N,N,Y,166970,N,Y,Y,5,8348,0,6679,0,0,,0,477149
+E0351,Professional/Technical,Female,Asian,49,N,2017-12-30,9,Full-time,40,South Clinic,N,118230,112400,0,N,N,N,N,Y,118230,N,Y,Y,6,7094,0,4729,0,0,,0,157151
+E0352,Supervisor,Male,Asian,49,N,2020-02-11,6.89,Full-time,40,South Clinic,N,59910,58370,0,N,N,N,N,N,59910,N,Y,N,0,0,0,0,0,0,,0,0
+E0353,Supervisor,Male,White,66,N,2026-06-04,0.57,Full-time,37.5,South Clinic,N,60140,56820,0,N,N,N,N,N,60140,Y,N,N,0,0,0,0,0,0,,0,0
+E0354,Professional/Technical,Female,Black or African American,36,N,2017-07-07,9.48,Full-time,40,South Clinic,N,102020,99540,0,N,N,N,N,N,102020,N,Y,Y,4,4081,0,3571,0,0,,0,64718
+E0355,Professional/Technical,Male,White,47,N,2024-09-15,2.29,Full-time,37.5,Main Campus,N,101620,98410,0,N,N,N,N,N,101620,N,Y,Y,4,4065,0,3557,0,0,,0,18471
+E0356,Administrative,Female,White,64,N,2018-04-18,8.7,Full-time,40,Main Campus,N,65980,62810,0,N,N,N,N,N,65980,N,Y,Y,8,5278,0,2639,0,0,,0,29524
+E0357,Administrative,Female,Two or More Races,39,N,2021-11-27,5.09,Full-time,42,North Clinic,N,62490,59470,0,N,N,N,N,N,62490,N,Y,Y,6,3749,0,2500,0,0,,0,17513
+E0358,Supervisor,Male,White,30,N,2021-03-15,5.8,Full-time,40,South Clinic,N,68580,65090,0,N,N,N,N,N,68580,N,Y,Y,3,2057,0,2057,0,0,,0,20808
+E0359,Administrative,Female,Asian,27,N,2022-06-18,4.54,Full-time,37.5,North Clinic,N,45170,42650,0,N,N,N,N,N,45170,N,Y,Y,3,1355,0,1355,0,0,,0,19572
+E0360,Professional/Technical,Female,Asian,31,N,2023-02-13,3.88,Full-time,37.5,Main Campus,N,100700,96160,0,N,N,N,N,N,100700,N,Y,Y,5,5035,0,4028,0,0,,0,12218
+E0361,Supervisor,Female,Hispanic or Latino,40,N,2019-09-22,7.27,Full-time,37.5,Main Campus,N,66060,62860,0,N,N,N,N,N,66060,N,Y,Y,6,3964,0,2642,0,0,,0,98284
+E0362,Supervisor,Male,White,55,N,2023-08-04,3.41,Full-time,40,Main Campus,N,79930,76150,0,N,N,N,N,N,79930,N,Y,Y,6,4796,0,3197,0,0,,0,44834
+E0363,Hourly Operations,Female,White,32,N,2024-03-17,2.79,Full-time,40,North Clinic,N,35620,33980,0,N,N,N,N,N,35620,N,Y,N,0,0,0,0,0,0,,0,1870
+E0364,Professional/Technical,Male,Other (AIAN/NHPI),26,N,2022-01-07,4.98,Full-time,42,South Clinic,N,119460,116460,0,N,N,N,N,Y,119460,N,Y,N,0,0,0,0,0,0,,0,12673
+E0365,Hourly Operations,Female,Black or African American,40,N,2023-08-14,3.38,Part-time,17,North Clinic,N,13430,12850,0,N,N,N,N,N,13430,N,Y,N,0,0,0,0,0,0,,0,0
+E0366,Professional/Technical,Female,Asian,40,N,2019-11-11,7.14,Full-time,40,South Clinic,N,100850,96010,0,N,N,N,N,N,100850,N,Y,Y,4,4034,0,3530,0,0,,0,66869
+E0367,Supervisor,Male,White,46,N,2025-08-04,1.41,Full-time,40,North Clinic,N,70930,67200,0,N,N,N,N,N,70930,N,Y,N,0,0,0,0,0,0,,0,2809
+E0368,Senior Management,Male,White,58,N,2026-10-04,0.24,Full-time,37.5,Main Campus,N,206090,197490,0,N,N,Y,N,Y,206090,Y,N,N,0,0,0,0,0,0,,0,0
+E0369,Senior Management,Male,White,59,N,2014-03-29,12.76,Full-time,37.5,North Clinic,N,153880,145890,0,N,N,N,N,Y,153880,N,Y,N,0,0,0,0,0,0,,0,19131
+E0370,Professional/Technical,Male,White,19,N,2025-12-31,1,Full-time,40,South Clinic,N,111980,105650,0,N,N,N,N,Y,111980,Y,N,N,0,0,0,0,0,0,,0,0
+E0371,Administrative,Male,White,57,N,2025-05-31,1.59,Full-time,40,North Clinic,N,48810,47310,0,N,N,N,N,N,48810,N,Y,N,0,0,0,0,0,0,,0,812
+E0372,Supervisor,Male,Asian,52,N,2017-04-21,9.69,Full-time,40,Main Campus,N,84950,82450,0,N,N,N,N,N,84950,N,Y,N,0,0,0,0,0,0,,0,0
+E0373,Administrative,Male,Asian,45,N,2022-05-28,4.59,Full-time,40,Main Campus,N,47430,45830,0,N,N,N,N,N,47430,N,Y,N,0,0,0,0,0,0,,0,5007
+E0374,Professional/Technical,Female,White,35,N,2017-02-20,9.86,Full-time,40,Main Campus,N,115400,111960,0,N,N,N,N,Y,115400,N,Y,Y,3,3462,0,3462,0,0,,0,110022
+E0375,Executive,Male,Black or African American,58,N,2022-07-19,4.45,Full-time,40,South Clinic,N,376700,357540,6.5,Y,N,Y,Y,Y,360000,N,Y,Y,6.81,24500,8000,14400,0,0,,0,253665
+E0376,Senior Management,Male,White,42,N,2025-10-10,1.22,Full-time,40,North Clinic,N,203040,195130,0,N,N,Y,N,Y,203040,N,Y,Y,8,16243,0,8122,0,0,,0,20181
+E0377,Professional/Technical,Male,Two or More Races,18,N,2026-12-13,0.05,Full-time,40,South Clinic,N,108930,105790,0,N,N,N,N,N,108930,Y,N,N,0,0,0,0,0,0,,0,0
+E0378,Professional/Technical,Female,White,44,N,2026-05-05,0.66,Full-time,42,South Clinic,N,98670,96490,0,N,N,N,N,N,98670,Y,N,N,0,0,0,0,0,0,,0,0
+E0379,Hourly Operations,Female,Hispanic or Latino,27,N,2023-01-04,3.99,Full-time,40,North Clinic,N,46440,45390,0,N,N,N,N,N,46440,N,Y,N,0,0,0,0,0,0,,0,0
+E0380,Professional/Technical,Male,White,35,N,2021-06-04,5.57,Full-time,40,North Clinic,N,120480,117110,0,N,N,N,N,Y,120480,N,Y,Y,5,6024,0,4819,0,0,,0,31552
+E0381,Administrative,Female,White,56,N,2021-11-24,5.1,Full-time,40,South Clinic,N,58990,56230,0,N,N,N,N,N,58990,N,Y,N,0,0,0,0,0,0,,0,0
+E0382,Professional/Technical,Male,Asian,34,N,2023-06-04,3.58,Full-time,40,South Clinic,N,111160,108710,0,N,N,N,N,Y,111160,N,Y,Y,5,5558,0,4446,0,0,,0,32610
+E0383,Administrative,Female,Hispanic or Latino,50,N,2024-12-19,2.03,Full-time,40,South Clinic,N,54060,52540,0,N,N,N,N,N,54060,N,Y,Y,5,2703,0,2162,0,0,,0,8261
+E0384,Professional/Technical,Male,White,44,N,2019-03-31,7.75,Full-time,40,South Clinic,N,75170,72450,0,N,N,N,N,N,75170,N,Y,Y,6,4510,0,3007,0,0,,0,57909
+E0385,Professional/Technical,Female,Hispanic or Latino,41,N,2025-02-27,1.84,Full-time,37.5,Main Campus,N,103900,99380,0,N,N,N,N,N,103900,N,Y,N,0,0,0,0,0,0,,0,0
+E0386,Professional/Technical,Male,White,42,N,2024-11-06,2.15,Full-time,40,South Clinic,N,97860,92910,0,N,N,N,N,N,97860,N,Y,N,0,0,0,0,0,0,,0,0
+E0387,Hourly Operations,Female,Black or African American,50,N,2026-08-20,0.36,Full-time,37.5,North Clinic,N,41410,39530,0,N,N,N,N,N,41410,Y,N,N,0,0,0,0,0,0,,0,0
+E0388,Administrative,Female,Hispanic or Latino,43,N,2025-01-17,1.95,Full-time,40,South Clinic,N,53430,50910,0,N,N,N,N,N,53430,N,Y,Y,6,3206,0,2137,0,0,,0,7318
+E0389,Hourly Operations,Female,White,38,N,2025-02-16,1.87,Full-time,40,South Clinic,N,37440,36180,0,N,N,N,N,N,37440,N,Y,N,0,0,0,0,0,0,,0,0
+E0390,Professional/Technical,Female,White,62,N,2023-05-27,3.6,Full-time,42,Main Campus,N,116490,111630,0,N,N,N,N,Y,116490,N,Y,Y,4,4660,0,4077,0,0,,0,56639
+E0391,Professional/Technical,Male,Black or African American,46,N,2025-12-02,1.08,Full-time,40,South Clinic,N,85340,80950,0,N,N,N,N,N,85340,N,Y,N,0,0,0,0,0,0,,0,0
+E0392,Senior Management,Male,White,52,N,2016-09-29,10.25,Full-time,42,Main Campus,N,184400,175550,0,N,N,Y,N,Y,184400,N,Y,Y,10,18440,0,7376,0,0,,0,358346
+E0393,Administrative,Male,White,45,N,2025-05-01,1.67,Full-time,40,Main Campus,N,64840,62620,0,N,N,N,N,N,64840,N,Y,Y,4,2594,0,2270,0,0,,0,18301
+E0394,Senior Management,Male,White,53,N,2016-07-15,10.46,Full-time,40,South Clinic,N,154560,146210,0,N,N,N,N,Y,154560,N,Y,N,0,0,0,0,0,0,,0,0
+E0395,Hourly Operations,Male,White,29,N,2023-10-02,3.25,Full-time,40,Main Campus,N,33380,32430,0,N,N,N,N,N,33380,N,Y,Y,6,2003,0,1335,0,0,,0,13924
+E0396,Hourly Operations,Female,Hispanic or Latino,33,N,2024-08-25,2.35,Part-time,23,North Clinic,N,24430,23590,0,N,N,N,N,N,24430,N,Y,Y,4,977,0,855,0,0,,0,4320
+E0397,Professional/Technical,Male,White,36,N,2021-10-21,5.19,Full-time,40,South Clinic,N,141410,137930,0,N,N,N,N,Y,141410,N,Y,Y,8,11313,0,5656,0,0,,0,51671
+E0398,Professional/Technical,Male,White,18,N,2026-12-13,0.05,Full-time,42,North Clinic,N,113930,109700,0,N,N,N,N,Y,113930,Y,N,N,0,0,0,0,0,0,,0,0
+E0399,Professional/Technical,Male,White,28,N,2022-05-19,4.62,Full-time,42,North Clinic,N,89330,84560,0,N,N,N,N,N,89330,N,Y,Y,4,3573,0,3126,0,0,,0,68019
+E0400,Professional/Technical,Female,Two or More Races,50,N,2019-09-18,7.29,Full-time,42,North Clinic,N,93320,88090,0,N,N,N,N,N,93320,N,Y,N,0,0,0,0,0,0,,0,0
+E0401,Hourly Operations,Male,Black or African American,27,N,2023-10-25,3.18,Full-time,40,South Clinic,N,38080,36500,0,N,N,N,N,N,38080,N,Y,Y,3,1142,0,1142,0,0,,0,13235
+E0402,Professional/Technical,Male,White,42,N,2020-11-13,6.13,Full-time,40,Main Campus,N,89360,87320,0,N,N,N,N,N,89360,N,Y,Y,4,3574,0,3127,0,0,,0,185752
+E0403,Professional/Technical,Female,White,43,N,2015-10-08,11.23,Full-time,40,North Clinic,N,101200,98270,0,N,N,N,N,N,101200,N,Y,N,0,0,0,0,0,0,,0,14434
+E0404,Hourly Operations,Female,Black or African American,25,N,2022-06-30,4.5,Full-time,40,North Clinic,N,45530,43150,0,N,N,N,N,N,45530,N,Y,Y,4,1821,0,1593,0,0,,0,69659
+E0405,Administrative,Female,White,45,N,2026-09-05,0.32,Full-time,37.5,North Clinic,N,51510,49110,0,N,N,N,N,N,51510,Y,N,N,0,0,0,0,0,0,,0,0
+E0406,Administrative,Female,Black or African American,52,N,2026-12-13,0.05,Full-time,40,South Clinic,N,52240,49450,0,N,N,N,N,N,52240,Y,N,N,0,0,0,0,0,0,,0,0
+E0407,Professional/Technical,Male,White,18,N,2026-12-13,0.05,Full-time,42,Main Campus,N,71720,68980,0,N,N,N,N,N,71720,Y,N,N,0,0,0,0,0,0,,0,0
+E0408,Professional/Technical,Female,White,27,N,2024-11-28,2.09,Full-time,40,Main Campus,N,119860,113140,0,N,N,N,N,Y,119860,N,Y,Y,3,3596,0,3596,0,0,,0,21131
+E0409,Professional/Technical,Male,White,39,N,2025-11-26,1.1,Full-time,40,North Clinic,N,116620,113800,0,N,N,N,N,Y,116620,N,Y,Y,6,6997,0,4665,0,0,,0,8423
+E0410,Hourly Operations,Female,Black or African American,21,N,2024-01-01,3,Full-time,40,South Clinic,N,35980,34580,0,N,N,N,N,N,35980,N,Y,Y,4,1439,0,1259,0,0,,0,12914
+E0411,Professional/Technical,Male,White,43,N,2024-01-26,2.93,Full-time,40,North Clinic,N,143340,136860,0,N,N,N,N,Y,143340,N,Y,N,0,0,0,0,0,0,,0,0
+E0412,Hourly Operations,Female,Black or African American,37,N,2025-12-15,1.04,Full-time,42,North Clinic,N,41210,39360,0,N,N,N,N,N,41210,N,Y,Y,3,1236,0,1236,0,0,,0,7509
+E0413,Supervisor,Female,White,53,Y,2017-07-09,9.48,Full-time,40,South Clinic,N,75580,73250,0,N,N,N,N,N,75580,N,Y,Y,4,3023,0,2645,0,0,,0,58404
+E0414,Administrative,Female,White,31,N,2022-07-12,4.47,Full-time,42,South Clinic,N,61510,58130,0,N,N,N,N,N,61510,N,Y,N,0,0,0,0,0,0,,0,0
+E0415,Professional/Technical,Female,White,43,N,2021-04-12,5.72,Full-time,42,Main Campus,N,103480,98860,0,N,N,N,N,N,103480,N,Y,Y,5,5174,0,4139,0,0,,0,26860
+E0416,Professional/Technical,Female,Hispanic or Latino,36,N,2014-02-28,12.84,Full-time,40,Main Campus,N,83640,81440,0,N,N,N,N,N,83640,N,Y,N,0,0,0,0,0,0,,0,0
+E0417,Supervisor,Female,White,35,N,2019-10-22,7.19,Full-time,40,South Clinic,N,105790,99960,0,N,N,N,N,N,105790,N,Y,Y,3,3174,0,3174,0,0,,0,72039
+E0418,Professional/Technical,Female,White,35,N,2022-11-17,4.12,Full-time,42,North Clinic,N,102960,100350,0,N,N,N,N,N,102960,N,Y,N,0,0,0,0,0,0,,0,8843
+E0419,Professional/Technical,Female,White,34,N,2011-03-07,15.82,Full-time,40,South Clinic,N,101690,97300,0,N,N,N,N,N,101690,N,Y,Y,6,6101,0,4068,0,0,,0,211298
+E0420,Administrative,Male,White,43,N,2021-04-01,5.75,Full-time,40,North Clinic,N,50920,48960,0,N,N,N,N,N,50920,N,Y,Y,3,1528,0,1528,0,0,,0,15395
+E0421,Professional/Technical,Male,White,29,N,2020-10-24,6.18,Full-time,42,Main Campus,N,102250,99500,0,N,N,N,N,N,102250,N,Y,N,0,0,0,0,0,0,,0,15568
+E0422,Senior Management,Male,White,47,N,2026-09-13,0.3,Full-time,37.5,South Clinic,N,212480,206570,0,N,N,Y,N,Y,212480,Y,N,N,0,0,0,0,0,0,,0,0
+E0423,Administrative,Female,White,42,N,2026-12-13,0.05,Full-time,40,Main Campus,N,47430,45570,0,N,N,N,N,N,47430,Y,N,N,0,0,0,0,0,0,,0,0
+E0424,Administrative,Female,White,42,N,2023-07-09,3.48,Full-time,40,South Clinic,N,57240,55240,0,N,N,N,N,N,57240,N,Y,N,0,0,0,0,0,0,,0,0
+E0425,Professional/Technical,Male,Two or More Races,56,Y,2022-10-21,4.19,Full-time,42,Main Campus,N,82280,79390,0,N,N,N,N,N,82280,N,Y,Y,4,3291,0,2880,0,0,,0,29294
+E0426,Professional/Technical,Female,White,42,N,2026-04-02,0.75,Full-time,40,South Clinic,N,107330,103670,0,N,N,N,N,N,107330,Y,N,N,0,0,0,0,0,0,,0,0
+E0427,Supervisor,Female,Hispanic or Latino,41,N,2019-05-21,7.61,Full-time,42,Main Campus,N,75740,72400,0,N,N,N,N,N,75740,N,Y,Y,3,2272,0,2272,0,0,,0,79080
+E0428,Administrative,Female,Black or African American,37,N,2008-01-01,19,Full-time,40,Main Campus,N,52370,50360,0,N,N,N,N,N,52370,N,Y,Y,6,3142,0,2095,0,0,,0,88785
+E0429,Professional/Technical,Male,Asian,47,N,2026-05-25,0.6,Full-time,40,Main Campus,N,120770,116640,0,N,N,N,N,Y,120770,Y,N,N,0,0,0,0,0,0,,0,0
+E0430,Professional/Technical,Female,White,34,N,2013-05-05,13.66,Full-time,37.5,North Clinic,N,129940,123290,0,N,N,N,N,Y,129940,N,Y,Y,6,7796,0,5198,0,0,,0,293943
+E0431,Professional/Technical,Male,White,45,N,2017-08-08,9.4,Full-time,40,South Clinic,N,128920,122080,0,N,N,N,N,Y,128920,N,Y,Y,5,6446,0,5157,0,0,,0,94030
+E0432,Professional/Technical,Female,White,51,Y,2026-12-09,0.06,Full-time,40,North Clinic,N,111640,107180,0,N,N,N,N,Y,111640,Y,N,N,0,0,0,0,0,0,,0,0
+E0433,Professional/Technical,Female,Asian,23,N,2021-12-31,5,Full-time,40,Main Campus,N,106630,102200,0,N,N,N,N,N,106630,N,Y,N,0,0,0,0,0,0,,0,11240
+E0434,Hourly Operations,Female,White,24,N,2026-11-10,0.14,Part-time,16,Main Campus,N,15720,15230,0,N,N,N,N,N,15720,Y,N,N,0,0,0,0,0,0,,0,0
+E0435,Hourly Operations,Female,White,18,N,2026-12-13,0.05,Full-time,37.5,Main Campus,N,38840,37730,0,N,N,N,N,N,38840,Y,N,N,0,0,0,0,0,0,,0,0
+E0436,Hourly Operations,Female,Hispanic or Latino,18,N,2026-12-13,0.05,Full-time,42,North Clinic,N,46330,44760,0,N,N,N,N,N,46330,Y,N,N,0,0,0,0,0,0,,0,0
+E0437,Professional/Technical,Female,Black or African American,36,N,2008-12-31,18,Full-time,40,Main Campus,N,86960,84440,0,N,N,N,N,N,86960,N,Y,Y,5,4348,0,3478,0,0,,0,179070
+E0438,Professional/Technical,Female,White,51,N,2026-09-25,0.27,Full-time,42,North Clinic,N,101820,98960,0,N,N,N,N,N,101820,Y,N,N,0,0,0,0,0,0,,0,0
+E0439,Professional/Technical,Male,Asian,40,N,2026-01-29,0.92,Full-time,37.5,South Clinic,N,109820,106030,0,N,N,N,N,N,109820,Y,N,N,0,0,0,0,0,0,,0,0
+E0440,Hourly Operations,Female,Black or African American,27,N,2026-05-05,0.66,Full-time,42,South Clinic,N,36540,35250,0,N,N,N,N,N,36540,Y,N,N,0,0,0,0,0,0,,0,0
+E0441,Professional/Technical,Female,White,42,N,2021-06-21,5.53,Full-time,40,South Clinic,N,140010,134300,0,N,N,N,N,Y,140010,N,Y,Y,8,11201,0,5600,0,0,,0,67794
+E0442,Professional/Technical,Female,White,36,N,2015-11-11,11.14,Full-time,40,South Clinic,N,147060,141790,0,N,N,N,N,Y,147060,N,Y,Y,4,5882,0,5147,0,0,,0,362367
+E0443,Professional/Technical,Male,White,18,N,2026-12-13,0.05,Full-time,40,North Clinic,N,132300,127500,0,N,N,N,N,Y,132300,Y,N,N,0,0,0,0,0,0,,0,0
+E0444,Professional/Technical,Male,Hispanic or Latino,43,Y,2019-05-06,7.66,Full-time,42,South Clinic,N,85920,82110,0,N,N,N,N,N,85920,N,Y,N,0,0,0,0,0,0,,0,9801
+E0445,Professional/Technical,Male,White,38,N,2019-08-12,7.39,Full-time,37.5,North Clinic,N,79100,75000,0,N,N,N,N,N,79100,N,Y,Y,4,3164,0,2769,0,0,,0,67490
+E0446,Supervisor,Male,Black or African American,30,N,2021-06-03,5.58,Full-time,42,Main Campus,N,74190,70310,0,N,N,N,N,N,74190,N,Y,Y,4,2968,0,2597,0,0,,0,53414
+E0447,Supervisor,Female,White,43,N,2026-10-20,0.2,Full-time,40,North Clinic,N,84610,82830,0,N,N,N,N,N,84610,Y,N,N,0,0,0,0,0,0,,0,0
+E0448,Supervisor,Female,White,29,N,2026-09-01,0.33,Full-time,37.5,North Clinic,N,79320,77720,0,N,N,N,N,N,79320,Y,N,N,0,0,0,0,0,0,,0,0
+E0449,Supervisor,Male,Hispanic or Latino,43,N,2025-05-25,1.6,Full-time,40,South Clinic,N,91910,87270,0,N,N,N,N,N,91910,N,Y,N,0,0,0,0,0,0,,0,0
+E0450,Professional/Technical,Male,White,42,N,2026-06-05,0.57,Full-time,40,South Clinic,N,91520,89500,0,N,N,N,N,N,91520,Y,N,N,0,0,0,0,0,0,,0,0
+E0451,Professional/Technical,Male,White,45,N,2011-12-10,15.06,Full-time,40,North Clinic,N,128050,125100,0,N,N,N,N,Y,128050,N,Y,Y,8,10244,0,5122,0,0,,0,110300
+E0452,Administrative,Female,White,51,N,2017-12-18,9.03,Full-time,40,North Clinic,N,57970,55430,0,N,N,N,N,N,57970,N,Y,Y,4,2319,0,2029,0,0,,0,62561
+E0453,Supervisor,Male,Asian,56,N,2026-10-01,0.25,Full-time,40,Main Campus,N,74640,71430,0,N,N,N,N,N,74640,Y,N,N,0,0,0,0,0,0,,0,0
+E0454,Professional/Technical,Female,White,22,N,2024-08-10,2.39,Full-time,40,Main Campus,N,94610,92520,0,N,N,N,N,N,94610,N,Y,N,0,0,0,0,0,0,,0,4377
+E0455,Supervisor,Male,Hispanic or Latino,38,N,2023-03-12,3.81,Full-time,40,South Clinic,N,71500,69340,0,N,N,N,N,N,71500,N,Y,Y,3,2145,0,2145,0,0,,0,25064
+E0456,Professional/Technical,Female,White,51,N,2019-03-18,7.79,Full-time,40,Main Campus,N,105610,100920,0,N,N,N,N,N,105610,N,Y,Y,6,6337,0,4224,0,0,,0,119316
+E0457,Supervisor,Male,White,27,N,2025-12-04,1.07,Full-time,37.5,North Clinic,N,78320,76240,0,N,N,N,N,N,78320,N,Y,Y,3,2350,0,2350,0,0,,0,12370
+E0458,Senior Management,Male,White,49,N,2019-12-21,7.03,Full-time,40,North Clinic,N,178220,168240,0,N,N,Y,N,Y,178220,N,Y,Y,6,10693,0,7129,0,0,,0,111405
+E0459,Administrative,Female,Hispanic or Latino,49,N,2018-01-08,8.98,Full-time,40,North Clinic,N,59050,57800,0,N,N,N,N,N,59050,N,Y,Y,5,2952,0,2362,0,0,,0,49176
+E0460,Professional/Technical,Female,White,24,N,2020-12-31,6,Full-time,40,South Clinic,N,91710,87340,0,N,N,N,N,N,91710,N,Y,Y,5,4586,0,3668,0,0,,0,57804
+E0461,Hourly Operations,Male,Hispanic or Latino,24,N,2025-12-15,1.04,Part-time,18,South Clinic,N,16400,15500,0,N,N,N,N,N,16400,N,Y,N,0,0,0,0,0,0,,0,489
+E0462,Administrative,Female,White,28,N,2017-06-24,9.52,Full-time,37.5,Main Campus,N,48130,45680,0,N,N,N,N,N,48130,N,Y,Y,3,1444,0,1444,0,0,,0,72695
+E0463,Administrative,Male,White,42,N,2025-05-09,1.65,Full-time,40,North Clinic,N,49550,47460,0,N,N,N,N,N,49550,N,Y,Y,6,2973,0,1982,0,0,,0,15054
+E0464,Professional/Technical,Female,White,53,N,2017-07-09,9.48,Full-time,40,South Clinic,N,120610,117250,0,N,N,N,N,Y,120610,N,Y,N,0,0,0,0,0,0,,0,0
+E0465,Professional/Technical,Male,Black or African American,35,N,2026-09-23,0.27,Full-time,37.5,Main Campus,N,128010,124050,0,N,N,N,N,Y,128010,Y,N,N,0,0,0,0,0,0,,0,0
+E0466,Hourly Operations,Female,Other (AIAN/NHPI),41,N,2022-11-06,4.15,Part-time,24,South Clinic,N,19610,18990,0,N,N,N,N,N,19610,N,Y,N,0,0,0,0,0,0,,0,1108
+E0467,Professional/Technical,Male,Other (AIAN/NHPI),45,N,2026-12-13,0.05,Full-time,37.5,Main Campus,N,93600,91650,0,N,N,N,N,N,93600,Y,N,N,0,0,0,0,0,0,,0,0
+E0468,Hourly Operations,Female,White,55,N,2024-04-26,2.68,Seasonal,33,North Clinic,N,27010,26010,0,N,N,N,N,N,27010,N,N,N,0,0,0,0,0,0,,0,0
+E0469,Professional/Technical,Female,Asian,49,N,2025-10-02,1.25,Full-time,40,North Clinic,N,90050,87500,0,N,N,N,N,N,90050,N,Y,Y,8,7204,0,3602,0,0,,0,10019
+E0470,Professional/Technical,Male,Asian,37,N,2009-12-05,17.07,Full-time,40,North Clinic,N,103260,98630,0,N,N,N,N,N,103260,N,Y,N,0,0,0,0,0,0,,0,0
+E0471,Administrative,Female,Black or African American,39,N,2008-12-03,18.08,Full-time,37.5,South Clinic,N,35440,33820,0,N,N,N,N,N,35440,N,Y,Y,6,2126,0,1418,0,0,,0,57618
+E0472,Hourly Operations,Female,Hispanic or Latino,51,N,2016-07-11,10.47,Seasonal,30,South Clinic,N,23980,22990,0,N,N,N,N,N,23980,N,N,N,0,0,0,0,0,0,,0,0
+E0473,Supervisor,Male,Black or African American,33,N,2016-03-01,10.83,Full-time,42,South Clinic,N,77660,74800,0,N,N,N,N,N,77660,N,Y,N,0,0,0,0,0,0,,0,11762
+E0474,Professional/Technical,Female,White,41,N,2025-10-10,1.22,Full-time,40,North Clinic,N,123640,118620,0,N,N,N,N,Y,123640,N,Y,Y,5,6182,0,4946,0,0,,0,20458
+E0475,Professional/Technical,Female,Hispanic or Latino,32,N,2012-12-31,14,Full-time,40,North Clinic,N,89590,85760,0,N,N,N,N,N,89590,N,Y,Y,3,2688,0,2688,0,0,,0,58156
+E0476,Senior Management,Male,Black or African American,58,N,2021-05-13,5.63,Full-time,42,Main Campus,N,214660,206280,0,N,N,Y,N,Y,214660,N,Y,Y,6,12880,0,8586,0,0,,0,216420
+E0477,Administrative,Female,Asian,46,N,2026-05-25,0.6,Full-time,42,North Clinic,N,60480,58420,0,N,N,N,N,N,60480,Y,N,N,0,0,0,0,0,0,,0,0
+E0478,Hourly Operations,Female,Black or African American,41,N,2019-07-01,7.5,Full-time,37.5,North Clinic,N,42550,41040,0,N,N,N,N,N,42550,N,Y,Y,3,1276,0,1276,0,0,,0,13239
+E0479,Professional/Technical,Male,White,48,N,2024-07-05,2.49,Full-time,40,North Clinic,N,114960,108520,0,N,N,N,N,Y,114960,N,Y,Y,4,4598,0,4023,0,0,,0,38497
+E0480,Professional/Technical,Male,White,24,N,2023-06-25,3.52,Full-time,37.5,North Clinic,N,93230,90310,0,N,N,N,N,N,93230,N,Y,Y,4,3729,0,3263,0,0,,0,38949
+E0481,Administrative,Female,White,35,N,2014-12-28,12.01,Full-time,40,Main Campus,N,46380,44470,0,N,N,N,N,N,46380,N,Y,Y,4,1855,0,1623,0,0,,0,31702
+E0482,Supervisor,Female,White,51,N,2026-03-04,0.83,Full-time,40,South Clinic,N,56280,54720,0,N,N,N,N,N,56280,Y,N,N,0,0,0,0,0,0,,0,0
+E0483,Hourly Operations,Female,Asian,44,N,2025-05-27,1.6,Full-time,40,North Clinic,N,37020,35260,0,N,N,N,N,N,37020,N,Y,Y,8,2962,0,1481,0,0,,0,6001
+E0484,Hourly Operations,Female,Black or African American,35,N,2024-09-05,2.32,Part-time,27,Main Campus,N,25730,24760,0,N,N,N,N,N,25730,N,Y,Y,3,772,0,772,0,0,,0,6135
+E0485,Hourly Operations,Female,White,20,N,2024-12-31,2,Full-time,37.5,South Clinic,N,32820,31480,0,N,N,N,N,N,32820,Y,N,N,0,0,0,0,0,0,,0,0
+E0486,Hourly Operations,Female,White,26,N,2022-12-31,4,Part-time,28,Main Campus,N,21280,20830,0,N,N,N,N,N,21280,N,Y,Y,4,851,0,745,0,0,,0,10275
+E0487,Professional/Technical,Male,White,41,N,2025-06-11,1.56,Full-time,40,South Clinic,N,114280,109320,0,N,N,N,N,Y,114280,N,Y,Y,3,3428,0,3428,0,0,,0,17772
+E0488,Professional/Technical,Male,White,38,N,2016-10-13,10.21,Full-time,40,North Clinic,N,133260,126080,0,N,N,N,N,Y,133260,N,Y,Y,4,5330,0,4664,0,0,,0,102895
+E0489,Senior Management,Male,White,53,Y,2017-01-06,9.98,Full-time,40,Main Campus,N,254400,241770,0,N,N,Y,N,Y,254400,N,Y,Y,6,15264,0,10176,0,0,,0,308928
+E0490,Administrative,Male,White,28,N,2016-12-31,10,Full-time,40,South Clinic,N,41110,40070,0,N,N,N,N,N,41110,N,Y,Y,3,1233,0,1233,0,0,,0,26953
+E0491,Professional/Technical,Male,White,47,N,2026-03-20,0.78,Full-time,40,Main Campus,N,155850,147160,0,N,N,N,N,Y,155850,Y,N,N,0,0,0,0,0,0,,0,0
+E0492,Hourly Operations,Male,Black or African American,46,N,2024-11-18,2.12,Full-time,40,South Clinic,N,34710,33860,0,N,N,N,N,N,34710,N,Y,Y,3,1041,0,1041,0,0,,0,15756
+E0493,Professional/Technical,Male,White,29,N,2026-04-10,0.73,Full-time,40,Main Campus,N,96260,92410,0,N,N,N,N,N,96260,Y,N,N,0,0,0,0,0,0,,0,0
+E0494,Senior Management,Male,Black or African American,43,N,2024-05-01,2.67,Full-time,40,Main Campus,N,266130,256040,0,N,N,Y,N,Y,266130,N,Y,N,0,0,0,0,0,0,,0,4567
+E0495,Supervisor,Female,Hispanic or Latino,46,N,2022-12-22,4.02,Full-time,42,North Clinic,N,65310,61650,0,N,N,N,N,N,65310,N,Y,Y,5,3266,0,2612,0,0,,0,14273
+E0496,Professional/Technical,Female,White,47,N,2019-11-25,7.1,Full-time,37.5,Main Campus,N,97540,94120,0,N,N,N,N,N,97540,N,Y,Y,5,4877,0,3902,0,0,,0,15085
+E0497,Professional/Technical,Male,White,33,N,2022-03-25,4.77,Full-time,40,North Clinic,N,136170,129170,0,N,N,N,N,Y,136170,N,Y,Y,4,5447,0,4766,0,0,,0,35650
+E0498,Professional/Technical,Male,Asian,35,N,2022-10-02,4.25,Full-time,42,North Clinic,N,109140,104410,0,N,N,N,N,N,109140,N,Y,N,0,0,0,0,0,0,,0,0
+E0499,Professional/Technical,Male,White,50,N,2024-06-24,2.52,Full-time,40,Main Campus,N,112950,106740,0,N,N,N,N,Y,112950,N,Y,N,0,0,0,0,0,0,,0,0
+E0500,Administrative,Female,Hispanic or Latino,41,N,2019-02-04,7.9,Full-time,40,North Clinic,N,71610,69450,0,N,N,N,N,N,71610,N,Y,Y,4,2864,0,2506,0,0,,0,77624

@@ -1,0 +1,501 @@
+Employee_ID,Job_Class,Gender,Race_Ethnicity,Age,Disability_Self_ID,Hire_Date,Years_of_Service,Employment_Status,Hours_Per_Week,Location,Union_CBA,Compensation_2026,Compensation_2025,Ownership_Pct,Officer,Family_of_5pct_Owner,HCE,Key_Employee,HCI_105h,Plan_Comp_401a17,Excludable_410b,Eligible,Participating,Deferral_Pct_Elected,Elective_Deferral_$,Catch_Up_$,Employer_Match_$,After_Tax_$,SH_Nonelective_$,PS_Allocation_Group,Profit_Sharing_$,Account_Balance_12_31_2025
+E0001,Hourly Operations,Male,Hispanic or Latino,44,N,2025-09-01,1.33,Full-time,37.5,Columbus,N,33670,32150,0,N,N,N,N,N,33670,N,Y,N,0,0,0,0,0,0,,0,527
+E0002,Senior Management,Male,White,49,N,2011-07-05,15.49,Full-time,40,Dallas,N,201850,195050,1.5,Y,N,Y,Y,Y,201850,N,Y,Y,5,10092,0,5046,0,0,,0,151505
+E0003,Senior Management,Female,Hispanic or Latino,53,N,2012-02-10,14.89,Full-time,40,Columbus,N,230460,223790,1.5,Y,N,Y,Y,Y,230460,N,Y,Y,5,11523,0,5762,0,0,,0,399893
+E0004,Hourly Operations,Male,Hispanic or Latino,26,N,2023-07-09,3.48,Full-time,40,Columbus,Y,41320,39790,0,N,N,N,N,N,41320,Y,N,N,0,0,0,0,0,0,,0,0
+E0005,Hourly Operations,Female,White,18,N,2026-12-13,0.05,Full-time,37.5,Memphis HQ,N,49970,47200,0,N,N,N,N,N,49970,Y,N,N,0,0,0,0,0,0,,0,0
+E0006,Hourly Operations,Female,Hispanic or Latino,22,N,2022-12-31,4,Full-time,40,Memphis HQ,Y,42150,41220,0,N,N,N,N,N,42150,Y,N,N,0,0,0,0,0,0,,0,0
+E0007,Hourly Operations,Male,Hispanic or Latino,32,N,2023-12-25,3.02,Full-time,37.5,Dallas,N,33200,31620,0,N,N,N,N,N,33200,N,Y,Y,3,996,0,498,0,0,,0,14487
+E0008,Hourly Operations,Male,Other (AIAN/NHPI),44,N,2022-04-15,4.71,Full-time,40,Dallas,N,48920,46360,0,N,N,N,N,N,48920,N,Y,N,0,0,0,0,0,0,,0,6125
+E0009,Professional/Technical,Male,White,39,N,2012-11-21,14.11,Full-time,40,Memphis HQ,N,82500,79740,0,N,N,N,N,N,82500,N,Y,N,0,0,0,0,0,0,,0,10176
+E0010,Administrative,Female,White,53,N,2018-06-07,8.57,Full-time,40,Columbus,N,54600,53210,0,N,Y,Y,N,N,54600,N,Y,Y,5,2730,0,1365,0,0,,0,117474
+E0011,Hourly Operations,Male,Black or African American,28,N,2026-04-15,0.71,Full-time,40,Columbus,N,30040,28790,0,N,N,N,N,N,30040,N,Y,N,0,0,0,0,0,0,,0,302
+E0012,Supervisor,Female,Black or African American,53,N,1992-01-01,35,Full-time,40,Dallas,N,85980,83410,0,N,N,N,N,N,85980,N,Y,Y,3,2579,0,1290,0,0,,0,405481
+E0013,Administrative,Female,Hispanic or Latino,29,N,2016-01-01,11,Full-time,42,Memphis HQ,N,50670,47970,0,N,N,N,N,N,50670,N,Y,Y,6,3040,0,1520,0,0,,0,93569
+E0014,Hourly Operations,Male,Black or African American,48,N,2023-06-08,3.56,Full-time,37.5,Dallas,N,46370,44830,0,N,N,N,N,N,46370,N,Y,Y,3,1391,0,696,0,0,,0,10955
+E0015,Hourly Operations,Female,Asian,35,N,2026-02-07,0.9,Full-time,42,Memphis HQ,Y,33570,32470,0,N,N,N,N,N,33570,Y,N,N,0,0,0,0,0,0,,0,0
+E0016,Supervisor,Male,Hispanic or Latino,27,N,2017-12-31,9,Full-time,40,Memphis HQ,N,89780,86440,0,N,N,N,N,Y,89780,N,Y,Y,6,5387,0,2693,0,0,,0,52235
+E0017,Professional/Technical,Male,White,29,N,2016-01-01,11,Full-time,37.5,Memphis HQ,N,100240,96890,0,N,N,N,N,Y,100240,N,Y,Y,3,3007,0,1504,0,0,,0,76057
+E0018,Professional/Technical,Female,White,27,N,2017-12-31,9,Full-time,40,Memphis HQ,N,138200,131790,0,N,N,N,N,Y,138200,N,Y,Y,4,5528,0,2764,0,0,,0,59076
+E0019,Professional/Technical,Female,White,49,N,2018-07-12,8.47,Full-time,37.5,Dallas,N,98520,93020,0,N,N,N,N,Y,98520,N,Y,Y,6,5911,0,2956,0,0,,0,51445
+E0020,Professional/Technical,Male,White,34,N,2023-10-10,3.23,Full-time,40,Dallas,N,129090,125710,0,N,N,N,N,Y,129090,N,Y,Y,5,6454,0,3227,0,0,,0,31965
+E0021,Hourly Operations,Male,Black or African American,28,N,2025-11-14,1.13,Full-time,40,Columbus,N,39350,37760,0,N,N,N,N,N,39350,N,Y,Y,5,1968,0,984,0,0,,0,3083
+E0022,Senior Management,Male,Two or More Races,50,N,2025-05-15,1.63,Full-time,40,Columbus,N,185030,174640,0,Y,N,Y,N,Y,185030,N,Y,Y,8,14802,0,5551,0,0,,0,26505
+E0023,Supervisor,Male,White,34,N,2022-12-22,4.02,Full-time,40,Columbus,N,63610,61500,0,N,N,N,N,N,63610,N,Y,Y,3,1908,0,954,0,0,,0,52339
+E0024,Administrative,Male,White,46,N,2026-09-30,0.25,Full-time,42,Columbus,N,66810,64070,0,N,N,N,N,N,66810,Y,N,N,0,0,0,0,0,0,,0,0
+E0025,Hourly Operations,Male,Hispanic or Latino,41,N,2026-06-20,0.53,Part-time,25,Columbus,N,25420,24550,0,N,N,N,N,N,25420,N,Y,Y,6,1525,0,762,0,0,,0,950
+E0026,Administrative,Female,White,43,N,2025-12-22,1.02,Full-time,37.5,Columbus,N,46970,45560,0,N,N,N,N,N,46970,N,Y,Y,3,1409,0,704,0,0,,0,3005
+E0027,Senior Management,Male,White,44,N,2026-07-01,0.5,Full-time,40,Columbus,N,255530,250340,0,Y,N,Y,Y,Y,255530,N,Y,Y,6,15332,0,7666,0,0,,0,9455
+E0028,Executive,Male,White,61,N,2000-03-14,26.8,Full-time,37.5,Columbus,N,456700,434650,22,Y,N,Y,Y,Y,360000,N,Y,Y,6.81,24500,11250,10800,0,0,,0,2450342
+E0029,Senior Management,Female,White,48,N,2025-07-09,1.48,Full-time,40,Memphis HQ,N,184020,177880,0,Y,N,Y,N,Y,184020,N,Y,Y,8,14722,0,5521,0,0,,0,10558
+E0030,Professional/Technical,Male,Hispanic or Latino,30,N,2022-12-19,4.03,Full-time,40,Dallas,N,109730,105050,0,N,N,N,N,Y,109730,N,Y,Y,8,8778,0,3292,0,0,,0,24734
+E0031,Hourly Operations,Male,White,32,N,2024-12-08,2.06,Full-time,40,Memphis HQ,N,43060,41410,0,N,N,N,N,N,43060,N,Y,Y,4,1722,0,861,0,0,,0,22115
+E0032,Hourly Operations,Male,White,18,N,2026-12-13,0.05,Full-time,40,Columbus,Y,32360,31040,0,N,N,N,N,N,32360,Y,N,N,0,0,0,0,0,0,,0,0
+E0033,Administrative,Female,Asian,38,N,2023-12-12,3.05,Full-time,40,Columbus,N,40580,38700,0,N,N,N,N,N,40580,N,Y,Y,6,2435,0,1217,0,0,,0,23205
+E0034,Senior Management,Male,White,55,N,1993-09-04,33.32,Full-time,40,Memphis HQ,N,196610,187020,0,Y,N,Y,N,Y,196610,N,Y,Y,6,11797,0,5898,0,0,,0,326264
+E0035,Professional/Technical,Male,Black or African American,59,N,2025-08-29,1.34,Full-time,40,Dallas,N,102510,99720,0,N,N,N,N,Y,102510,N,Y,N,0,0,0,0,0,0,,0,4322
+E0036,Hourly Operations,Female,Black or African American,38,N,2020-02-08,6.89,Part-time,28,Columbus,Y,20680,19940,0,N,N,N,N,N,20680,Y,N,N,0,0,0,0,0,0,,0,0
+E0037,Supervisor,Male,Asian,41,N,2013-02-01,13.91,Full-time,40,Dallas,N,117870,114920,0,N,N,N,N,Y,117870,N,Y,N,0,0,0,0,0,0,,0,39189
+E0038,Professional/Technical,Male,Black or African American,49,N,2026-11-13,0.13,Full-time,40,Memphis HQ,N,127490,122900,0,N,N,N,N,Y,127490,Y,N,N,0,0,0,0,0,0,,0,0
+E0039,Administrative,Female,White,18,N,2026-12-13,0.05,Full-time,40,Columbus,N,53920,52490,0,N,N,N,N,N,53920,Y,N,N,0,0,0,0,0,0,,0,0
+E0040,Professional/Technical,Female,Asian,26,N,2018-12-31,8,Full-time,40,Memphis HQ,N,144920,137290,0,N,N,N,N,Y,144920,N,Y,Y,10,14492,0,4348,0,0,,0,141369
+E0041,Supervisor,Female,Other (AIAN/NHPI),56,N,2022-06-23,4.52,Full-time,37.5,Memphis HQ,N,71680,68110,0,N,N,N,N,N,71680,N,Y,Y,6,4301,0,2150,0,0,,0,17741
+E0042,Executive,Male,White,58,N,2026-04-22,0.69,Full-time,40,Memphis HQ,N,430900,420930,12,Y,N,Y,Y,Y,360000,N,Y,N,0,0,0,0,0,0,,0,3213
+E0043,Hourly Operations,Male,Black or African American,22,Y,2025-04-26,1.68,Full-time,40,Dallas,N,45790,44320,0,N,N,N,N,N,45790,N,Y,Y,4,1832,0,916,0,0,,0,7979
+E0044,Hourly Operations,Male,Hispanic or Latino,30,N,2026-10-18,0.2,Full-time,42,Dallas,N,43620,41260,0,N,N,N,N,N,43620,Y,N,N,0,0,0,0,0,0,,0,0
+E0045,Professional/Technical,Male,White,18,N,2026-12-13,0.05,Full-time,40,Dallas,N,106020,100170,0,N,N,N,N,Y,106020,Y,N,N,0,0,0,0,0,0,,0,0
+E0046,Supervisor,Female,Hispanic or Latino,45,N,2018-11-10,8.14,Full-time,42,Columbus,N,66790,63740,0,N,N,N,N,N,66790,N,Y,Y,8,5343,0,2004,0,0,,0,50332
+E0047,Hourly Operations,Male,Black or African American,32,N,2022-03-22,4.78,Full-time,40,Dallas,N,50380,49080,0,N,N,N,N,N,50380,N,Y,Y,3,1511,0,756,0,0,,0,9456
+E0048,Professional/Technical,Male,Hispanic or Latino,33,N,2025-11-26,1.1,Full-time,37.5,Dallas,N,115740,109810,0,N,N,N,N,Y,115740,N,Y,N,0,0,0,0,0,0,,0,3492
+E0049,Professional/Technical,Female,White,32,N,2019-02-10,7.89,Full-time,40,Memphis HQ,N,117130,114040,0,N,N,N,N,Y,117130,N,Y,N,0,0,0,0,0,0,,0,0
+E0050,Administrative,Female,Black or African American,40,N,2018-03-04,8.83,Full-time,42,Columbus,N,47610,46480,0,N,N,N,N,N,47610,N,Y,Y,4,1904,0,952,0,0,,0,26931
+E0051,Hourly Operations,Male,Black or African American,27,N,2025-06-26,1.51,Part-time,15,Dallas,N,17240,16370,0,N,N,N,N,N,17240,N,Y,N,0,0,0,0,0,0,,0,0
+E0052,Hourly Operations,Male,Black or African American,40,Y,2023-02-05,3.9,Full-time,42,Dallas,N,48730,46900,0,N,N,N,N,N,48730,N,Y,N,0,0,0,0,0,0,,0,0
+E0053,Hourly Operations,Female,Hispanic or Latino,33,N,2026-12-06,0.07,Full-time,37.5,Memphis HQ,N,34580,33110,0,N,N,N,N,N,34580,Y,N,N,0,0,0,0,0,0,,0,0
+E0054,Professional/Technical,Female,White,43,N,2019-05-10,7.64,Full-time,40,Columbus,N,118930,115810,0,N,N,N,N,Y,118930,N,Y,Y,3,3568,0,1784,0,0,,0,88613
+E0055,Hourly Operations,Male,Black or African American,31,N,2024-10-13,2.21,Full-time,40,Dallas,N,45510,44340,0,N,N,N,N,N,45510,N,Y,Y,10,4551,0,1365,0,0,,0,7255
+E0056,Administrative,Female,White,36,N,2022-07-02,4.5,Full-time,42,Columbus,N,51470,50200,0,N,N,N,N,N,51470,N,Y,Y,10,5147,0,1544,0,0,,0,18260
+E0057,Hourly Operations,Female,Hispanic or Latino,32,N,2026-11-11,0.14,Full-time,40,Memphis HQ,Y,40330,39170,0,N,N,N,N,N,40330,Y,N,N,0,0,0,0,0,0,,0,0
+E0058,Supervisor,Male,White,35,N,2018-09-27,8.26,Full-time,37.5,Dallas,N,86230,83430,0,N,N,N,N,N,86230,N,Y,N,0,0,0,0,0,0,,0,13432
+E0059,Administrative,Female,Hispanic or Latino,34,N,2016-06-30,10.5,Full-time,40,Dallas,N,55670,53520,0,N,N,N,N,N,55670,N,Y,Y,5,2784,0,1392,0,0,,0,60490
+E0060,Hourly Operations,Female,Hispanic or Latino,26,N,2025-09-30,1.25,Full-time,37.5,Columbus,N,32620,30820,0,N,N,N,N,N,32620,N,Y,Y,6,1957,0,978,0,0,,0,2978
+E0061,Administrative,Female,Hispanic or Latino,50,N,2016-09-06,10.32,Full-time,42,Dallas,N,46390,44590,0,N,N,N,N,N,46390,N,Y,N,0,0,0,0,0,0,,0,12909
+E0062,Supervisor,Female,White,59,N,2012-10-13,14.21,Full-time,42,Columbus,N,81570,77140,0,N,N,N,N,N,81570,N,Y,Y,8,6526,0,2447,0,0,,0,79974
+E0063,Professional/Technical,Female,Hispanic or Latino,45,N,2023-11-24,3.1,Full-time,42,Memphis HQ,N,121790,118080,0,N,N,N,N,Y,121790,N,Y,Y,4,4872,0,2436,0,0,,0,47996
+E0064,Hourly Operations,Female,Black or African American,41,N,2026-07-14,0.47,Full-time,40,Columbus,N,42200,41050,0,N,N,N,N,N,42200,Y,N,N,0,0,0,0,0,0,,0,0
+E0065,Hourly Operations,Male,White,33,N,2026-04-07,0.73,Part-time,22,Columbus,N,18160,17470,0,N,N,N,N,N,18160,N,Y,Y,6,1090,0,545,0,0,,0,756
+E0066,Administrative,Female,Black or African American,58,N,2026-03-02,0.83,Full-time,40,Dallas,N,78640,77020,0,N,N,N,N,N,78640,N,Y,Y,6,4718,0,2359,0,0,,0,6153
+E0067,Professional/Technical,Male,White,42,N,2018-07-07,8.48,Full-time,40,Dallas,N,99540,94200,0,N,N,N,N,Y,99540,N,Y,Y,3,2986,0,1493,0,0,,0,65462
+E0068,Hourly Operations,Male,Black or African American,21,N,2024-01-01,3,Full-time,40,Memphis HQ,N,29790,28650,0,N,N,N,N,N,29790,N,Y,Y,8,2383,0,894,0,0,,0,18780
+E0069,Hourly Operations,Female,White,43,N,2020-12-01,6.08,Full-time,40,Columbus,N,35120,33930,0,N,N,N,N,N,35120,N,Y,N,0,0,0,0,0,0,,0,0
+E0070,Hourly Operations,Male,Black or African American,31,N,2023-03-12,3.81,Full-time,40,Memphis HQ,N,46410,44220,0,N,N,N,N,N,46410,N,Y,Y,3,1392,0,696,0,0,,0,18765
+E0071,Administrative,Female,Black or African American,34,N,2020-03-24,6.77,Full-time,37.5,Memphis HQ,N,65280,63210,0,N,N,N,N,N,65280,N,Y,N,0,0,0,0,0,0,,0,0
+E0072,Hourly Operations,Male,White,52,N,2025-09-17,1.29,Part-time,15,Memphis HQ,N,15770,15040,0,N,N,N,N,N,15770,N,Y,N,0,0,0,0,0,0,,0,0
+E0073,Hourly Operations,Male,Black or African American,50,N,2024-09-28,2.26,Full-time,40,Memphis HQ,N,35390,34430,0,N,N,N,N,N,35390,N,Y,N,0,0,0,0,0,0,,0,0
+E0074,Administrative,Male,White,41,N,2017-08-17,9.37,Full-time,37.5,Columbus,N,58270,55840,0,N,N,N,N,N,58270,N,Y,Y,5,2914,0,1457,0,0,,0,57317
+E0075,Hourly Operations,Female,Black or African American,20,N,2024-12-31,2,Full-time,40,Dallas,N,29350,28240,0,N,N,N,N,N,29350,Y,N,N,0,0,0,0,0,0,,0,0
+E0076,Professional/Technical,Female,White,25,N,2025-05-27,1.6,Full-time,40,Dallas,N,135960,130720,0,N,N,N,N,Y,135960,N,Y,Y,4,5438,0,2719,0,0,,0,42118
+E0077,Senior Management,Female,White,40,N,2024-04-16,2.71,Full-time,42,Memphis HQ,N,155620,150580,0,Y,N,N,N,Y,155620,N,Y,Y,3,4669,0,2334,0,0,,0,32594
+E0078,Hourly Operations,Male,Hispanic or Latino,41,N,2024-12-25,2.02,Part-time,17,Memphis HQ,N,15740,15320,0,N,N,N,N,N,15740,N,Y,Y,5,787,0,394,0,0,,0,2501
+E0079,Hourly Operations,Male,White,18,N,2026-12-13,0.05,Full-time,37.5,Columbus,N,31010,29450,0,N,N,N,N,N,31010,Y,N,N,0,0,0,0,0,0,,0,0
+E0080,Administrative,Male,White,37,Y,2022-04-04,4.74,Full-time,40,Dallas,N,56780,55590,0,N,N,N,N,N,56780,N,Y,Y,3,1703,0,852,0,0,,0,33583
+E0081,Professional/Technical,Female,White,34,N,2025-09-13,1.3,Full-time,40,Dallas,N,116870,113730,0,N,N,N,N,Y,116870,N,Y,Y,3,3506,0,1753,0,0,,0,6403
+E0082,Administrative,Female,Black or African American,39,N,2019-01-09,7.98,Full-time,40,Memphis HQ,N,54310,52980,0,N,N,N,N,N,54310,N,Y,Y,3,1629,0,814,0,0,,0,32818
+E0083,Hourly Operations,Female,White,36,N,2024-03-23,2.77,Full-time,40,Columbus,N,46070,45020,0,N,N,N,N,N,46070,N,Y,N,0,0,0,0,0,0,,0,1060
+E0084,Hourly Operations,Male,White,49,N,2023-03-30,3.76,Full-time,40,Columbus,N,45090,42920,0,N,N,N,N,N,45090,N,Y,Y,4,1804,0,902,0,0,,0,44338
+E0085,Hourly Operations,Male,Black or African American,39,N,2026-09-05,0.32,Full-time,40,Memphis HQ,N,41070,39140,0,N,N,N,N,N,41070,Y,N,N,0,0,0,0,0,0,,0,0
+E0086,Professional/Technical,Male,White,35,N,2013-10-24,13.19,Full-time,40,Memphis HQ,N,103880,98310,0,N,N,N,N,Y,103880,N,Y,Y,4,4155,0,2078,0,0,,0,71648
+E0087,Hourly Operations,Male,Black or African American,28,N,2021-08-23,5.36,Full-time,40,Dallas,N,30010,29030,0,N,N,N,N,N,30010,N,Y,Y,5,1500,0,750,0,0,,0,23558
+E0088,Senior Management,Female,Two or More Races,48,N,2014-04-21,12.7,Full-time,40,Memphis HQ,N,167780,161830,0,Y,N,Y,N,Y,167780,N,Y,Y,6,10067,0,5033,0,0,,0,138963
+E0089,Supervisor,Male,White,56,N,2020-11-13,6.13,Full-time,37.5,Memphis HQ,N,52600,49890,0,N,N,N,N,N,52600,N,Y,Y,4,2104,0,1052,0,0,,0,17452
+E0090,Administrative,Female,White,38,N,2026-07-29,0.42,Full-time,37.5,Memphis HQ,N,59100,56100,0,N,N,N,N,N,59100,Y,N,N,0,0,0,0,0,0,,0,0
+E0091,Professional/Technical,Female,White,42,N,2020-04-16,6.71,Full-time,37.5,Columbus,N,97980,92550,0,N,N,N,N,Y,97980,N,Y,N,0,0,0,0,0,0,,0,0
+E0092,Administrative,Male,Two or More Races,59,N,2023-12-05,3.07,Full-time,42,Memphis HQ,N,63140,61880,0,N,N,N,N,N,63140,N,Y,Y,3,1894,0,947,0,0,,0,24884
+E0093,Hourly Operations,Female,Black or African American,34,N,2026-08-20,0.36,Part-time,20,Dallas,N,23880,23380,0,N,N,N,N,N,23880,Y,N,N,0,0,0,0,0,0,,0,0
+E0094,Administrative,Female,Hispanic or Latino,68,N,2022-12-03,4.08,Full-time,42,Dallas,N,39610,37520,0,N,N,N,N,N,39610,N,Y,Y,8,3169,0,1188,0,0,,0,12184
+E0095,Hourly Operations,Male,Hispanic or Latino,38,N,2026-03-04,0.83,Full-time,37.5,Memphis HQ,N,43130,41730,0,N,N,N,N,N,43130,N,Y,N,0,0,0,0,0,0,,0,0
+E0096,Professional/Technical,Male,White,45,Y,2024-04-17,2.7,Full-time,40,Dallas,N,99670,96740,0,N,N,N,N,Y,99670,N,Y,Y,8,7974,0,2990,0,0,,0,62419
+E0097,Hourly Operations,Male,Black or African American,55,N,2024-02-22,2.86,Full-time,40,Memphis HQ,N,40620,39010,0,N,N,N,N,N,40620,N,Y,Y,3,1219,0,609,0,0,,0,7598
+E0098,Professional/Technical,Female,White,54,N,2014-06-27,12.51,Full-time,40,Memphis HQ,N,115390,111510,0,N,N,N,N,Y,115390,N,Y,Y,3,3462,0,1731,0,0,,0,213585
+E0099,Hourly Operations,Male,White,23,N,2023-01-13,3.96,Full-time,40,Dallas,Y,38400,36380,0,N,N,N,N,N,38400,Y,N,N,0,0,0,0,0,0,,0,0
+E0100,Administrative,Male,White,47,N,2021-02-11,5.88,Full-time,40,Dallas,N,42550,41410,0,N,N,N,N,N,42550,N,Y,Y,6,2553,0,1276,0,0,,0,12156
+E0101,Supervisor,Male,Hispanic or Latino,52,N,2020-12-24,6.02,Full-time,40,Columbus,N,107360,101500,0,N,N,N,N,Y,107360,N,Y,N,0,0,0,0,0,0,,0,0
+E0102,Supervisor,Male,Two or More Races,22,N,2022-12-31,4,Full-time,37.5,Dallas,N,72960,71350,0,N,N,N,N,N,72960,N,Y,Y,5,3648,0,1824,0,0,,0,12310
+E0103,Administrative,Female,White,42,N,2026-10-25,0.18,Full-time,40,Columbus,N,60180,58810,0,N,N,N,N,N,60180,Y,N,N,0,0,0,0,0,0,,0,0
+E0104,Professional/Technical,Male,White,49,N,2024-07-26,2.43,Full-time,37.5,Columbus,N,109670,105730,0,N,N,N,N,Y,109670,N,Y,Y,3,3290,0,1645,0,0,,0,67676
+E0105,Hourly Operations,Male,White,40,N,2026-03-04,0.83,Full-time,42,Memphis HQ,N,48990,47420,0,N,N,N,N,N,48990,N,Y,Y,4,1960,0,980,0,0,,0,3408
+E0106,Administrative,Male,White,35,N,2016-06-22,10.52,Full-time,40,Memphis HQ,N,50980,49090,0,N,N,N,N,N,50980,N,Y,Y,6,3059,0,1529,0,0,,0,43767
+E0107,Professional/Technical,Female,White,40,N,2023-10-08,3.23,Full-time,40,Columbus,N,91090,86290,0,N,N,N,N,Y,91090,N,Y,N,0,0,0,0,0,0,,0,0
+E0108,Professional/Technical,Female,Asian,35,N,2020-04-24,6.69,Full-time,37.5,Dallas,N,99320,94960,0,N,N,N,N,Y,99320,N,Y,N,0,0,0,0,0,0,,0,0
+E0109,Hourly Operations,Female,White,55,N,2024-08-02,2.41,Full-time,37.5,Dallas,Y,32300,31370,0,N,N,N,N,N,32300,Y,N,N,0,0,0,0,0,0,,0,0
+E0110,Hourly Operations,Female,Hispanic or Latino,18,N,2026-12-13,0.05,Seasonal,38,Columbus,N,36500,34480,0,N,N,N,N,N,36500,Y,N,N,0,0,0,0,0,0,,0,0
+E0111,Hourly Operations,Male,Black or African American,22,N,2024-01-11,2.97,Full-time,40,Columbus,Y,34610,32750,0,N,N,N,N,N,34610,Y,N,N,0,0,0,0,0,0,,0,0
+E0112,Hourly Operations,Male,White,18,N,2026-12-13,0.05,Part-time,27,Memphis HQ,N,28150,27360,0,N,N,N,N,N,28150,Y,N,N,0,0,0,0,0,0,,0,0
+E0113,Administrative,Female,Asian,44,N,2023-05-12,3.64,Full-time,37.5,Dallas,N,54100,51990,0,N,N,N,N,N,54100,N,Y,Y,6,3246,0,1623,0,0,,0,33467
+E0114,Hourly Operations,Male,White,43,N,2026-07-28,0.43,Full-time,42,Memphis HQ,N,40540,38520,0,N,N,N,N,N,40540,Y,N,N,0,0,0,0,0,0,,0,0
+E0115,Hourly Operations,Male,White,36,N,2026-05-31,0.59,Full-time,40,Memphis HQ,N,50220,48130,0,N,N,N,N,N,50220,N,Y,N,0,0,0,0,0,0,,0,520
+E0116,Hourly Operations,Male,Black or African American,32,N,2024-07-25,2.43,Full-time,37.5,Dallas,N,46530,44600,0,N,N,N,N,N,46530,N,Y,Y,5,2326,0,1163,0,0,,0,7920
+E0117,Hourly Operations,Male,Hispanic or Latino,56,N,2026-11-14,0.13,Full-time,37.5,Memphis HQ,Y,47530,46360,0,N,N,N,N,N,47530,Y,N,N,0,0,0,0,0,0,,0,0
+E0118,Hourly Operations,Male,Black or African American,24,N,2020-12-31,6,Full-time,37.5,Dallas,N,33140,31880,0,N,N,N,N,N,33140,N,Y,Y,6,1988,0,994,0,0,,0,34907
+E0119,Hourly Operations,Female,Black or African American,25,N,2026-09-13,0.3,Seasonal,33,Dallas,Y,36760,35600,0,N,N,N,N,N,36760,Y,N,N,0,0,0,0,0,0,,0,0
+E0120,Supervisor,Female,White,25,N,2021-04-26,5.68,Full-time,40,Memphis HQ,N,84080,82050,0,N,N,N,N,N,84080,N,Y,Y,4,3363,0,1682,0,0,,0,26965
+E0121,Administrative,Female,White,32,N,2019-04-15,7.71,Full-time,40,Dallas,N,72850,70230,0,N,N,N,N,N,72850,N,Y,N,0,0,0,0,0,0,,0,0
+E0122,Supervisor,Female,Black or African American,57,N,2026-12-01,0.08,Full-time,37.5,Columbus,N,98090,94020,0,N,N,N,N,Y,98090,Y,N,N,0,0,0,0,0,0,,0,0
+E0123,Hourly Operations,Female,Hispanic or Latino,39,Y,2025-02-24,1.85,Full-time,40,Dallas,Y,49460,47360,0,N,N,N,N,N,49460,Y,N,N,0,0,0,0,0,0,,0,0
+E0124,Hourly Operations,Male,Black or African American,49,N,2014-01-17,12.95,Full-time,42,Columbus,Y,36930,34840,0,N,N,N,N,N,36930,Y,N,N,0,0,0,0,0,0,,0,0
+E0125,Hourly Operations,Male,White,38,N,2022-08-26,4.35,Full-time,40,Dallas,N,43870,42450,0,N,N,N,N,N,43870,N,Y,N,0,0,0,0,0,0,,0,0
+E0126,Hourly Operations,Male,White,23,N,2026-02-06,0.9,Full-time,40,Memphis HQ,N,42270,40560,0,N,N,N,N,N,42270,N,Y,N,0,0,0,0,0,0,,0,0
+E0127,Hourly Operations,Male,Hispanic or Latino,33,N,2024-10-03,2.24,Full-time,40,Memphis HQ,N,33410,32640,0,N,N,N,N,N,33410,N,Y,Y,6,2005,0,1002,0,0,,0,5031
+E0128,Hourly Operations,Male,White,23,N,2022-04-02,4.75,Full-time,40,Dallas,Y,45210,44150,0,N,N,N,N,N,45210,Y,N,N,0,0,0,0,0,0,,0,0
+E0129,Administrative,Female,White,59,N,2020-11-23,6.1,Full-time,40,Memphis HQ,N,44600,42900,0,N,N,N,N,N,44600,N,Y,N,0,0,0,0,0,0,,0,1057
+E0130,Hourly Operations,Male,White,27,N,2026-05-30,0.59,Full-time,42,Dallas,N,37650,35910,0,N,N,N,N,N,37650,N,Y,Y,6,2259,0,1130,0,0,,0,1306
+E0131,Supervisor,Female,White,53,N,2025-10-22,1.19,Full-time,42,Columbus,N,80010,78200,0,N,N,N,N,N,80010,N,Y,Y,8,6401,0,2400,0,0,,0,15966
+E0132,Supervisor,Female,White,28,N,2026-04-25,0.68,Full-time,40,Columbus,N,87400,83730,0,N,N,N,N,Y,87400,N,Y,N,0,0,0,0,0,0,,0,1987
+E0133,Hourly Operations,Male,Black or African American,50,N,2022-12-20,4.03,Full-time,40,Columbus,Y,33810,32530,0,N,N,N,N,N,33810,Y,N,N,0,0,0,0,0,0,,0,0
+E0134,Hourly Operations,Male,Two or More Races,21,N,2024-03-17,2.79,Full-time,37.5,Memphis HQ,N,39190,37280,0,N,N,N,N,N,39190,N,Y,Y,6,2351,0,1176,0,0,,0,4623
+E0135,Hourly Operations,Male,Hispanic or Latino,34,N,2025-09-08,1.31,Full-time,42,Memphis HQ,N,35170,33840,0,N,N,N,N,N,35170,N,Y,Y,8,2814,0,1055,0,0,,0,5649
+E0136,Professional/Technical,Female,Black or African American,36,N,2013-05-13,13.63,Full-time,40,Columbus,N,105840,101480,0,N,N,N,N,Y,105840,N,Y,Y,6,6350,0,3175,0,0,,0,113515
+E0137,Hourly Operations,Female,Hispanic or Latino,38,N,2025-12-27,1.01,Full-time,40,Memphis HQ,N,33920,32510,0,N,N,N,N,N,33920,N,Y,Y,3,1018,0,509,0,0,,0,4779
+E0138,Professional/Technical,Male,White,54,N,2024-06-13,2.55,Full-time,40,Columbus,N,127130,120080,0,N,N,N,N,Y,127130,N,Y,Y,6,7628,0,3814,0,0,,0,18262
+E0139,Administrative,Female,Asian,60,N,2025-01-23,1.94,Full-time,40,Columbus,N,47040,44410,0,N,N,N,N,N,47040,N,Y,Y,3,1411,0,706,0,0,,0,20949
+E0140,Administrative,Female,Hispanic or Latino,44,N,2024-07-24,2.44,Full-time,42,Dallas,N,73900,71760,0,N,N,N,N,N,73900,N,Y,Y,3,2217,0,1108,0,0,,0,35189
+E0141,Professional/Technical,Female,White,45,N,2024-11-07,2.15,Full-time,42,Dallas,N,100830,97320,0,N,N,N,N,Y,100830,N,Y,Y,5,5042,0,2521,0,0,,0,55676
+E0142,Administrative,Male,Hispanic or Latino,55,N,2020-08-17,6.37,Full-time,37.5,Memphis HQ,N,59310,56170,0,N,N,N,N,N,59310,N,Y,Y,3,1779,0,890,0,0,,0,68933
+E0143,Professional/Technical,Male,White,53,N,2008-07-22,18.44,Full-time,40,Columbus,N,84420,80330,0,N,N,N,N,N,84420,N,Y,N,0,0,0,0,0,0,,0,30331
+E0144,Hourly Operations,Male,White,18,Y,2026-12-13,0.05,Full-time,40,Memphis HQ,N,43740,41480,0,N,N,N,N,N,43740,Y,N,N,0,0,0,0,0,0,,0,0
+E0145,Hourly Operations,Male,White,32,N,2023-12-28,3.01,Full-time,40,Dallas,N,36800,35490,0,N,N,N,N,N,36800,N,Y,Y,3,1104,0,552,0,0,,0,12884
+E0146,Professional/Technical,Male,Hispanic or Latino,34,N,2025-11-30,1.08,Full-time,40,Dallas,N,79570,76900,0,N,N,N,N,N,79570,N,Y,N,0,0,0,0,0,0,,0,0
+E0147,Hourly Operations,Male,White,26,N,2024-04-21,2.69,Full-time,40,Columbus,N,42820,41740,0,N,N,N,N,N,42820,N,Y,N,0,0,0,0,0,0,,0,0
+E0148,Supervisor,Male,White,51,N,2011-04-14,15.72,Full-time,40,Columbus,N,90320,87360,0,N,N,N,N,Y,90320,N,Y,Y,3,2710,0,1355,0,0,,0,70903
+E0149,Professional/Technical,Male,White,44,N,2023-01-28,3.92,Full-time,40,Columbus,N,126440,121610,0,N,N,N,N,Y,126440,N,Y,Y,3,3793,0,1896,0,0,,0,65014
+E0150,Hourly Operations,Male,Two or More Races,32,N,2024-05-11,2.64,Full-time,42,Dallas,N,29140,27980,0,N,N,N,N,N,29140,N,Y,Y,6,1748,0,874,0,0,,0,9117
+E0151,Hourly Operations,Male,Asian,28,N,2016-12-31,10,Full-time,40,Dallas,N,54590,52090,0,N,N,N,N,N,54590,N,Y,Y,4,2184,0,1092,0,0,,0,22578
+E0152,Hourly Operations,Male,White,37,N,2021-04-22,5.69,Part-time,21,Dallas,N,31000,29830,0,N,N,N,N,N,31000,N,Y,N,0,0,0,0,0,0,,0,0
+E0153,Hourly Operations,Male,Hispanic or Latino,48,N,2026-06-23,0.52,Full-time,42,Memphis HQ,N,55790,53620,0,N,N,N,N,N,55790,N,Y,Y,6,3347,0,1674,0,0,,0,4091
+E0154,Hourly Operations,Female,Hispanic or Latino,18,N,2026-12-13,0.05,Full-time,37.5,Dallas,N,36000,35050,0,N,N,N,N,N,36000,Y,N,N,0,0,0,0,0,0,,0,0
+E0155,Hourly Operations,Female,White,59,N,2020-05-24,6.6,Full-time,42,Columbus,N,33090,32310,0,N,N,N,N,N,33090,N,Y,Y,6,1985,0,992,0,0,,0,19766
+E0156,Senior Management,Male,White,45,Y,2018-12-22,8.02,Full-time,40,Dallas,N,199120,191710,0,N,N,Y,N,Y,199120,N,Y,Y,4,7965,0,3982,0,0,,0,227167
+E0157,Hourly Operations,Male,Hispanic or Latino,40,N,2024-03-05,2.82,Full-time,40,Dallas,N,37330,36040,0,N,N,N,N,N,37330,N,Y,Y,5,1866,0,933,0,0,,0,17575
+E0158,Hourly Operations,Male,White,22,N,2025-11-15,1.13,Full-time,40,Dallas,N,30980,29770,0,N,N,N,N,N,30980,N,Y,N,0,0,0,0,0,0,,0,0
+E0159,Senior Management,Male,Hispanic or Latino,50,N,2023-01-10,3.97,Full-time,40,Columbus,N,178180,172540,0,N,N,Y,N,Y,178180,N,Y,Y,4,7127,0,3564,0,0,,0,50516
+E0160,Hourly Operations,Male,Hispanic or Latino,64,N,2026-10-27,0.18,Full-time,40,Columbus,N,55880,53230,0,N,N,N,N,N,55880,Y,N,N,0,0,0,0,0,0,,0,0
+E0161,Hourly Operations,Male,Hispanic or Latino,33,N,2020-10-10,6.22,Full-time,37.5,Dallas,N,42500,40430,0,N,N,N,N,N,42500,N,Y,Y,6,2550,0,1275,0,0,,0,16107
+E0162,Hourly Operations,Male,White,48,N,2025-09-16,1.29,Full-time,37.5,Memphis HQ,Y,37950,36570,0,N,N,N,N,N,37950,Y,N,N,0,0,0,0,0,0,,0,0
+E0163,Professional/Technical,Male,Hispanic or Latino,38,N,2016-06-29,10.51,Full-time,37.5,Columbus,N,143680,138230,0,N,N,N,N,Y,143680,N,Y,Y,4,5747,0,2874,0,0,,0,398927
+E0164,Hourly Operations,Female,Hispanic or Latino,45,N,2019-07-22,7.44,Full-time,37.5,Memphis HQ,Y,33100,31820,0,N,N,N,N,N,33100,Y,N,N,0,0,0,0,0,0,,0,0
+E0165,Hourly Operations,Female,Black or African American,26,N,2018-12-31,8,Full-time,37.5,Memphis HQ,N,35100,33730,0,N,N,N,N,N,35100,N,Y,N,0,0,0,0,0,0,,0,0
+E0166,Professional/Technical,Female,White,32,N,2026-04-22,0.69,Full-time,40,Dallas,N,143700,139360,0,N,N,N,N,Y,143700,N,Y,Y,4,5748,0,2874,0,0,,0,6185
+E0167,Administrative,Male,White,50,N,2024-08-26,2.35,Full-time,40,Dallas,N,37890,36170,0,N,N,N,N,N,37890,N,Y,Y,3,1137,0,568,0,0,,0,9312
+E0168,Hourly Operations,Male,White,35,N,2026-08-09,0.39,Full-time,40,Dallas,N,43220,41960,0,N,N,N,N,N,43220,Y,N,N,0,0,0,0,0,0,,0,0
+E0169,Administrative,Male,Hispanic or Latino,30,N,2024-10-04,2.24,Full-time,42,Dallas,N,59680,57930,0,N,N,N,N,N,59680,N,Y,Y,6,3581,0,1790,0,0,,0,21187
+E0170,Professional/Technical,Male,White,39,N,2024-07-14,2.46,Full-time,37.5,Memphis HQ,N,80630,77140,0,N,N,N,N,N,80630,N,Y,N,0,0,0,0,0,0,,0,0
+E0171,Professional/Technical,Female,White,47,N,2019-05-15,7.63,Full-time,37.5,Dallas,N,99910,96940,0,N,N,N,N,Y,99910,N,Y,N,0,0,0,0,0,0,,0,0
+E0172,Supervisor,Male,White,22,N,2025-03-30,1.75,Full-time,40,Memphis HQ,N,60390,59120,0,N,N,N,N,N,60390,N,Y,Y,6,3623,0,1812,0,0,,0,9246
+E0173,Professional/Technical,Male,White,30,N,2014-12-31,12,Full-time,40,Columbus,N,98530,96100,0,N,N,N,N,Y,98530,N,Y,Y,6,5912,0,2956,0,0,,0,247462
+E0174,Professional/Technical,Male,Asian,47,Y,2017-12-31,9,Full-time,37.5,Memphis HQ,N,118400,113200,0,N,N,N,N,Y,118400,N,Y,Y,4,4736,0,2368,0,0,,0,117412
+E0175,Hourly Operations,Male,Black or African American,38,N,2025-06-23,1.52,Full-time,42,Columbus,N,36460,35610,0,N,N,N,N,N,36460,N,Y,Y,8,2917,0,1094,0,0,,0,2963
+E0176,Senior Management,Male,White,32,N,2026-01-29,0.92,Full-time,37.5,Memphis HQ,N,174000,166090,0,N,N,Y,N,Y,174000,N,Y,Y,6,10440,0,5220,0,0,,0,20856
+E0177,Hourly Operations,Male,White,33,N,2025-12-02,1.08,Part-time,23,Memphis HQ,N,27410,26220,0,N,N,N,N,N,27410,N,Y,N,0,0,0,0,0,0,,0,0
+E0178,Hourly Operations,Male,Hispanic or Latino,46,N,2023-02-17,3.87,Full-time,40,Memphis HQ,N,31740,30850,0,N,N,N,N,N,31740,N,Y,N,0,0,0,0,0,0,,0,0
+E0179,Hourly Operations,Female,Hispanic or Latino,45,N,2025-12-04,1.07,Full-time,42,Columbus,N,33450,31630,0,N,N,N,N,N,33450,N,Y,N,0,0,0,0,0,0,,0,329
+E0180,Professional/Technical,Female,White,29,N,2025-03-17,1.79,Full-time,42,Dallas,N,112890,108340,0,N,N,N,N,Y,112890,N,Y,N,0,0,0,0,0,0,,0,0
+E0181,Hourly Operations,Male,Hispanic or Latino,40,N,2025-08-12,1.39,Full-time,40,Memphis HQ,Y,44250,42900,0,N,N,N,N,N,44250,Y,N,N,0,0,0,0,0,0,,0,0
+E0182,Hourly Operations,Male,White,38,N,2024-10-11,2.22,Part-time,23,Columbus,N,20500,19500,0,N,N,N,N,N,20500,N,Y,Y,8,1640,0,615,0,0,,0,4454
+E0183,Hourly Operations,Female,Hispanic or Latino,37,N,2026-04-21,0.7,Full-time,40,Memphis HQ,N,36130,35120,0,N,N,N,N,N,36130,N,Y,Y,6,2168,0,1084,0,0,,0,2043
+E0184,Hourly Operations,Male,Hispanic or Latino,35,N,2025-05-30,1.59,Full-time,37.5,Memphis HQ,N,33430,32460,0,N,N,N,N,N,33430,N,Y,N,0,0,0,0,0,0,,0,0
+E0185,Hourly Operations,Female,Hispanic or Latino,46,N,2026-08-18,0.37,Seasonal,28,Dallas,N,22630,21870,0,N,N,N,N,N,22630,Y,N,N,0,0,0,0,0,0,,0,0
+E0186,Professional/Technical,Male,White,50,N,2022-08-26,4.35,Full-time,40,Memphis HQ,N,104090,100130,0,N,N,N,N,Y,104090,N,Y,Y,4,4164,0,2082,0,0,,0,40222
+E0187,Hourly Operations,Male,Hispanic or Latino,41,N,2026-11-02,0.16,Part-time,28,Dallas,N,23150,22440,0,N,N,N,N,N,23150,Y,N,N,0,0,0,0,0,0,,0,0
+E0188,Supervisor,Female,White,34,N,2016-05-13,10.63,Full-time,42,Columbus,N,82150,78610,0,N,N,N,N,N,82150,N,Y,N,0,0,0,0,0,0,,0,11915
+E0189,Hourly Operations,Male,Hispanic or Latino,59,N,2025-02-14,1.88,Full-time,40,Dallas,N,33090,32310,0,N,N,N,N,N,33090,N,Y,Y,4,1324,0,662,0,0,,0,6030
+E0190,Hourly Operations,Female,Black or African American,42,N,2025-02-06,1.9,Full-time,40,Columbus,N,30660,29500,0,N,N,N,N,N,30660,N,Y,Y,10,3066,0,920,0,0,,0,12667
+E0191,Supervisor,Male,White,33,N,2023-04-14,3.72,Full-time,40,Columbus,N,84170,80770,0,N,N,N,N,N,84170,N,Y,Y,8,6734,0,2525,0,0,,0,31331
+E0192,Supervisor,Female,White,39,N,2024-07-19,2.45,Full-time,42,Memphis HQ,N,84060,81830,0,N,N,N,N,N,84060,N,Y,Y,4,3362,0,1681,0,0,,0,12588
+E0193,Senior Management,Female,White,50,N,2025-04-14,1.71,Full-time,40,Dallas,N,170850,166560,0,N,N,Y,N,Y,170850,N,Y,Y,8,13668,0,5126,0,0,,0,78508
+E0194,Senior Management,Male,Black or African American,48,N,2009-10-11,17.22,Full-time,42,Memphis HQ,N,187510,183490,0,N,N,Y,N,Y,187510,N,Y,Y,4,7500,0,3750,0,0,,0,582028
+E0195,Hourly Operations,Male,Hispanic or Latino,37,N,2025-01-23,1.94,Full-time,42,Memphis HQ,Y,48600,46320,0,N,N,N,N,N,48600,Y,N,N,0,0,0,0,0,0,,0,0
+E0196,Hourly Operations,Male,White,22,N,2023-09-17,3.29,Part-time,26,Columbus,N,35750,34460,0,N,N,N,N,N,35750,N,Y,Y,10,3575,0,1072,0,0,,0,10314
+E0197,Hourly Operations,Male,White,19,N,2025-12-31,1,Part-time,19,Columbus,N,23340,22290,0,N,N,N,N,N,23340,Y,N,N,0,0,0,0,0,0,,0,0
+E0198,Senior Management,Female,White,55,N,2015-05-09,11.65,Full-time,37.5,Dallas,N,214330,205350,0,N,N,Y,N,Y,214330,N,Y,Y,8,17146,0,6430,0,0,,0,211870
+E0199,Administrative,Male,White,34,N,2019-01-18,7.95,Full-time,40,Memphis HQ,N,75860,73410,0,N,N,N,N,N,75860,N,Y,Y,6,4552,0,2276,0,0,,0,121495
+E0200,Senior Management,Male,White,49,N,2020-11-25,6.1,Full-time,40,Memphis HQ,N,179590,173580,0,N,N,Y,N,Y,179590,N,Y,Y,6,10775,0,5387,0,0,,0,162143
+E0201,Hourly Operations,Female,White,45,N,2024-11-20,2.11,Full-time,40,Memphis HQ,Y,48410,46750,0,N,N,N,N,N,48410,Y,N,N,0,0,0,0,0,0,,0,0
+E0202,Hourly Operations,Male,Hispanic or Latino,49,N,2025-11-09,1.14,Full-time,37.5,Columbus,N,50770,49220,0,N,N,N,N,N,50770,N,Y,Y,10,5077,0,1523,0,0,,0,3106
+E0203,Hourly Operations,Female,Hispanic or Latino,57,N,2025-03-21,1.78,Full-time,40,Memphis HQ,N,43750,41280,0,N,N,N,N,N,43750,N,Y,Y,8,3500,0,1312,0,0,,0,16978
+E0204,Hourly Operations,Male,Hispanic or Latino,42,N,2024-04-03,2.74,Full-time,42,Dallas,Y,40290,38850,0,N,N,N,N,N,40290,Y,N,N,0,0,0,0,0,0,,0,0
+E0205,Professional/Technical,Male,Hispanic or Latino,42,N,2007-10-12,19.22,Full-time,42,Memphis HQ,N,109060,104830,0,N,N,N,N,Y,109060,N,Y,Y,6,6544,0,3272,0,0,,0,193187
+E0206,Hourly Operations,Female,Hispanic or Latino,36,N,2023-03-20,3.78,Full-time,40,Memphis HQ,N,33780,31940,0,N,N,N,N,N,33780,N,Y,Y,5,1689,0,844,0,0,,0,9606
+E0207,Professional/Technical,Female,Hispanic or Latino,25,N,2026-08-12,0.39,Full-time,42,Dallas,N,107840,102970,0,N,N,N,N,Y,107840,Y,N,N,0,0,0,0,0,0,,0,0
+E0208,Hourly Operations,Female,Hispanic or Latino,44,N,2026-07-09,0.48,Full-time,40,Memphis HQ,N,45850,43470,0,N,N,N,N,N,45850,Y,N,N,0,0,0,0,0,0,,0,0
+E0209,Administrative,Male,White,55,N,2022-12-07,4.07,Full-time,40,Dallas,N,60880,57670,0,N,N,N,N,N,60880,N,Y,N,0,0,0,0,0,0,,0,0
+E0210,Professional/Technical,Male,White,19,N,2025-12-31,1,Full-time,42,Dallas,N,112050,105880,0,N,N,N,N,Y,112050,Y,N,N,0,0,0,0,0,0,,0,0
+E0211,Hourly Operations,Male,Black or African American,29,N,2019-03-20,7.78,Full-time,40,Dallas,N,36970,35210,0,N,N,N,N,N,36970,N,Y,N,0,0,0,0,0,0,,0,0
+E0212,Hourly Operations,Female,White,24,N,2022-09-05,4.32,Full-time,42,Dallas,Y,35000,33210,0,N,N,N,N,N,35000,Y,N,N,0,0,0,0,0,0,,0,0
+E0213,Hourly Operations,Male,White,31,N,2026-06-20,0.53,Part-time,25,Memphis HQ,Y,20250,19360,0,N,N,N,N,N,20250,Y,N,N,0,0,0,0,0,0,,0,0
+E0214,Administrative,Male,White,42,N,2026-03-16,0.79,Full-time,37.5,Dallas,N,70870,67150,0,N,N,N,N,N,70870,N,Y,Y,5,3544,0,1772,0,0,,0,4083
+E0215,Supervisor,Male,White,53,N,2016-10-12,10.22,Full-time,40,Columbus,N,66910,64570,0,N,N,N,N,N,66910,N,Y,Y,5,3346,0,1673,0,0,,0,75049
+E0216,Senior Management,Male,White,49,N,2017-08-01,9.42,Full-time,37.5,Columbus,N,185540,175790,0,N,N,Y,N,Y,185540,N,Y,Y,4,7422,0,3711,0,0,,0,103662
+E0217,Administrative,Female,White,64,N,2026-12-07,0.07,Full-time,37.5,Memphis HQ,N,57380,54870,0,N,N,N,N,N,57380,Y,N,N,0,0,0,0,0,0,,0,0
+E0218,Hourly Operations,Male,Black or African American,52,N,2022-06-24,4.52,Full-time,40,Dallas,Y,32510,31680,0,N,N,N,N,N,32510,Y,N,N,0,0,0,0,0,0,,0,0
+E0219,Hourly Operations,Female,Hispanic or Latino,29,N,2022-04-23,4.69,Part-time,18,Memphis HQ,Y,16860,16040,0,N,N,N,N,N,16860,Y,N,N,0,0,0,0,0,0,,0,0
+E0220,Supervisor,Male,White,38,N,2017-03-26,9.77,Full-time,40,Memphis HQ,N,89390,85370,0,N,N,N,N,Y,89390,N,Y,Y,3,2682,0,1341,0,0,,0,86014
+E0221,Administrative,Male,White,64,N,2018-12-10,8.06,Full-time,37.5,Memphis HQ,N,50780,49530,0,N,N,N,N,N,50780,N,Y,Y,6,3047,0,1523,0,0,,0,86022
+E0222,Hourly Operations,Male,White,37,N,2026-06-20,0.53,Full-time,42,Memphis HQ,Y,43480,41320,0,N,N,N,N,N,43480,Y,N,N,0,0,0,0,0,0,,0,0
+E0223,Administrative,Male,Black or African American,33,N,2022-03-02,4.83,Full-time,42,Dallas,N,43520,42330,0,N,N,N,N,N,43520,N,Y,Y,4,1741,0,870,0,0,,0,23948
+E0224,Professional/Technical,Female,Asian,38,N,2015-11-28,11.09,Full-time,42,Columbus,N,101060,95590,0,N,N,N,N,Y,101060,N,Y,Y,3,3032,0,1516,0,0,,0,108711
+E0225,Administrative,Male,Hispanic or Latino,37,N,2022-12-17,4.04,Full-time,42,Memphis HQ,N,55940,53440,0,N,N,N,N,N,55940,N,Y,Y,3,1678,0,839,0,0,,0,36185
+E0226,Hourly Operations,Male,Hispanic or Latino,38,N,2026-06-15,0.54,Full-time,40,Dallas,N,35880,35070,0,N,N,N,N,N,35880,N,Y,N,0,0,0,0,0,0,,0,0
+E0227,Hourly Operations,Female,Hispanic or Latino,30,N,2018-11-08,8.15,Full-time,42,Columbus,Y,45920,44440,0,N,N,N,N,N,45920,Y,N,N,0,0,0,0,0,0,,0,0
+E0228,Professional/Technical,Female,White,51,N,2014-02-05,12.9,Full-time,40,Dallas,N,110490,106650,0,N,N,N,N,Y,110490,N,Y,Y,3,3315,0,1658,0,0,,0,152022
+E0229,Hourly Operations,Female,Black or African American,31,N,2021-09-22,5.27,Full-time,37.5,Columbus,N,40070,39200,0,N,N,N,N,N,40070,N,Y,Y,3,1202,0,601,0,0,,0,59691
+E0230,Hourly Operations,Male,Hispanic or Latino,46,N,2021-09-28,5.26,Full-time,40,Dallas,N,45680,44480,0,N,N,N,N,N,45680,N,Y,Y,5,2284,0,1142,0,0,,0,18978
+E0231,Hourly Operations,Male,Hispanic or Latino,32,N,2026-09-26,0.26,Full-time,40,Memphis HQ,N,37920,36260,0,N,N,N,N,N,37920,Y,N,N,0,0,0,0,0,0,,0,0
+E0232,Administrative,Male,White,50,N,1997-04-28,29.68,Full-time,37.5,Dallas,N,57110,54480,0,N,N,N,N,N,57110,N,Y,N,0,0,0,0,0,0,,0,0
+E0233,Hourly Operations,Female,White,20,N,2024-12-31,2,Full-time,42,Columbus,N,41660,40450,0,N,N,N,N,N,41660,Y,N,N,0,0,0,0,0,0,,0,0
+E0234,Professional/Technical,Female,White,40,N,2005-10-06,21.23,Full-time,40,Columbus,N,90880,87990,0,N,N,N,N,Y,90880,N,Y,N,0,0,0,0,0,0,,0,21454
+E0235,Hourly Operations,Male,Hispanic or Latino,18,N,2026-12-13,0.05,Seasonal,38,Dallas,Y,33540,32210,0,N,N,N,N,N,33540,Y,N,N,0,0,0,0,0,0,,0,0
+E0236,Professional/Technical,Female,Black or African American,33,N,2018-08-05,8.41,Full-time,40,Memphis HQ,N,134180,130480,0,N,N,N,N,Y,134180,N,Y,Y,8,10734,0,4025,0,0,,0,315129
+E0237,Supervisor,Male,White,48,Y,2009-05-20,17.62,Full-time,40,Memphis HQ,N,72050,68480,0,N,N,N,N,N,72050,N,Y,N,0,0,0,0,0,0,,0,0
+E0238,Hourly Operations,Male,White,45,N,2026-10-14,0.21,Full-time,40,Columbus,N,49890,47170,0,N,N,N,N,N,49890,Y,N,N,0,0,0,0,0,0,,0,0
+E0239,Hourly Operations,Female,White,46,N,2022-12-13,4.05,Full-time,40,Columbus,N,35850,33980,0,N,N,N,N,N,35850,N,Y,Y,4,1434,0,717,0,0,,0,9932
+E0240,Supervisor,Male,Hispanic or Latino,45,Y,2006-02-04,20.9,Full-time,37.5,Dallas,N,79760,76060,0,N,N,N,N,N,79760,N,Y,Y,8,6381,0,2393,0,0,,0,157941
+E0241,Hourly Operations,Female,Black or African American,43,N,2026-09-01,0.33,Full-time,40,Dallas,N,52960,50650,0,N,N,N,N,N,52960,Y,N,N,0,0,0,0,0,0,,0,0
+E0242,Professional/Technical,Male,Black or African American,56,N,2026-07-08,0.48,Full-time,40,Memphis HQ,N,111830,107270,0,N,N,N,N,Y,111830,Y,N,N,0,0,0,0,0,0,,0,0
+E0243,Hourly Operations,Female,Black or African American,43,N,2024-10-15,2.21,Full-time,42,Dallas,N,32660,31880,0,N,N,N,N,N,32660,N,Y,Y,5,1633,0,816,0,0,,0,9106
+E0244,Senior Management,Male,White,48,Y,2019-05-29,7.59,Full-time,37.5,Columbus,N,161040,155220,0,N,N,N,N,Y,161040,N,Y,N,0,0,0,0,0,0,,0,0
+E0245,Hourly Operations,Male,White,34,N,2023-02-19,3.86,Full-time,40,Memphis HQ,N,41670,40770,0,N,N,N,N,N,41670,N,Y,Y,6,2500,0,1250,0,0,,0,5681
+E0246,Hourly Operations,Male,Black or African American,47,N,2021-03-26,5.77,Full-time,40,Dallas,N,43990,41910,0,N,N,N,N,N,43990,N,Y,N,0,0,0,0,0,0,,0,0
+E0247,Hourly Operations,Male,White,35,N,2021-06-24,5.52,Full-time,37.5,Dallas,N,44230,42660,0,N,N,N,N,N,44230,N,Y,Y,8,3538,0,1327,0,0,,0,17822
+E0248,Administrative,Female,White,44,N,2023-07-26,3.43,Full-time,40,Memphis HQ,N,70040,67700,0,N,N,N,N,N,70040,N,Y,N,0,0,0,0,0,0,,0,4657
+E0249,Administrative,Female,White,61,N,2024-11-26,2.09,Full-time,40,Memphis HQ,N,48240,46640,0,N,N,N,N,N,48240,N,Y,Y,3,1447,0,724,0,0,,0,14953
+E0250,Professional/Technical,Female,Asian,44,N,2023-03-12,3.81,Full-time,40,Columbus,N,93260,91260,0,N,N,N,N,Y,93260,N,Y,Y,4,3730,0,1865,0,0,,0,43524
+E0251,Hourly Operations,Female,White,29,N,2022-06-20,4.53,Full-time,40,Columbus,N,42960,41040,0,N,N,N,N,N,42960,N,Y,N,0,0,0,0,0,0,,0,3007
+E0252,Hourly Operations,Male,Two or More Races,37,N,2026-08-24,0.35,Full-time,40,Dallas,Y,34750,33670,0,N,N,N,N,N,34750,Y,N,N,0,0,0,0,0,0,,0,0
+E0253,Supervisor,Male,White,47,N,2026-05-01,0.67,Full-time,40,Memphis HQ,N,78900,77280,0,N,N,N,N,N,78900,N,Y,Y,8,6312,0,2367,0,0,,0,4621
+E0254,Senior Management,Female,Hispanic or Latino,49,N,2016-02-21,10.86,Full-time,40,Columbus,N,177560,170070,0,N,N,Y,N,Y,177560,N,Y,Y,6,10654,0,5327,0,0,,0,371596
+E0255,Supervisor,Female,Hispanic or Latino,34,N,2019-03-09,7.81,Full-time,40,Memphis HQ,N,67490,65280,0,N,N,N,N,N,67490,N,Y,N,0,0,0,0,0,0,,0,13893
+E0256,Supervisor,Male,Black or African American,44,Y,2025-01-19,1.95,Full-time,40,Dallas,N,75490,71810,0,N,N,N,N,N,75490,N,Y,N,0,0,0,0,0,0,,0,0
+E0257,Hourly Operations,Male,Black or African American,42,N,2021-08-08,5.4,Full-time,40,Columbus,N,30810,29990,0,N,N,N,N,N,30810,N,Y,Y,4,1232,0,616,0,0,,0,21927
+E0258,Hourly Operations,Male,Hispanic or Latino,38,N,2026-03-10,0.81,Full-time,42,Memphis HQ,N,40780,39840,0,N,N,N,N,N,40780,N,Y,N,0,0,0,0,0,0,,0,0
+E0259,Senior Management,Male,Asian,47,N,2026-01-10,0.97,Full-time,37.5,Columbus,N,223610,218670,0,N,N,Y,N,Y,223610,N,Y,Y,4,8944,0,4472,0,0,,0,7528
+E0260,Hourly Operations,Male,Black or African American,19,N,2025-12-31,1,Seasonal,32,Dallas,Y,39300,37430,0,N,N,N,N,N,39300,Y,N,N,0,0,0,0,0,0,,0,0
+E0261,Supervisor,Male,Black or African American,30,N,2014-12-31,12,Full-time,42,Dallas,N,77040,73920,0,N,N,N,N,N,77040,N,Y,Y,8,6163,0,2311,0,0,,0,60325
+E0262,Professional/Technical,Female,Hispanic or Latino,37,N,2025-05-03,1.66,Full-time,40,Memphis HQ,N,136770,131470,0,N,N,N,N,Y,136770,N,Y,Y,3,4103,0,2052,0,0,,0,16815
+E0263,Professional/Technical,Male,White,39,N,2018-07-10,8.48,Full-time,37.5,Dallas,N,123380,117300,0,N,N,N,N,Y,123380,N,Y,Y,5,6169,0,3084,0,0,,0,95336
+E0264,Hourly Operations,Male,Asian,40,N,2026-05-12,0.64,Full-time,40,Memphis HQ,N,34930,33150,0,N,N,N,N,N,34930,N,Y,Y,4,1397,0,698,0,0,,0,4222
+E0265,Professional/Technical,Female,White,43,N,2011-03-15,15.8,Full-time,37.5,Memphis HQ,N,160780,153570,0,N,N,N,N,Y,160780,N,Y,Y,8,12862,0,4823,0,0,,0,273932
+E0266,Hourly Operations,Female,Asian,34,N,2026-01-31,0.91,Full-time,40,Dallas,N,39500,37720,0,N,N,N,N,N,39500,N,Y,Y,4,1580,0,790,0,0,,0,5192
+E0267,Hourly Operations,Male,Black or African American,47,N,2018-12-19,8.03,Part-time,16,Columbus,N,15390,15050,0,N,N,N,N,N,15390,N,Y,Y,6,923,0,462,0,0,,0,9552
+E0268,Professional/Technical,Female,White,30,N,2025-03-03,1.83,Full-time,40,Columbus,N,85120,82760,0,N,N,N,N,N,85120,N,Y,Y,6,5107,0,2554,0,0,,0,20478
+E0269,Professional/Technical,Male,White,51,N,2017-03-11,9.81,Full-time,37.5,Columbus,N,135370,128190,0,N,N,N,N,Y,135370,N,Y,Y,4,5415,0,2708,0,0,,0,96523
+E0270,Administrative,Male,White,39,N,2026-04-29,0.67,Full-time,40,Columbus,N,57850,55640,0,N,N,N,N,N,57850,N,Y,N,0,0,0,0,0,0,,0,0
+E0271,Supervisor,Male,White,47,N,2025-04-22,1.69,Full-time,42,Columbus,N,66880,65400,0,N,N,N,N,N,66880,N,Y,Y,3,2006,0,1003,0,0,,0,12316
+E0272,Hourly Operations,Male,Hispanic or Latino,36,N,2026-07-09,0.48,Full-time,40,Dallas,N,25050,24050,0,N,N,N,N,N,25050,Y,N,N,0,0,0,0,0,0,,0,0
+E0273,Professional/Technical,Female,Hispanic or Latino,49,N,2023-11-23,3.1,Full-time,40,Dallas,N,94970,91420,0,N,N,N,N,Y,94970,N,Y,Y,3,2849,0,1424,0,0,,0,106914
+E0274,Hourly Operations,Male,Asian,42,N,2026-05-15,0.63,Full-time,37.5,Columbus,N,41480,40340,0,N,N,N,N,N,41480,N,Y,N,0,0,0,0,0,0,,0,0
+E0275,Administrative,Female,White,19,N,2025-12-31,1,Full-time,40,Memphis HQ,N,39670,38320,0,N,N,N,N,N,39670,Y,N,N,0,0,0,0,0,0,,0,0
+E0276,Professional/Technical,Male,White,34,N,2026-05-14,0.63,Full-time,37.5,Dallas,N,106630,101200,0,N,N,N,N,Y,106630,N,Y,Y,4,4265,0,2132,0,0,,0,2713
+E0277,Administrative,Female,Black or African American,48,N,2022-03-09,4.81,Full-time,37.5,Dallas,N,64430,61670,0,N,N,N,N,N,64430,N,Y,Y,8,5154,0,1933,0,0,,0,26905
+E0278,Hourly Operations,Male,White,41,N,2023-08-17,3.37,Full-time,42,Memphis HQ,N,30660,29410,0,N,N,N,N,N,30660,N,Y,Y,3,920,0,460,0,0,,0,14275
+E0279,Hourly Operations,Male,Hispanic or Latino,48,N,2023-09-09,3.31,Full-time,40,Memphis HQ,N,43560,42350,0,N,N,N,N,N,43560,N,Y,Y,4,1742,0,871,0,0,,0,11580
+E0280,Senior Management,Male,Hispanic or Latino,58,N,2005-01-25,21.93,Full-time,40,Columbus,N,298990,289570,0,N,N,Y,N,Y,298990,N,Y,Y,6,17939,0,8970,0,0,,0,1787107
+E0281,Executive,Female,White,64,N,2000-08-22,26.36,Full-time,37.5,Dallas,N,462560,439670,6.5,Y,N,Y,Y,Y,360000,N,Y,Y,5,18000,0,9000,0,0,,0,872164
+E0282,Supervisor,Male,White,39,N,2026-02-08,0.89,Full-time,42,Dallas,N,82000,79820,0,N,N,N,N,N,82000,N,Y,N,0,0,0,0,0,0,,0,0
+E0283,Professional/Technical,Female,Hispanic or Latino,44,N,2025-05-15,1.63,Full-time,40,Memphis HQ,N,98310,94760,0,N,N,N,N,Y,98310,N,Y,N,0,0,0,0,0,0,,0,0
+E0284,Hourly Operations,Male,White,37,Y,2026-07-09,0.48,Full-time,40,Columbus,N,39710,37520,0,N,N,N,N,N,39710,Y,N,N,0,0,0,0,0,0,,0,0
+E0285,Hourly Operations,Female,Two or More Races,29,N,2024-11-25,2.1,Full-time,40,Memphis HQ,Y,41440,40480,0,N,N,N,N,N,41440,Y,N,N,0,0,0,0,0,0,,0,0
+E0286,Hourly Operations,Male,Hispanic or Latino,36,N,2023-11-12,3.13,Full-time,40,Dallas,N,43300,41220,0,N,N,N,N,N,43300,N,Y,Y,3,1299,0,650,0,0,,0,9324
+E0287,Hourly Operations,Female,Black or African American,57,N,2021-05-30,5.59,Full-time,37.5,Dallas,N,45380,42880,0,N,N,N,N,N,45380,N,Y,N,0,0,0,0,0,0,,0,0
+E0288,Administrative,Female,White,44,N,2026-03-08,0.82,Full-time,40,Columbus,N,64390,62920,0,N,N,N,N,N,64390,N,Y,Y,3,1932,0,966,0,0,,0,6344
+E0289,Hourly Operations,Male,Black or African American,33,N,2025-06-24,1.52,Seasonal,31,Memphis HQ,Y,32570,31340,0,N,N,N,N,N,32570,Y,N,N,0,0,0,0,0,0,,0,0
+E0290,Hourly Operations,Female,White,24,N,2020-12-31,6,Full-time,42,Columbus,N,43650,41630,0,N,N,N,N,N,43650,N,Y,Y,6,2619,0,1310,0,0,,0,39160
+E0291,Supervisor,Male,White,48,N,2014-11-20,12.11,Full-time,37.5,Memphis HQ,N,84490,82190,0,N,N,N,N,N,84490,N,Y,Y,6,5069,0,2534,0,0,,0,74715
+E0292,Hourly Operations,Male,Hispanic or Latino,25,N,2026-07-17,0.46,Full-time,42,Dallas,N,41160,39760,0,N,N,N,N,N,41160,Y,N,N,0,0,0,0,0,0,,0,0
+E0293,Hourly Operations,Female,Black or African American,42,N,2017-02-02,9.91,Full-time,42,Memphis HQ,N,49920,48690,0,N,N,N,N,N,49920,N,Y,Y,3,1498,0,749,0,0,,0,42970
+E0294,Supervisor,Male,Black or African American,49,N,2018-01-01,9,Full-time,37.5,Dallas,N,86730,82010,0,N,N,N,N,Y,86730,N,Y,Y,6,5204,0,2602,0,0,,0,443285
+E0295,Hourly Operations,Male,Hispanic or Latino,22,N,2023-08-29,3.34,Part-time,28,Dallas,N,25250,23830,0,N,N,N,N,N,25250,N,Y,N,0,0,0,0,0,0,,0,0
+E0296,Hourly Operations,Male,Black or African American,28,N,2026-03-26,0.77,Full-time,42,Memphis HQ,N,55600,53810,0,N,N,N,N,N,55600,N,Y,Y,6,3336,0,1668,0,0,,0,5074
+E0297,Senior Management,Male,White,40,N,2016-08-22,10.36,Full-time,37.5,Dallas,N,162790,158000,0,N,N,N,N,Y,162790,N,Y,N,0,0,0,0,0,0,,0,0
+E0298,Hourly Operations,Female,Hispanic or Latino,20,N,2026-11-18,0.12,Full-time,42,Dallas,N,36740,35120,0,N,N,N,N,N,36740,Y,N,N,0,0,0,0,0,0,,0,0
+E0299,Professional/Technical,Male,White,47,N,2026-01-11,0.97,Full-time,40,Memphis HQ,N,109180,103640,0,N,N,N,N,Y,109180,N,Y,Y,8,8734,0,3275,0,0,,0,7443
+E0300,Hourly Operations,Male,White,37,N,2025-08-20,1.36,Part-time,15,Memphis HQ,Y,18240,17670,0,N,N,N,N,N,18240,Y,N,N,0,0,0,0,0,0,,0,0
+E0301,Hourly Operations,Male,White,55,N,2024-12-07,2.06,Full-time,40,Dallas,N,31760,30750,0,N,N,N,N,N,31760,N,Y,N,0,0,0,0,0,0,,0,810
+E0302,Hourly Operations,Male,White,18,N,2026-12-13,0.05,Full-time,40,Columbus,N,41930,40460,0,N,N,N,N,N,41930,Y,N,N,0,0,0,0,0,0,,0,0
+E0303,Hourly Operations,Female,Asian,28,N,2025-06-07,1.57,Full-time,37.5,Columbus,Y,39290,37390,0,N,N,N,N,N,39290,Y,N,N,0,0,0,0,0,0,,0,0
+E0304,Professional/Technical,Male,White,35,N,2018-09-12,8.3,Full-time,37.5,Dallas,N,102580,100280,0,N,N,N,N,Y,102580,N,Y,N,0,0,0,0,0,0,,0,15591
+E0305,Hourly Operations,Male,Black or African American,45,N,2026-09-05,0.32,Full-time,37.5,Columbus,N,44160,42400,0,N,N,N,N,N,44160,Y,N,N,0,0,0,0,0,0,,0,0
+E0306,Hourly Operations,Male,White,31,N,2018-10-14,8.21,Part-time,16,Columbus,Y,17100,16360,0,N,N,N,N,N,17100,Y,N,N,0,0,0,0,0,0,,0,0
+E0307,Hourly Operations,Female,Black or African American,20,N,2024-12-31,2,Full-time,40,Memphis HQ,Y,36000,34320,0,N,N,N,N,N,36000,Y,N,N,0,0,0,0,0,0,,0,0
+E0308,Hourly Operations,Male,White,31,N,2022-07-20,4.45,Full-time,37.5,Columbus,N,55920,52760,0,N,N,N,N,N,55920,N,Y,N,0,0,0,0,0,0,,0,4804
+E0309,Professional/Technical,Male,Hispanic or Latino,31,N,2024-04-08,2.73,Full-time,37.5,Columbus,N,103840,98750,0,N,N,N,N,Y,103840,N,Y,N,0,0,0,0,0,0,,0,2347
+E0310,Executive,Male,White,45,N,2024-02-11,2.89,Full-time,40,Columbus,N,380110,362250,0,Y,N,Y,Y,Y,360000,N,Y,Y,5,18000,0,9000,0,0,,0,69184
+E0311,Hourly Operations,Female,Hispanic or Latino,33,N,2022-10-29,4.17,Full-time,40,Dallas,N,45510,44420,0,N,N,N,N,N,45510,N,Y,Y,5,2276,0,1138,0,0,,0,10415
+E0312,Hourly Operations,Male,Hispanic or Latino,26,N,2026-08-21,0.36,Full-time,42,Memphis HQ,N,47060,46120,0,N,N,N,N,N,47060,Y,N,N,0,0,0,0,0,0,,0,0
+E0313,Administrative,Male,Black or African American,53,N,2023-01-18,3.95,Full-time,40,Dallas,N,45990,44320,0,N,N,N,N,N,45990,N,Y,N,0,0,0,0,0,0,,0,4571
+E0314,Hourly Operations,Male,White,50,N,2026-08-06,0.4,Full-time,40,Columbus,N,43670,41560,0,N,N,N,N,N,43670,Y,N,N,0,0,0,0,0,0,,0,0
+E0315,Professional/Technical,Male,White,33,N,2025-07-01,1.5,Full-time,42,Dallas,N,114690,109780,0,N,N,N,N,Y,114690,N,Y,Y,5,5734,0,2867,0,0,,0,18869
+E0316,Hourly Operations,Female,Black or African American,41,N,2025-06-08,1.56,Full-time,42,Memphis HQ,N,48070,46780,0,N,N,N,N,N,48070,N,Y,Y,6,2884,0,1442,0,0,,0,7434
+E0317,Professional/Technical,Female,White,38,N,2008-11-25,18.1,Full-time,42,Columbus,N,136680,129100,0,N,N,N,N,Y,136680,N,Y,Y,5,6834,0,3417,0,0,,0,464471
+E0318,Administrative,Male,Black or African American,23,N,2021-12-31,5,Full-time,40,Memphis HQ,N,52550,50720,0,N,N,N,N,N,52550,N,Y,Y,6,3153,0,1576,0,0,,0,51309
+E0319,Professional/Technical,Male,White,22,N,2022-12-31,4,Full-time,42,Memphis HQ,N,81010,77380,0,N,N,N,N,N,81010,N,Y,Y,4,3240,0,1620,0,0,,0,10631
+E0320,Supervisor,Male,White,58,N,2025-12-31,1,Full-time,37.5,Memphis HQ,N,56280,53470,0,N,N,N,N,N,56280,N,Y,N,0,0,0,0,0,0,,0,1873
+E0321,Hourly Operations,Male,White,27,N,2020-07-06,6.49,Full-time,40,Columbus,N,47160,45910,0,N,N,N,N,N,47160,N,Y,Y,6,2830,0,1415,0,0,,0,18757
+E0322,Professional/Technical,Female,White,20,N,2024-12-31,2,Full-time,40,Columbus,N,99960,97900,0,N,N,N,N,Y,99960,Y,N,N,0,0,0,0,0,0,,0,0
+E0323,Administrative,Female,Black or African American,32,N,2017-05-27,9.6,Full-time,37.5,Dallas,N,48510,46780,0,N,N,N,N,N,48510,N,Y,Y,6,2911,0,1455,0,0,,0,43920
+E0324,Hourly Operations,Male,Asian,45,N,2026-06-09,0.56,Full-time,37.5,Memphis HQ,N,36360,35080,0,N,N,N,N,N,36360,N,Y,N,0,0,0,0,0,0,,0,323
+E0325,Hourly Operations,Female,Black or African American,18,N,2026-12-13,0.05,Full-time,42,Memphis HQ,Y,50350,47680,0,N,N,N,N,N,50350,Y,N,N,0,0,0,0,0,0,,0,0
+E0326,Supervisor,Male,Asian,48,N,2020-07-05,6.49,Full-time,42,Memphis HQ,N,87820,85370,0,N,N,N,N,Y,87820,N,Y,N,0,0,0,0,0,0,,0,6854
+E0327,Hourly Operations,Female,Black or African American,29,N,2024-08-28,2.34,Full-time,40,Memphis HQ,N,46640,45110,0,N,N,N,N,N,46640,N,Y,Y,5,2332,0,1166,0,0,,0,13530
+E0328,Professional/Technical,Male,Two or More Races,35,N,2009-12-31,17,Full-time,42,Columbus,N,111110,108700,0,N,N,N,N,Y,111110,N,Y,Y,10,11111,0,3333,0,0,,0,406380
+E0329,Hourly Operations,Female,Hispanic or Latino,21,N,2025-11-15,1.13,Full-time,40,Columbus,N,49370,48390,0,N,N,N,N,N,49370,N,Y,Y,3,1481,0,740,0,0,,0,8938
+E0330,Hourly Operations,Male,Hispanic or Latino,39,N,2023-05-30,3.59,Full-time,40,Dallas,Y,54200,51370,0,N,N,N,N,N,54200,Y,N,N,0,0,0,0,0,0,,0,0
+E0331,Hourly Operations,Male,Hispanic or Latino,18,N,2026-12-13,0.05,Full-time,40,Dallas,N,37870,35850,0,N,N,N,N,N,37870,Y,N,N,0,0,0,0,0,0,,0,0
+E0332,Administrative,Female,Two or More Races,44,N,2018-04-10,8.73,Full-time,40,Memphis HQ,N,62260,59650,0,N,N,N,N,N,62260,N,Y,Y,6,3736,0,1868,0,0,,0,74729
+E0333,Administrative,Female,White,47,N,2025-11-28,1.09,Full-time,40,Memphis HQ,N,50650,48630,0,N,N,N,N,N,50650,N,Y,Y,4,2026,0,1013,0,0,,0,6268
+E0334,Administrative,Female,White,31,N,2026-10-22,0.19,Full-time,40,Columbus,N,54440,53030,0,N,N,N,N,N,54440,Y,N,N,0,0,0,0,0,0,,0,0
+E0335,Professional/Technical,Male,Hispanic or Latino,24,N,2020-12-31,6,Full-time,42,Dallas,N,117300,114840,0,N,N,N,N,Y,117300,N,Y,Y,5,5865,0,2932,0,0,,0,32062
+E0336,Hourly Operations,Female,White,29,N,2023-10-28,3.18,Part-time,29,Memphis HQ,N,32220,31170,0,N,N,N,N,N,32220,N,Y,N,0,0,0,0,0,0,,0,0
+E0337,Hourly Operations,Male,Black or African American,48,N,2011-08-24,15.35,Full-time,37.5,Columbus,N,34630,33470,0,N,N,N,N,N,34630,N,Y,N,0,0,0,0,0,0,,0,0
+E0338,Hourly Operations,Male,White,40,N,2019-01-08,7.98,Full-time,42,Memphis HQ,N,43670,41320,0,N,N,N,N,N,43670,N,Y,N,0,0,0,0,0,0,,0,5995
+E0339,Hourly Operations,Male,White,38,N,2018-01-13,8.96,Full-time,40,Dallas,N,38640,36690,0,N,N,N,N,N,38640,N,Y,Y,4,1546,0,773,0,0,,0,25234
+E0340,Hourly Operations,Male,Hispanic or Latino,46,N,2024-05-19,2.62,Full-time,40,Memphis HQ,N,39540,38330,0,N,N,N,N,N,39540,N,Y,Y,3,1186,0,593,0,0,,0,4758
+E0341,Hourly Operations,Male,Black or African American,38,N,2023-01-31,3.92,Full-time,40,Dallas,N,31300,29730,0,N,N,N,N,N,31300,N,Y,Y,10,3130,0,939,0,0,,0,15830
+E0342,Hourly Operations,Female,Two or More Races,39,N,2023-01-14,3.96,Full-time,37.5,Columbus,N,35670,34640,0,N,N,N,N,N,35670,N,Y,Y,6,2140,0,1070,0,0,,0,12381
+E0343,Hourly Operations,Male,White,31,N,2026-12-02,0.08,Full-time,37.5,Memphis HQ,Y,44690,42890,0,N,N,N,N,N,44690,Y,N,N,0,0,0,0,0,0,,0,0
+E0344,Administrative,Female,White,37,N,2021-07-16,5.46,Full-time,40,Memphis HQ,N,47620,46070,0,N,N,N,N,N,47620,N,Y,N,0,0,0,0,0,0,,0,3452
+E0345,Hourly Operations,Male,Black or African American,64,N,2026-09-10,0.31,Full-time,37.5,Dallas,N,31150,30470,0,N,N,N,N,N,31150,Y,N,N,0,0,0,0,0,0,,0,0
+E0346,Hourly Operations,Male,Hispanic or Latino,45,N,2025-12-14,1.05,Full-time,40,Memphis HQ,N,34210,32330,0,N,N,N,N,N,34210,N,Y,Y,10,3421,0,1026,0,0,,0,4841
+E0347,Hourly Operations,Male,Hispanic or Latino,19,N,2026-07-01,0.5,Full-time,42,Columbus,N,47250,44970,0,N,N,N,N,N,47250,Y,N,N,0,0,0,0,0,0,,0,0
+E0348,Hourly Operations,Male,Hispanic or Latino,28,N,2016-12-31,10,Full-time,42,Columbus,N,41050,39020,0,N,N,N,N,N,41050,N,Y,Y,6,2463,0,1232,0,0,,0,39660
+E0349,Administrative,Female,White,34,N,2026-11-14,0.13,Full-time,37.5,Dallas,N,41090,38890,0,N,N,N,N,N,41090,Y,N,N,0,0,0,0,0,0,,0,0
+E0350,Supervisor,Female,White,18,N,2026-12-13,0.05,Full-time,40,Columbus,N,108610,105310,0,N,N,N,N,Y,108610,Y,N,N,0,0,0,0,0,0,,0,0
+E0351,Professional/Technical,Female,Hispanic or Latino,57,N,2016-12-16,10.04,Full-time,40,Columbus,N,93500,91010,0,N,N,N,N,Y,93500,N,Y,Y,3,2805,0,1402,0,0,,0,210187
+E0352,Hourly Operations,Female,White,47,N,2019-06-18,7.54,Full-time,40,Dallas,N,33440,32750,0,N,N,N,N,N,33440,N,Y,N,0,0,0,0,0,0,,0,10767
+E0353,Hourly Operations,Female,Hispanic or Latino,30,N,2021-05-08,5.65,Seasonal,39,Dallas,N,34830,33250,0,N,N,N,N,N,34830,N,N,N,0,0,0,0,0,0,,0,0
+E0354,Senior Management,Male,White,41,N,2004-01-01,23,Full-time,40,Memphis HQ,N,212140,200420,0,N,N,Y,N,Y,212140,N,Y,Y,5,10607,0,5304,0,0,,0,583921
+E0355,Hourly Operations,Female,Black or African American,39,N,2026-11-03,0.16,Full-time,37.5,Columbus,N,45240,43900,0,N,N,N,N,N,45240,Y,N,N,0,0,0,0,0,0,,0,0
+E0356,Hourly Operations,Male,White,39,N,2025-08-05,1.4,Full-time,40,Columbus,N,39700,38250,0,N,N,N,N,N,39700,N,Y,Y,5,1985,0,992,0,0,,0,8598
+E0357,Supervisor,Female,White,39,N,2022-11-13,4.13,Full-time,37.5,Dallas,N,69510,67430,0,N,N,N,N,N,69510,N,Y,Y,6,4171,0,2085,0,0,,0,21311
+E0358,Administrative,Female,Other (AIAN/NHPI),38,N,2017-01-31,9.91,Full-time,40,Memphis HQ,N,45740,44540,0,N,N,N,N,N,45740,N,Y,Y,6,2744,0,1372,0,0,,0,83678
+E0359,Hourly Operations,Male,Two or More Races,18,N,2026-12-13,0.05,Full-time,40,Dallas,N,41010,39190,0,N,N,N,N,N,41010,Y,N,N,0,0,0,0,0,0,,0,0
+E0360,Administrative,Female,White,44,N,2015-03-25,11.77,Full-time,37.5,Dallas,N,56830,55710,0,N,N,N,N,N,56830,N,Y,Y,4,2273,0,1136,0,0,,0,80219
+E0361,Hourly Operations,Male,Asian,28,Y,2023-02-26,3.84,Full-time,40,Dallas,N,31970,30180,0,N,N,N,N,N,31970,N,Y,Y,4,1279,0,640,0,0,,0,9492
+E0362,Professional/Technical,Female,White,31,N,2025-02-01,1.91,Full-time,40,Columbus,N,73950,71690,0,N,N,N,N,N,73950,N,Y,Y,6,4437,0,2218,0,0,,0,36394
+E0363,Hourly Operations,Female,White,47,N,2026-04-18,0.7,Full-time,42,Columbus,N,40390,39190,0,N,N,N,N,N,40390,N,Y,Y,6,2423,0,1212,0,0,,0,3193
+E0364,Administrative,Female,White,42,N,2025-08-04,1.41,Full-time,40,Memphis HQ,N,44650,43270,0,N,N,N,N,N,44650,N,Y,Y,3,1340,0,670,0,0,,0,6071
+E0365,Hourly Operations,Female,Hispanic or Latino,19,N,2025-12-31,1,Full-time,40,Dallas,N,37090,35100,0,N,N,N,N,N,37090,Y,N,N,0,0,0,0,0,0,,0,0
+E0366,Hourly Operations,Male,Black or African American,48,N,2026-12-13,0.05,Full-time,42,Memphis HQ,N,38150,36500,0,N,N,N,N,N,38150,Y,N,N,0,0,0,0,0,0,,0,0
+E0367,Hourly Operations,Female,White,30,N,2026-10-26,0.18,Part-time,23,Memphis HQ,N,20040,19490,0,N,N,N,N,N,20040,Y,N,N,0,0,0,0,0,0,,0,0
+E0368,Senior Management,Female,Black or African American,56,N,2014-08-26,12.35,Full-time,37.5,Memphis HQ,N,222820,213520,0,N,N,Y,N,Y,222820,N,Y,Y,8,17826,0,6685,0,0,,0,323647
+E0369,Administrative,Female,White,36,N,2008-12-31,18,Full-time,42,Columbus,N,68110,66600,0,N,N,N,N,N,68110,N,Y,Y,5,3406,0,1703,0,0,,0,42757
+E0370,Administrative,Female,Hispanic or Latino,32,N,2026-04-25,0.68,Full-time,40,Memphis HQ,N,66780,65210,0,N,N,N,N,N,66780,N,Y,Y,6,4007,0,2003,0,0,,0,4594
+E0371,Professional/Technical,Female,Asian,37,N,2025-02-16,1.87,Full-time,37.5,Dallas,N,132420,126500,0,N,N,N,N,Y,132420,N,Y,Y,6,7945,0,3972,0,0,,0,16537
+E0372,Hourly Operations,Male,White,42,N,2023-01-15,3.96,Full-time,40,Columbus,N,35150,33870,0,N,N,N,N,N,35150,N,Y,Y,5,1758,0,879,0,0,,0,12883
+E0373,Hourly Operations,Female,Hispanic or Latino,21,N,2026-04-03,0.74,Full-time,37.5,Memphis HQ,Y,28700,27590,0,N,N,N,N,N,28700,Y,N,N,0,0,0,0,0,0,,0,0
+E0374,Hourly Operations,Male,Hispanic or Latino,54,N,2025-01-27,1.92,Full-time,42,Columbus,N,35290,34090,0,N,N,N,N,N,35290,N,Y,N,0,0,0,0,0,0,,0,0
+E0375,Administrative,Female,Hispanic or Latino,61,N,2026-08-25,0.35,Full-time,40,Memphis HQ,N,49630,48570,0,N,N,N,N,N,49630,Y,N,N,0,0,0,0,0,0,,0,0
+E0376,Hourly Operations,Female,White,35,N,2020-09-25,6.26,Full-time,40,Memphis HQ,N,30120,28610,0,N,N,N,N,N,30120,N,Y,Y,4,1205,0,602,0,0,,0,32181
+E0377,Hourly Operations,Female,Black or African American,45,N,2021-02-28,5.84,Part-time,18,Columbus,N,17420,16800,0,N,N,N,N,N,17420,N,Y,Y,8,1394,0,523,0,0,,0,9498
+E0378,Hourly Operations,Male,White,29,N,2016-01-01,11,Full-time,40,Memphis HQ,N,44590,42600,0,N,N,N,N,N,44590,N,Y,Y,5,2230,0,1115,0,0,,0,37334
+E0379,Hourly Operations,Male,Two or More Races,26,N,2026-04-28,0.68,Full-time,40,Memphis HQ,N,38630,36760,0,N,N,N,N,N,38630,N,Y,N,0,0,0,0,0,0,,0,0
+E0380,Hourly Operations,Male,Hispanic or Latino,27,N,2026-02-01,0.91,Full-time,40,Dallas,N,46390,44750,0,N,N,N,N,N,46390,N,Y,N,0,0,0,0,0,0,,0,0
+E0381,Hourly Operations,Female,White,41,N,2024-04-22,2.69,Part-time,22,Memphis HQ,Y,25410,24140,0,N,N,N,N,N,25410,Y,N,N,0,0,0,0,0,0,,0,0
+E0382,Hourly Operations,Female,Two or More Races,23,N,2021-12-31,5,Full-time,40,Memphis HQ,N,36100,35250,0,N,N,N,N,N,36100,N,Y,Y,5,1805,0,902,0,0,,0,17423
+E0383,Hourly Operations,Female,White,48,N,2026-12-06,0.07,Full-time,37.5,Dallas,N,45600,43530,0,N,N,N,N,N,45600,Y,N,N,0,0,0,0,0,0,,0,0
+E0384,Senior Management,Male,White,53,N,2022-11-24,4.1,Full-time,37.5,Dallas,N,197660,187540,0,N,N,Y,N,Y,197660,N,Y,Y,4,7906,0,3953,0,0,,0,93796
+E0385,Hourly Operations,Male,Black or African American,33,N,2018-07-18,8.45,Full-time,40,Dallas,N,36890,35070,0,N,N,N,N,N,36890,N,Y,Y,5,1844,0,922,0,0,,0,48088
+E0386,Hourly Operations,Male,White,20,N,2026-12-13,0.05,Full-time,40,Memphis HQ,N,38240,37390,0,N,N,N,N,N,38240,Y,N,N,0,0,0,0,0,0,,0,0
+E0387,Supervisor,Female,White,50,N,2013-05-11,13.64,Full-time,37.5,Dallas,N,83750,79810,0,N,N,N,N,N,83750,N,Y,Y,8,6700,0,2512,0,0,,0,120040
+E0388,Hourly Operations,Female,Black or African American,43,N,2026-09-24,0.27,Full-time,37.5,Dallas,N,43570,42600,0,N,N,N,N,N,43570,Y,N,N,0,0,0,0,0,0,,0,0
+E0389,Hourly Operations,Male,Hispanic or Latino,37,N,2024-11-10,2.14,Full-time,37.5,Columbus,N,25610,24500,0,N,N,N,N,N,25610,N,Y,N,0,0,0,0,0,0,,0,0
+E0390,Administrative,Male,Hispanic or Latino,37,N,2021-12-08,5.06,Full-time,37.5,Columbus,N,52190,51090,0,N,N,N,N,N,52190,N,Y,Y,4,2088,0,1044,0,0,,0,107753
+E0391,Hourly Operations,Male,Hispanic or Latino,52,N,2025-11-14,1.13,Full-time,40,Columbus,Y,37730,35800,0,N,N,N,N,N,37730,Y,N,N,0,0,0,0,0,0,,0,0
+E0392,Supervisor,Male,Asian,48,N,2000-04-16,26.71,Full-time,40,Dallas,N,71770,69340,0,N,N,N,N,N,71770,N,Y,Y,8,5742,0,2153,0,0,,0,161292
+E0393,Hourly Operations,Male,White,41,Y,2021-07-20,5.45,Full-time,40,Memphis HQ,N,36150,34340,0,N,N,N,N,N,36150,N,Y,Y,6,2169,0,1084,0,0,,0,24581
+E0394,Hourly Operations,Female,White,29,N,2023-04-09,3.73,Full-time,37.5,Memphis HQ,N,28940,27830,0,N,N,N,N,N,28940,N,Y,Y,4,1158,0,579,0,0,,0,9207
+E0395,Hourly Operations,Male,Black or African American,30,N,2022-07-15,4.46,Full-time,40,Dallas,N,37780,35710,0,N,N,N,N,N,37780,N,Y,Y,3,1133,0,566,0,0,,0,18199
+E0396,Professional/Technical,Female,Two or More Races,49,N,2024-12-11,2.05,Full-time,40,Dallas,N,115260,109670,0,N,N,N,N,Y,115260,N,Y,Y,4,4610,0,2305,0,0,,0,24910
+E0397,Administrative,Female,White,38,N,2025-09-30,1.25,Full-time,37.5,Dallas,N,40660,39610,0,N,N,N,N,N,40660,N,Y,N,0,0,0,0,0,0,,0,971
+E0398,Hourly Operations,Male,Hispanic or Latino,48,N,2025-06-09,1.56,Full-time,37.5,Dallas,N,38040,36180,0,N,N,N,N,N,38040,N,Y,Y,8,3043,0,1141,0,0,,0,6622
+E0399,Professional/Technical,Male,Asian,29,N,2016-01-01,11,Full-time,40,Memphis HQ,N,107140,103620,0,N,N,N,N,Y,107140,N,Y,Y,3,3214,0,1607,0,0,,0,81592
+E0400,Hourly Operations,Male,Black or African American,36,N,2026-08-29,0.34,Full-time,40,Columbus,Y,38760,37440,0,N,N,N,N,N,38760,Y,N,N,0,0,0,0,0,0,,0,0
+E0401,Hourly Operations,Male,Black or African American,26,N,2021-07-03,5.49,Full-time,40,Memphis HQ,N,36360,35060,0,N,N,N,N,N,36360,N,Y,N,0,0,0,0,0,0,,0,2546
+E0402,Professional/Technical,Female,Asian,23,N,2026-02-03,0.91,Full-time,42,Dallas,N,89730,86730,0,N,N,N,N,Y,89730,N,Y,N,0,0,0,0,0,0,,0,0
+E0403,Administrative,Female,White,46,N,2024-11-30,2.08,Full-time,37.5,Dallas,N,53440,50880,0,N,N,N,N,N,53440,N,Y,Y,3,1603,0,802,0,0,,0,5149
+E0404,Professional/Technical,Female,White,33,N,2021-08-20,5.36,Full-time,40,Columbus,N,90950,86500,0,N,N,N,N,Y,90950,N,Y,Y,4,3638,0,1819,0,0,,0,36357
+E0405,Professional/Technical,Female,White,45,Y,2020-06-26,6.51,Full-time,40,Memphis HQ,N,167660,163120,0,N,N,Y,N,Y,167660,N,Y,Y,8,13413,0,5030,0,0,,0,139237
+E0406,Hourly Operations,Male,Black or African American,20,N,2025-03-18,1.79,Full-time,40,Columbus,N,37640,35520,0,N,N,N,N,N,37640,Y,N,N,0,0,0,0,0,0,,0,0
+E0407,Hourly Operations,Female,White,49,N,2025-02-06,1.9,Full-time,40,Dallas,N,29670,28600,0,N,N,N,N,N,29670,N,Y,N,0,0,0,0,0,0,,0,0
+E0408,Hourly Operations,Male,Hispanic or Latino,25,N,2022-12-09,4.06,Full-time,42,Dallas,N,39890,37640,0,N,N,N,N,N,39890,N,Y,Y,3,1197,0,598,0,0,,0,7586
+E0409,Supervisor,Male,White,32,N,2014-05-06,12.65,Full-time,40,Dallas,N,73640,71140,0,N,N,N,N,N,73640,N,Y,Y,6,4418,0,2209,0,0,,0,80876
+E0410,Hourly Operations,Male,Hispanic or Latino,38,N,2021-07-13,5.47,Full-time,40,Dallas,N,34650,32830,0,N,N,N,N,N,34650,N,Y,Y,3,1040,0,520,0,0,,0,51158
+E0411,Hourly Operations,Female,White,35,N,2021-11-06,5.15,Full-time,40,Columbus,N,45350,44370,0,N,N,N,N,N,45350,N,Y,Y,6,2721,0,1360,0,0,,0,17927
+E0412,Professional/Technical,Female,Asian,32,N,2021-10-14,5.21,Full-time,37.5,Memphis HQ,N,114400,111750,0,N,N,N,N,Y,114400,N,Y,Y,6,6864,0,3432,0,0,,0,54245
+E0413,Hourly Operations,Female,Black or African American,23,N,2025-07-19,1.45,Part-time,27,Columbus,Y,24160,23180,0,N,N,N,N,N,24160,Y,N,N,0,0,0,0,0,0,,0,0
+E0414,Hourly Operations,Male,Hispanic or Latino,42,N,2025-11-16,1.12,Full-time,40,Columbus,N,43560,41970,0,N,N,N,N,N,43560,N,Y,N,0,0,0,0,0,0,,0,548
+E0415,Administrative,Female,White,27,N,2026-02-08,0.89,Full-time,40,Columbus,N,44480,43060,0,N,N,N,N,N,44480,N,Y,Y,3,1334,0,667,0,0,,0,6131
+E0416,Executive,Male,White,52,N,2021-04-18,5.7,Full-time,42,Memphis HQ,N,298360,287010,0,Y,N,Y,Y,Y,298360,N,Y,Y,5,14918,0,7459,0,0,,0,115508
+E0417,Hourly Operations,Male,Black or African American,25,N,2024-05-15,2.63,Full-time,40,Columbus,N,32980,32150,0,N,N,N,N,N,32980,N,Y,Y,5,1649,0,824,0,0,,0,17146
+E0418,Professional/Technical,Female,White,27,N,2022-06-10,4.56,Full-time,40,Dallas,N,112650,110370,0,N,N,N,N,Y,112650,N,Y,Y,6,6759,0,3380,0,0,,0,91055
+E0419,Professional/Technical,Male,White,42,N,2017-03-07,9.82,Full-time,37.5,Dallas,N,109030,105910,0,N,N,N,N,Y,109030,N,Y,N,0,0,0,0,0,0,,0,0
+E0420,Hourly Operations,Male,Black or African American,27,N,2024-01-21,2.94,Full-time,40,Columbus,N,41490,40330,0,N,N,N,N,N,41490,N,Y,Y,10,4149,0,1245,0,0,,0,36950
+E0421,Administrative,Female,Hispanic or Latino,47,N,2020-11-10,6.14,Full-time,40,Memphis HQ,N,38870,37020,0,N,N,N,N,N,38870,N,Y,Y,8,3110,0,1166,0,0,,0,45939
+E0422,Supervisor,Male,White,41,N,2011-08-20,15.36,Full-time,40,Dallas,N,92850,89650,0,N,N,N,N,Y,92850,N,Y,Y,8,7428,0,2786,0,0,,0,193428
+E0423,Hourly Operations,Female,Black or African American,30,N,2018-08-12,8.39,Full-time,40,Columbus,N,42150,40690,0,N,N,N,N,N,42150,N,Y,N,0,0,0,0,0,0,,0,0
+E0424,Hourly Operations,Female,White,32,N,2019-03-03,7.83,Full-time,40,Dallas,N,37730,36500,0,N,N,N,N,N,37730,N,Y,N,0,0,0,0,0,0,,0,0
+E0425,Hourly Operations,Male,Black or African American,36,N,2026-02-06,0.9,Part-time,16,Dallas,N,13680,13410,0,N,N,N,N,N,13680,N,Y,N,0,0,0,0,0,0,,0,0
+E0426,Hourly Operations,Female,Black or African American,24,N,2026-06-12,0.55,Full-time,37.5,Dallas,N,34250,33160,0,N,N,N,N,N,34250,N,Y,Y,4,1370,0,685,0,0,,0,1117
+E0427,Hourly Operations,Male,Black or African American,27,N,2025-02-17,1.87,Full-time,40,Memphis HQ,N,34140,32280,0,N,N,N,N,N,34140,N,Y,Y,3,1024,0,512,0,0,,0,13871
+E0428,Professional/Technical,Female,White,37,N,2019-10-02,7.25,Full-time,40,Columbus,N,118830,114300,0,N,N,N,N,Y,118830,N,Y,N,0,0,0,0,0,0,,0,0
+E0429,Hourly Operations,Female,Hispanic or Latino,37,N,2025-03-10,1.81,Full-time,37.5,Dallas,N,43870,42830,0,N,N,N,N,N,43870,N,Y,N,0,0,0,0,0,0,,0,0
+E0430,Professional/Technical,Male,White,34,N,2025-06-28,1.51,Full-time,40,Columbus,N,103410,97610,0,N,N,N,N,Y,103410,N,Y,Y,3,3102,0,1551,0,0,,0,20272
+E0431,Executive,Male,White,52,N,2025-03-08,1.82,Full-time,40,Dallas,N,437520,418290,0,Y,N,Y,Y,Y,360000,N,Y,Y,4,14400,0,7200,0,0,,0,44858
+E0432,Hourly Operations,Male,White,32,N,2026-09-16,0.29,Full-time,40,Columbus,Y,38460,37280,0,N,N,N,N,N,38460,Y,N,N,0,0,0,0,0,0,,0,0
+E0433,Supervisor,Male,Hispanic or Latino,26,N,2018-12-31,8,Full-time,42,Dallas,N,60760,59280,0,N,N,N,N,N,60760,N,Y,Y,5,3038,0,1519,0,0,,0,113674
+E0434,Hourly Operations,Male,Black or African American,34,N,2022-12-30,4,Full-time,40,Dallas,Y,45310,42770,0,N,N,N,N,N,45310,Y,N,N,0,0,0,0,0,0,,0,0
+E0435,Hourly Operations,Male,White,47,N,2022-12-12,4.05,Full-time,40,Dallas,N,30750,29050,0,N,N,N,N,N,30750,N,Y,N,0,0,0,0,0,0,,0,2127
+E0436,Hourly Operations,Male,Hispanic or Latino,28,N,2024-08-19,2.37,Full-time,40,Columbus,N,37020,36180,0,N,N,N,N,N,37020,N,Y,Y,5,1851,0,926,0,0,,0,21560
+E0437,Hourly Operations,Male,Asian,37,N,2024-12-16,2.04,Full-time,40,Dallas,N,35970,34310,0,N,N,N,N,N,35970,N,Y,Y,4,1439,0,720,0,0,,0,18897
+E0438,Hourly Operations,Male,Hispanic or Latino,31,N,2025-07-27,1.43,Full-time,42,Dallas,N,34390,33250,0,N,N,N,N,N,34390,N,Y,N,0,0,0,0,0,0,,0,0
+E0439,Hourly Operations,Male,Hispanic or Latino,18,N,2026-12-13,0.05,Seasonal,34,Columbus,N,27050,25570,0,N,N,N,N,N,27050,Y,N,N,0,0,0,0,0,0,,0,0
+E0440,Hourly Operations,Female,Black or African American,42,N,2026-08-22,0.36,Full-time,37.5,Columbus,N,39870,38280,0,N,N,N,N,N,39870,Y,N,N,0,0,0,0,0,0,,0,0
+E0441,Professional/Technical,Female,Asian,30,N,2016-05-07,10.65,Full-time,42,Columbus,N,150210,142390,0,N,N,N,N,Y,150210,N,Y,Y,3,4506,0,2253,0,0,,0,193480
+E0442,Hourly Operations,Male,Two or More Races,18,N,2026-12-13,0.05,Full-time,42,Memphis HQ,N,36680,34710,0,N,N,N,N,N,36680,Y,N,N,0,0,0,0,0,0,,0,0
+E0443,Hourly Operations,Female,White,18,N,2026-12-13,0.05,Part-time,22,Memphis HQ,N,26590,26050,0,N,N,N,N,N,26590,Y,N,N,0,0,0,0,0,0,,0,0
+E0444,Hourly Operations,Female,Two or More Races,21,N,2024-02-13,2.88,Part-time,26,Memphis HQ,N,33160,31630,0,N,N,N,N,N,33160,N,Y,Y,10,3316,0,995,0,0,,0,7014
+E0445,Hourly Operations,Female,Black or African American,39,N,2017-12-28,9.01,Full-time,40,Dallas,N,44820,42940,0,N,N,N,N,N,44820,N,Y,Y,10,4482,0,1345,0,0,,0,78275
+E0446,Hourly Operations,Female,Hispanic or Latino,55,N,2024-11-05,2.15,Full-time,40,Dallas,N,39760,37530,0,N,N,N,N,N,39760,N,Y,N,0,0,0,0,0,0,,0,0
+E0447,Professional/Technical,Male,White,44,N,2026-08-27,0.34,Full-time,40,Dallas,N,115720,110230,0,N,N,N,N,Y,115720,Y,N,N,0,0,0,0,0,0,,0,0
+E0448,Hourly Operations,Male,White,45,N,2024-09-10,2.31,Full-time,40,Columbus,Y,46640,45640,0,N,N,N,N,N,46640,Y,N,N,0,0,0,0,0,0,,0,0
+E0449,Administrative,Male,Hispanic or Latino,51,N,2006-10-13,20.22,Full-time,37.5,Columbus,N,72470,71020,0,N,N,N,N,N,72470,N,Y,Y,5,3624,0,1812,0,0,,0,78447
+E0450,Supervisor,Female,Hispanic or Latino,32,N,2017-05-17,9.62,Full-time,40,Columbus,N,74710,70550,0,N,N,N,N,N,74710,N,Y,N,0,0,0,0,0,0,,0,6321
+E0451,Professional/Technical,Female,White,29,N,2022-05-29,4.59,Full-time,37.5,Columbus,N,127590,120430,0,N,N,N,N,Y,127590,N,Y,Y,4,5104,0,2552,0,0,,0,161983
+E0452,Administrative,Male,Hispanic or Latino,45,N,2014-05-31,12.59,Full-time,40,Columbus,N,48690,45970,0,N,N,N,N,N,48690,N,Y,Y,6,2921,0,1460,0,0,,0,40185
+E0453,Hourly Operations,Male,Black or African American,27,N,2024-02-21,2.86,Full-time,42,Dallas,N,40640,39120,0,N,N,N,N,N,40640,N,Y,N,0,0,0,0,0,0,,0,1322
+E0454,Administrative,Female,Two or More Races,48,N,2023-07-13,3.47,Full-time,40,Memphis HQ,N,43800,41870,0,N,N,N,N,N,43800,N,Y,Y,8,3504,0,1314,0,0,,0,15020
+E0455,Professional/Technical,Female,White,56,N,2013-01-16,13.95,Full-time,40,Columbus,N,119130,114060,0,N,N,N,N,Y,119130,N,Y,N,0,0,0,0,0,0,,0,0
+E0456,Hourly Operations,Female,White,37,N,2020-12-30,6,Full-time,40,Columbus,N,25680,24380,0,N,N,N,N,N,25680,N,Y,N,0,0,0,0,0,0,,0,0
+E0457,Professional/Technical,Male,White,36,N,2025-07-02,1.5,Full-time,40,Dallas,N,135280,128540,0,N,N,N,N,Y,135280,N,Y,Y,5,6764,0,3382,0,0,,0,19437
+E0458,Hourly Operations,Female,Hispanic or Latino,35,N,2022-02-02,4.91,Full-time,40,Memphis HQ,N,35910,33990,0,N,N,N,N,N,35910,N,Y,Y,8,2873,0,1077,0,0,,0,25907
+E0459,Hourly Operations,Male,White,31,N,2023-02-23,3.85,Full-time,40,Columbus,Y,31660,29950,0,N,N,N,N,N,31660,Y,N,N,0,0,0,0,0,0,,0,0
+E0460,Senior Management,Male,White,51,N,2025-01-29,1.92,Full-time,40,Columbus,N,211090,206370,0,N,N,Y,N,Y,211090,N,Y,N,0,0,0,0,0,0,,0,4612
+E0461,Hourly Operations,Male,White,29,N,2025-05-03,1.66,Part-time,26,Dallas,N,25940,24530,0,N,N,N,N,N,25940,N,Y,N,0,0,0,0,0,0,,0,492
+E0462,Hourly Operations,Female,Hispanic or Latino,18,N,2026-12-13,0.05,Full-time,37.5,Dallas,N,30630,29250,0,N,N,N,N,N,30630,Y,N,N,0,0,0,0,0,0,,0,0
+E0463,Hourly Operations,Male,White,32,N,2015-07-12,11.47,Full-time,40,Dallas,N,45240,43480,0,N,N,N,N,N,45240,N,Y,N,0,0,0,0,0,0,,0,12737
+E0464,Hourly Operations,Male,Hispanic or Latino,43,N,2020-09-19,6.28,Full-time,37.5,Dallas,N,48730,46160,0,N,N,N,N,N,48730,N,Y,N,0,0,0,0,0,0,,0,0
+E0465,Hourly Operations,Male,Hispanic or Latino,31,N,2023-12-01,3.08,Full-time,40,Columbus,N,37530,36300,0,N,N,N,N,N,37530,N,Y,N,0,0,0,0,0,0,,0,1929
+E0466,Supervisor,Male,White,60,N,2026-07-13,0.47,Full-time,40,Memphis HQ,N,61440,58470,0,N,N,N,N,N,61440,Y,N,N,0,0,0,0,0,0,,0,0
+E0467,Professional/Technical,Female,Hispanic or Latino,36,N,2024-11-28,2.09,Full-time,37.5,Memphis HQ,N,95020,91750,0,N,N,N,N,Y,95020,N,Y,Y,6,5701,0,2850,0,0,,0,44699
+E0468,Professional/Technical,Female,Black or African American,32,Y,2023-01-18,3.95,Full-time,40,Columbus,N,113280,107530,0,N,N,N,N,Y,113280,N,Y,Y,6,6797,0,3398,0,0,,0,54627
+E0469,Hourly Operations,Male,Black or African American,32,N,2024-07-25,2.43,Full-time,40,Dallas,N,48010,46710,0,N,N,N,N,N,48010,N,Y,Y,5,2400,0,1200,0,0,,0,6668
+E0470,Supervisor,Male,Black or African American,50,N,2001-07-23,25.44,Full-time,40,Dallas,N,84560,79930,0,N,N,N,N,N,84560,N,Y,N,0,0,0,0,0,0,,0,0
+E0471,Administrative,Female,White,28,N,2017-07-23,9.44,Full-time,40,Memphis HQ,N,50270,47430,0,N,N,N,N,N,50270,N,Y,Y,4,2011,0,1006,0,0,,0,29396
+E0472,Hourly Operations,Male,White,39,N,2025-12-10,1.06,Full-time,42,Columbus,N,28250,27480,0,N,N,N,N,N,28250,N,Y,Y,5,1412,0,706,0,0,,0,2932
+E0473,Administrative,Female,Hispanic or Latino,41,N,2021-08-15,5.38,Full-time,40,Dallas,N,42630,41240,0,N,N,N,N,N,42630,N,Y,Y,3,1279,0,640,0,0,,0,18859
+E0474,Hourly Operations,Female,Black or African American,32,N,2025-03-29,1.76,Full-time,40,Memphis HQ,N,40170,38360,0,N,N,N,N,N,40170,N,Y,Y,4,1607,0,803,0,0,,0,9039
+E0475,Administrative,Female,Hispanic or Latino,30,N,2020-02-12,6.88,Full-time,42,Dallas,N,65640,63120,0,N,N,N,N,N,65640,N,Y,Y,10,6564,0,1969,0,0,,0,130619
+E0476,Administrative,Male,White,70,N,2025-10-04,1.24,Full-time,37.5,Dallas,N,54260,52530,0,N,N,N,N,N,54260,N,Y,Y,3,1628,0,814,0,0,,0,8010
+E0477,Professional/Technical,Male,White,47,N,2010-02-22,16.85,Full-time,40,Columbus,N,76670,74140,0,N,N,N,N,N,76670,N,Y,Y,3,2300,0,1150,0,0,,0,81180
+E0478,Hourly Operations,Female,Black or African American,41,N,2022-07-11,4.47,Full-time,40,Columbus,Y,31580,30090,0,N,N,N,N,N,31580,Y,N,N,0,0,0,0,0,0,,0,0
+E0479,Hourly Operations,Male,Black or African American,33,N,2026-01-23,0.94,Full-time,40,Dallas,N,40300,38690,0,N,N,N,N,N,40300,N,Y,N,0,0,0,0,0,0,,0,0
+E0480,Hourly Operations,Female,Black or African American,35,N,2020-12-25,6.02,Full-time,40,Memphis HQ,N,32640,31810,0,N,N,N,N,N,32640,N,Y,N,0,0,0,0,0,0,,0,0
+E0481,Executive,Male,White,58,Y,2020-10-02,6.25,Full-time,37.5,Memphis HQ,N,351220,343570,0,Y,N,Y,Y,Y,351220,N,Y,Y,4,14049,0,7025,0,0,,0,279368
+E0482,Senior Management,Male,White,42,N,2013-03-10,13.81,Full-time,40,Columbus,N,168690,159700,0,N,N,N,N,Y,168690,N,Y,Y,5,8434,0,4217,0,0,,0,412347
+E0483,Hourly Operations,Male,Black or African American,18,Y,2026-12-13,0.05,Full-time,42,Dallas,Y,37530,36340,0,N,N,N,N,N,37530,Y,N,N,0,0,0,0,0,0,,0,0
+E0484,Professional/Technical,Male,White,43,N,2021-04-05,5.74,Full-time,42,Columbus,N,95760,90680,0,N,N,N,N,Y,95760,N,Y,Y,6,5746,0,2873,0,0,,0,58019
+E0485,Hourly Operations,Male,White,59,N,2023-07-13,3.47,Full-time,40,Dallas,N,34990,33220,0,N,N,N,N,N,34990,N,Y,Y,4,1400,0,700,0,0,,0,28506
+E0486,Hourly Operations,Male,White,39,N,2018-10-17,8.21,Full-time,40,Columbus,Y,41260,39450,0,N,N,N,N,N,41260,Y,N,N,0,0,0,0,0,0,,0,0
+E0487,Hourly Operations,Male,Hispanic or Latino,18,N,2026-12-13,0.05,Full-time,40,Columbus,N,38690,37770,0,N,N,N,N,N,38690,Y,N,N,0,0,0,0,0,0,,0,0
+E0488,Hourly Operations,Male,White,41,N,2024-09-20,2.28,Full-time,40,Columbus,Y,42420,40380,0,N,N,N,N,N,42420,Y,N,N,0,0,0,0,0,0,,0,0
+E0489,Supervisor,Female,Hispanic or Latino,38,N,2024-05-29,2.59,Full-time,40,Memphis HQ,N,78240,74080,0,N,N,N,N,N,78240,N,Y,N,0,0,0,0,0,0,,0,0
+E0490,Professional/Technical,Male,White,30,N,2019-08-31,7.33,Full-time,40,Memphis HQ,N,90400,88150,0,N,N,N,N,Y,90400,N,Y,Y,3,2712,0,1356,0,0,,0,94966
+E0491,Administrative,Male,Hispanic or Latino,43,N,2021-03-31,5.75,Full-time,40,Memphis HQ,N,66690,64650,0,N,N,N,N,N,66690,N,Y,N,0,0,0,0,0,0,,0,5476
+E0492,Hourly Operations,Female,Black or African American,30,N,2026-01-18,0.95,Part-time,16,Columbus,N,20450,19400,0,N,N,N,N,N,20450,N,Y,Y,3,614,0,307,0,0,,0,2504
+E0493,Hourly Operations,Male,Black or African American,56,N,2023-08-22,3.36,Full-time,40,Memphis HQ,Y,58420,56560,0,N,N,N,N,N,58420,Y,N,N,0,0,0,0,0,0,,0,0
+E0494,Executive,Female,White,51,N,2016-01-09,10.98,Full-time,40,Memphis HQ,N,348400,335810,0,Y,N,Y,Y,Y,348400,N,Y,Y,6,20904,0,10452,0,0,,0,261477
+E0495,Administrative,Female,White,44,N,2008-01-08,18.98,Full-time,40,Memphis HQ,N,50090,48560,0,N,N,N,N,N,50090,N,Y,N,0,0,0,0,0,0,,0,0
+E0496,Hourly Operations,Male,White,34,N,2026-02-25,0.85,Full-time,40,Dallas,N,43490,41950,0,N,N,N,N,N,43490,N,Y,N,0,0,0,0,0,0,,0,1878
+E0497,Administrative,Female,Hispanic or Latino,40,N,2019-04-24,7.69,Full-time,40,Memphis HQ,N,37230,35720,0,N,N,N,N,N,37230,N,Y,Y,4,1489,0,744,0,0,,0,41113
+E0498,Professional/Technical,Female,White,33,N,2012-11-23,14.1,Full-time,42,Dallas,N,121300,116080,0,N,N,N,N,Y,121300,N,Y,Y,3,3639,0,1820,0,0,,0,191749
+E0499,Hourly Operations,Male,Black or African American,27,N,2022-05-02,4.67,Full-time,40,Memphis HQ,Y,31300,30410,0,N,N,N,N,N,31300,Y,N,N,0,0,0,0,0,0,,0,0
+E0500,Hourly Operations,Male,Hispanic or Latino,36,N,2019-12-09,7.06,Part-time,25,Dallas,N,24560,23530,0,N,N,N,N,N,24560,N,Y,N,0,0,0,0,0,0,,0,1656

@@ -1,0 +1,501 @@
+Employee_ID,Job_Class,Gender,Race_Ethnicity,Age,Disability_Self_ID,Hire_Date,Years_of_Service,Employment_Status,Hours_Per_Week,Location,Union_CBA,Compensation_2026,Compensation_2025,Ownership_Pct,Officer,Family_of_5pct_Owner,HCE,Key_Employee,HCI_105h,Excludable_105h,HCE_125,Eligible,Plan_Option,Coverage_Tier,Total_Premium_$,Employer_Premium_$,Employee_Premium_$,Employer_HSA_$,FSA_Election_$,Enrolled,Cafeteria_NonTaxable_$
+E0001,Professional/Technical,Male,Asian,35,N,2025-06-28,1.51,Full-time,40,Lab - San Diego,N,149790,145640,0,N,N,N,N,Y,Y,N,N,,,0,0,0,0,0,N,0
+E0002,Hourly Operations,Female,Hispanic or Latino,39,N,2024-12-16,2.04,Full-time,40,Lab - San Diego,N,48370,45760,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0003,Professional/Technical,Male,Black or African American,31,Y,2020-06-20,6.53,Full-time,40,Cambridge HQ,N,122200,118040,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0004,Professional/Technical,Male,Asian,53,N,2021-07-30,5.42,Full-time,40,Lab - San Diego,N,117380,112480,0,N,N,N,N,N,N,N,Y,Standard PPO,Family,28910,15901,13009,0,0,Y,15901
+E0005,Professional/Technical,Male,White,39,Y,2012-12-21,14.03,Full-time,40,Cambridge HQ,N,144210,140850,0,N,N,N,N,Y,N,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,1200,Y,8060
+E0006,Supervisor,Male,White,45,N,2008-07-22,18.44,Full-time,40,Lab - San Diego,N,106820,103920,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,0,Y,6860
+E0007,Professional/Technical,Male,Asian,33,N,2021-04-06,5.74,Full-time,37.5,Lab - RTP,N,138090,134570,0,N,N,N,N,Y,N,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,0,Y,6860
+E0008,Administrative,Female,Black or African American,18,N,2026-12-13,0.05,Full-time,37.5,Lab - RTP,N,72240,68960,0,N,Y,Y,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0009,Administrative,Female,White,42,N,2024-11-17,2.12,Full-time,40,Lab - San Diego,N,83110,81100,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0010,Administrative,Female,Asian,45,N,2024-10-15,2.21,Full-time,40,Cambridge HQ,N,56390,55280,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0011,Professional/Technical,Female,Asian,38,N,2024-11-10,2.14,Full-time,40,Lab - RTP,N,150010,144160,0,N,N,N,N,Y,Y,N,Y,Standard PPO,Family,28910,15901,13009,0,0,Y,15901
+E0012,Professional/Technical,Female,Asian,33,N,2022-03-09,4.81,Full-time,40,Lab - RTP,N,94260,89090,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,0,Y,6860
+E0013,Hourly Operations,Male,White,38,N,2020-11-28,6.09,Full-time,40,Cambridge HQ,N,59310,57620,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0014,Hourly Operations,Female,Black or African American,35,N,2022-06-19,4.53,Full-time,40,Lab - San Diego,N,54370,52510,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0015,Professional/Technical,Male,White,36,N,2026-01-12,0.97,Full-time,42,Lab - RTP,N,117350,110990,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0016,Professional/Technical,Male,White,19,N,2025-12-31,1,Full-time,42,Lab - San Diego,N,188120,182820,0,N,N,Y,N,Y,Y,Y,N,,,0,0,0,0,0,N,0
+E0017,Administrative,Female,Black or African American,47,N,2017-10-21,9.19,Full-time,42,Cambridge HQ,N,74730,71990,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0018,Hourly Operations,Female,Hispanic or Latino,30,N,2021-09-08,5.31,Full-time,42,Lab - RTP,N,48700,47550,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0019,Professional/Technical,Female,White,48,N,2024-08-13,2.38,Full-time,42,Cambridge HQ,N,121230,117880,0,N,N,N,N,N,Y,N,Y,Standard PPO,Employee + Child(ren),17640,9702,7938,0,2750,Y,12452
+E0020,Administrative,Male,White,47,N,2018-05-23,8.61,Full-time,42,Cambridge HQ,N,60000,56990,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0021,Administrative,Female,White,31,N,2013-12-31,13,Full-time,40,Lab - RTP,N,74730,72320,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0022,Hourly Operations,Male,White,30,N,2022-07-15,4.46,Full-time,40,Lab - San Diego,N,46220,44350,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0023,Hourly Operations,Female,White,37,N,2015-10-18,11.2,Full-time,42,Lab - RTP,N,42890,40570,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0024,Senior Management,Female,White,53,N,2024-05-26,2.6,Full-time,40,Lab - San Diego,N,178700,171970,1.5,Y,N,Y,Y,Y,Y,Y,Y,Executive PPO,Employee + Spouse,27060,23001,4059,0,3400,Y,26401
+E0025,Professional/Technical,Male,Asian,65,N,2022-11-13,4.13,Full-time,37.5,Cambridge HQ,N,142560,139150,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,0,N,0
+E0026,Hourly Operations,Male,White,38,N,2026-09-09,0.31,Full-time,40,Lab - RTP,N,58440,55480,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0027,Professional/Technical,Male,Hispanic or Latino,27,N,2023-06-26,3.52,Full-time,40,Lab - RTP,N,109180,104050,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0028,Professional/Technical,Female,White,41,N,2026-07-19,0.45,Full-time,40,Lab - RTP,N,117560,113700,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0029,Hourly Operations,Female,Black or African American,33,N,2026-08-27,0.34,Full-time,42,Lab - RTP,N,42850,40730,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0030,Supervisor,Female,White,20,N,2024-12-31,2,Full-time,37.5,Lab - RTP,N,103180,100650,0,N,N,N,N,N,Y,N,Y,Standard PPO,Employee + Spouse,20090,11050,9040,0,600,Y,11650
+E0031,Professional/Technical,Male,Hispanic or Latino,48,N,2025-03-15,1.8,Full-time,42,Lab - San Diego,N,133380,126350,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0032,Supervisor,Male,White,44,N,2021-05-12,5.64,Full-time,42,Cambridge HQ,N,58360,56730,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee + Spouse,20090,11050,9040,0,0,Y,11050
+E0033,Professional/Technical,Female,Hispanic or Latino,42,N,2012-06-06,14.57,Full-time,42,Lab - RTP,N,133340,130210,0,N,N,N,N,N,N,N,Y,Standard PPO,Family,28910,15901,13009,0,0,Y,15901
+E0034,Hourly Operations,Female,Two or More Races,37,N,2023-10-04,3.24,Full-time,40,Lab - RTP,N,47840,46690,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0035,Professional/Technical,Female,White,56,N,2014-03-19,12.79,Full-time,40,Lab - San Diego,N,158330,151940,0,N,N,N,N,Y,N,N,Y,Standard PPO,Family,28910,15901,13009,0,0,Y,15901
+E0036,Professional/Technical,Female,White,27,N,2026-05-09,0.65,Full-time,40,Cambridge HQ,N,132100,125280,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0037,Professional/Technical,Female,Black or African American,45,N,2020-10-05,6.24,Full-time,37.5,Cambridge HQ,N,136270,131450,0,N,N,N,N,N,N,N,Y,Standard PPO,Family,28910,15901,13009,0,0,Y,15901
+E0038,Supervisor,Male,Two or More Races,45,N,2025-03-15,1.8,Full-time,40,Lab - San Diego,N,103630,99870,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0039,Professional/Technical,Female,White,31,N,2024-07-01,2.5,Full-time,42,Lab - San Diego,N,150290,143720,0,N,N,N,N,Y,Y,N,Y,,,0,0,0,0,0,N,0
+E0040,Hourly Operations,Male,Hispanic or Latino,20,N,2026-05-02,0.67,Full-time,40,Lab - San Diego,N,37250,36520,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0041,Professional/Technical,Female,White,32,N,2026-09-10,0.31,Full-time,40,Lab - RTP,N,138130,132490,0,N,N,N,N,Y,Y,N,N,,,0,0,0,0,0,N,0
+E0042,Hourly Operations,Female,Black or African American,32,N,2021-06-20,5.53,Full-time,40,Lab - San Diego,N,43600,42120,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0043,Administrative,Female,White,27,N,2021-03-10,5.81,Full-time,40,Lab - San Diego,N,82170,78720,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0044,Professional/Technical,Female,Asian,46,N,2016-01-08,10.98,Full-time,42,Lab - San Diego,N,109300,104060,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,0,Y,6860
+E0045,Supervisor,Female,White,29,N,2016-01-01,11,Full-time,40,Cambridge HQ,N,115260,109320,0,N,N,N,N,N,N,N,Y,Standard PPO,Family,28910,15901,13009,0,0,Y,15901
+E0046,Administrative,Female,White,52,N,2019-03-23,7.78,Full-time,40,Lab - San Diego,N,56840,55360,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0047,Senior Management,Male,White,34,Y,2010-12-31,16,Full-time,37.5,Lab - RTP,N,201530,192740,1.5,Y,N,Y,Y,Y,N,Y,Y,Executive PPO,Family,38940,33099,5841,0,3400,Y,36499
+E0048,Professional/Technical,Male,Hispanic or Latino,29,Y,2021-06-24,5.52,Full-time,40,Lab - RTP,N,138550,135810,0,N,N,N,N,Y,N,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,600,Y,7460
+E0049,Hourly Operations,Female,Black or African American,47,N,2021-12-07,5.07,Seasonal,37,Lab - San Diego,N,32330,31340,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0050,Professional/Technical,Female,White,47,Y,2023-08-10,3.39,Full-time,40,Cambridge HQ,N,114280,108630,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0051,Supervisor,Female,Hispanic or Latino,48,N,2008-04-27,18.68,Full-time,40,Lab - San Diego,N,106570,101590,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0052,Hourly Operations,Female,Black or African American,47,N,2026-05-16,0.63,Full-time,42,Lab - RTP,N,49250,46540,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0053,Administrative,Male,Hispanic or Latino,45,N,2016-03-29,10.76,Full-time,40,Lab - RTP,N,72400,68980,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0054,Administrative,Male,White,29,N,2025-07-27,1.43,Full-time,40,Lab - RTP,N,77850,74260,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0055,Professional/Technical,Female,White,45,N,2026-05-10,0.64,Full-time,42,Lab - RTP,N,135680,131950,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0056,Senior Management,Female,White,53,Y,2024-12-02,2.08,Full-time,40,Cambridge HQ,N,330750,319290,0,Y,N,Y,Y,Y,Y,Y,Y,Executive PPO,Family,38940,33099,5841,0,3400,Y,36499
+E0057,Supervisor,Male,White,56,N,2025-12-31,1,Full-time,37.5,Lab - San Diego,N,111250,105940,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0058,Hourly Operations,Female,Black or African American,18,N,2026-12-13,0.05,Part-time,20,Cambridge HQ,N,21370,20820,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0059,Professional/Technical,Male,White,53,N,2026-09-14,0.3,Full-time,42,Lab - San Diego,N,155170,147830,0,N,N,N,N,Y,Y,N,N,,,0,0,0,0,0,N,0
+E0060,Hourly Operations,Male,White,25,N,2024-11-23,2.1,Full-time,42,Lab - San Diego,N,65730,62170,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0061,Supervisor,Male,White,35,N,2022-12-21,4.03,Full-time,40,Lab - San Diego,N,74780,72740,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee + Child(ren),17640,9702,7938,0,0,Y,9702
+E0062,Supervisor,Female,White,49,N,2024-10-20,2.2,Full-time,40,Cambridge HQ,N,62180,59340,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0063,Hourly Operations,Male,Hispanic or Latino,38,Y,2026-12-13,0.05,Full-time,40,Cambridge HQ,N,41490,40550,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0064,Hourly Operations,Female,Hispanic or Latino,20,N,2026-10-09,0.23,Full-time,40,Cambridge HQ,N,42700,40930,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0065,Professional/Technical,Male,White,70,N,2025-11-26,1.1,Full-time,40,Lab - RTP,N,127610,125070,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0066,Hourly Operations,Male,White,43,N,2022-01-03,4.99,Full-time,40,Cambridge HQ,N,42030,41190,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0067,Senior Management,Female,Hispanic or Latino,60,N,2023-04-02,3.75,Full-time,37.5,Lab - San Diego,N,244040,233660,0,Y,N,Y,Y,Y,N,Y,Y,,,0,0,0,0,3400,N,3400
+E0068,Hourly Operations,Male,White,32,N,2024-10-02,2.25,Full-time,37.5,Lab - San Diego,N,52230,49540,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0069,Hourly Operations,Male,Hispanic or Latino,40,N,2018-10-08,8.23,Full-time,42,Lab - RTP,N,48670,46920,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0070,Senior Management,Male,White,44,Y,2025-02-24,1.85,Full-time,42,Lab - RTP,N,272320,263200,0,Y,N,Y,Y,Y,Y,Y,N,,,0,0,0,0,0,N,0
+E0071,Supervisor,Male,White,42,N,2022-01-05,4.99,Full-time,42,Cambridge HQ,N,91680,88810,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,0,Y,6860
+E0072,Professional/Technical,Female,White,64,N,2023-09-30,3.25,Full-time,40,Lab - San Diego,N,122880,118410,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,0,Y,6860
+E0073,Hourly Operations,Male,White,30,N,2026-11-13,0.13,Part-time,25,Cambridge HQ,N,22000,21420,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0074,Supervisor,Male,Black or African American,46,N,2015-12-29,11.01,Full-time,37.5,Lab - San Diego,N,100410,95830,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,0,Y,6860
+E0075,Administrative,Female,Hispanic or Latino,51,N,2024-08-01,2.41,Full-time,42,Lab - RTP,N,60940,57650,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0076,Supervisor,Male,White,31,N,2013-12-31,13,Full-time,40,Lab - RTP,N,96410,92760,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,600,N,600
+E0077,Professional/Technical,Male,White,58,N,2026-03-31,0.75,Full-time,40,Cambridge HQ,N,141840,136640,0,N,N,N,N,Y,Y,N,N,,,0,0,0,0,0,N,0
+E0078,Professional/Technical,Male,Asian,26,N,2026-08-03,0.41,Full-time,40,Lab - RTP,N,137000,129500,0,N,N,N,N,Y,Y,N,N,,,0,0,0,0,0,N,0
+E0079,Executive,Male,White,65,N,2021-04-29,5.67,Full-time,40,Lab - San Diego,N,429930,412210,22,Y,N,Y,Y,Y,N,Y,Y,,,0,0,0,0,3400,N,3400
+E0080,Executive,Male,White,50,N,2025-09-06,1.32,Full-time,40,Cambridge HQ,N,487130,471790,12,Y,N,Y,Y,Y,Y,Y,N,,,0,0,0,0,0,N,0
+E0081,Professional/Technical,Female,Black or African American,31,N,2025-08-28,1.34,Full-time,40,Cambridge HQ,N,132890,127060,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0082,Hourly Operations,Male,White,42,N,2026-07-19,0.45,Full-time,40,Lab - RTP,N,33250,32020,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0083,Professional/Technical,Female,White,20,N,2024-12-31,2,Full-time,40,Lab - San Diego,N,128910,121650,0,N,N,N,N,N,Y,N,Y,Standard PPO,Family,28910,15901,13009,0,0,Y,15901
+E0084,Hourly Operations,Female,Two or More Races,28,Y,2025-07-23,1.44,Full-time,40,Lab - San Diego,N,42420,41410,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0085,Senior Management,Male,White,50,N,2007-10-01,19.25,Full-time,40,Lab - RTP,N,265320,251410,0,Y,N,Y,Y,Y,N,Y,Y,Executive PPO,Employee Only,13200,12540,660,0,0,Y,12540
+E0086,Professional/Technical,Male,White,43,N,2022-08-14,4.38,Full-time,40,Lab - RTP,N,147000,139470,0,N,N,N,N,Y,N,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,0,Y,6860
+E0087,Hourly Operations,Female,Hispanic or Latino,32,N,2026-10-22,0.19,Full-time,37.5,Lab - RTP,N,65900,62490,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0088,Senior Management,Female,White,50,N,2018-08-18,8.37,Full-time,40,Lab - RTP,N,243410,236430,0,Y,N,Y,Y,Y,N,Y,Y,Executive PPO,Employee Only,13200,12540,660,0,0,Y,12540
+E0089,Senior Management,Female,White,48,N,2024-01-26,2.93,Full-time,40,Lab - San Diego,N,258580,248550,0,Y,N,Y,Y,Y,Y,Y,Y,Executive PPO,Employee + Spouse,27060,23001,4059,0,3400,Y,26401
+E0090,Hourly Operations,Male,Black or African American,39,N,2023-10-18,3.2,Full-time,42,Lab - RTP,N,52220,50270,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0091,Professional/Technical,Male,White,64,N,2016-10-23,10.19,Full-time,42,Lab - RTP,N,141930,138580,0,N,N,N,N,Y,N,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,0,Y,6860
+E0092,Professional/Technical,Female,White,38,N,2024-02-27,2.84,Full-time,42,Cambridge HQ,N,167480,163450,0,N,N,Y,N,Y,Y,Y,Y,Standard PPO,Employee + Child(ren),17640,9702,7938,0,2000,Y,11702
+E0093,Hourly Operations,Male,Black or African American,42,N,2022-07-19,4.45,Full-time,40,Cambridge HQ,N,47890,46790,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0094,Professional/Technical,Male,Black or African American,56,N,2022-08-10,4.39,Full-time,37.5,Lab - San Diego,N,159720,155420,0,N,N,N,N,Y,N,N,Y,Standard PPO,Employee + Spouse,20090,11050,9040,0,2750,Y,13800
+E0095,Hourly Operations,Male,Asian,50,N,2026-08-06,0.4,Full-time,37.5,Cambridge HQ,N,44410,43080,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0096,Administrative,Female,Hispanic or Latino,41,N,2018-01-31,8.91,Full-time,40,Lab - RTP,N,70440,67200,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0097,Professional/Technical,Male,White,36,N,2008-12-31,18,Full-time,40,Cambridge HQ,N,123800,121350,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee + Spouse,20090,11050,9040,0,0,Y,11050
+E0098,Professional/Technical,Female,White,40,N,2022-10-31,4.17,Full-time,40,Lab - San Diego,N,138980,132830,0,N,N,N,N,Y,N,N,Y,Standard PPO,Employee + Child(ren),17640,9702,7938,0,0,Y,9702
+E0099,Executive,Male,White,54,N,2020-04-08,6.73,Full-time,40,Lab - RTP,N,572560,547890,6.5,Y,N,Y,Y,Y,N,Y,Y,,,0,0,0,0,0,N,0
+E0100,Professional/Technical,Female,Black or African American,32,N,2023-08-17,3.37,Full-time,37.5,Lab - RTP,N,177180,171680,0,N,N,Y,N,Y,N,Y,Y,Standard PPO,Employee Only,9800,6860,2940,0,0,Y,6860
+E0101,Professional/Technical,Female,White,35,N,2016-03-24,10.77,Full-time,40,Lab - RTP,N,120320,115860,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee + Child(ren),17640,9702,7938,0,0,Y,9702
+E0102,Professional/Technical,Male,Asian,47,N,2023-10-06,3.24,Full-time,42,Lab - San Diego,N,136510,133700,0,N,N,N,N,Y,N,N,Y,Standard PPO,Family,28910,15901,13009,0,0,Y,15901
+E0103,Professional/Technical,Female,White,18,N,2026-12-13,0.05,Full-time,40,Lab - San Diego,N,118180,115450,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0104,Professional/Technical,Female,Asian,58,Y,2026-06-20,0.53,Full-time,42,Lab - San Diego,N,107600,103310,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0105,Administrative,Male,White,38,N,2026-11-16,0.12,Full-time,40,Cambridge HQ,N,56760,54380,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0106,Professional/Technical,Male,White,44,N,2021-01-11,5.97,Full-time,42,Lab - San Diego,N,153620,147560,0,N,N,N,N,Y,N,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,0,Y,6860
+E0107,Administrative,Female,Hispanic or Latino,34,N,2010-12-31,16,Full-time,37.5,Lab - San Diego,N,65260,62890,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0108,Administrative,Male,White,30,N,2019-01-14,7.96,Full-time,37.5,Lab - RTP,N,56710,53650,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0109,Hourly Operations,Female,Black or African American,25,N,2026-05-12,0.64,Full-time,40,Lab - RTP,N,49510,47070,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0110,Hourly Operations,Female,Black or African American,25,N,2025-04-17,1.71,Full-time,42,Cambridge HQ,N,44490,42560,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0111,Hourly Operations,Male,Asian,49,N,2023-12-09,3.06,Full-time,40,Lab - San Diego,N,40100,38500,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0112,Hourly Operations,Male,Black or African American,22,N,2022-12-31,4,Seasonal,25,Lab - San Diego,N,51260,49930,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0113,Administrative,Female,White,46,N,2020-07-07,6.48,Full-time,40,Cambridge HQ,N,66810,63520,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0114,Professional/Technical,Male,White,26,N,2026-11-27,0.09,Full-time,42,Cambridge HQ,N,136660,129880,0,N,N,N,N,Y,Y,N,N,,,0,0,0,0,0,N,0
+E0115,Administrative,Male,White,49,N,2015-03-25,11.77,Full-time,40,Lab - San Diego,N,73670,70330,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0116,Administrative,Female,White,54,N,2009-11-20,17.11,Full-time,42,Lab - RTP,N,55280,53250,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0117,Hourly Operations,Male,Black or African American,44,N,2025-08-24,1.35,Full-time,37.5,Lab - San Diego,N,43120,41720,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0118,Administrative,Male,White,39,N,2026-07-29,0.42,Full-time,40,Lab - RTP,N,78460,74290,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0119,Professional/Technical,Female,White,44,Y,2023-11-04,3.16,Full-time,40,Lab - RTP,N,109140,105870,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,0,Y,6860
+E0120,Administrative,Female,White,19,N,2025-12-31,1,Full-time,37.5,Lab - San Diego,N,78250,74780,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0121,Professional/Technical,Female,White,33,N,2024-12-19,2.03,Full-time,40,Lab - RTP,N,190250,179930,0,N,N,Y,N,Y,Y,Y,Y,Standard PPO,Employee Only,9800,6860,2940,0,0,Y,6860
+E0122,Professional/Technical,Female,White,48,N,2023-06-08,3.56,Full-time,40,Lab - San Diego,N,126240,120730,0,N,N,N,N,N,N,N,Y,Standard PPO,Family,28910,15901,13009,0,0,Y,15901
+E0123,Hourly Operations,Male,Black or African American,43,N,2024-05-26,2.6,Full-time,40,Lab - San Diego,N,49790,47320,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0124,Professional/Technical,Female,White,49,N,2020-08-09,6.39,Full-time,40,Lab - San Diego,N,148030,141760,0,N,N,N,N,Y,N,N,Y,Standard PPO,Family,28910,15901,13009,0,0,Y,15901
+E0125,Professional/Technical,Male,White,35,N,2025-09-11,1.3,Full-time,37.5,Cambridge HQ,N,100190,94880,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0126,Professional/Technical,Female,White,40,N,2025-01-08,1.98,Full-time,40,Lab - RTP,N,97940,93940,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0127,Executive,Male,White,46,N,2020-03-29,6.76,Full-time,40,Lab - RTP,N,482370,457310,0,Y,N,Y,Y,Y,N,Y,Y,Executive PPO,Family,38940,33099,5841,0,3400,Y,36499
+E0128,Hourly Operations,Male,Other (AIAN/NHPI),39,N,2023-08-17,3.37,Part-time,21,Lab - San Diego,N,30410,29180,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0129,Administrative,Female,White,32,N,2026-11-02,0.16,Full-time,40,Lab - RTP,N,83130,80500,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0130,Professional/Technical,Male,White,42,N,2021-09-25,5.26,Full-time,42,Cambridge HQ,N,113090,107370,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,0,Y,6860
+E0131,Professional/Technical,Female,White,24,N,2020-12-31,6,Full-time,40,Cambridge HQ,N,152450,146640,0,N,N,N,N,Y,Y,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,0,Y,6860
+E0132,Professional/Technical,Male,Hispanic or Latino,41,N,2022-12-05,4.07,Full-time,42,Lab - San Diego,N,151800,148250,0,N,N,N,N,Y,N,N,Y,Standard PPO,Family,28910,15901,13009,0,2750,Y,18651
+E0133,Senior Management,Female,White,53,N,2018-02-25,8.85,Full-time,40,Lab - RTP,N,196500,191400,0,Y,N,Y,N,Y,N,Y,Y,,,0,0,0,0,3400,N,3400
+E0134,Administrative,Female,White,40,N,2026-03-10,0.81,Full-time,37.5,Cambridge HQ,N,59210,56460,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0135,Senior Management,Female,White,34,N,2017-03-06,9.82,Full-time,40,Cambridge HQ,N,288360,276800,0,Y,N,Y,Y,Y,N,Y,Y,Executive PPO,Employee Only,13200,12540,660,0,3400,Y,15940
+E0136,Administrative,Male,Hispanic or Latino,27,N,2023-03-15,3.8,Full-time,40,Lab - San Diego,N,59020,56560,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0137,Senior Management,Male,White,42,N,2026-11-26,0.1,Full-time,42,Cambridge HQ,N,388020,371890,0,Y,N,Y,Y,Y,Y,Y,N,,,0,0,0,0,0,N,0
+E0138,Supervisor,Female,Hispanic or Latino,42,N,2024-07-29,2.42,Full-time,42,Lab - RTP,N,87100,84720,0,N,N,N,N,N,Y,N,Y,Standard PPO,Family,28910,15901,13009,0,0,Y,15901
+E0139,Professional/Technical,Female,White,28,N,2016-12-31,10,Full-time,40,Lab - RTP,N,161570,156020,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,1200,N,1200
+E0140,Supervisor,Female,White,57,N,2019-03-23,7.78,Full-time,40,Cambridge HQ,N,79670,76820,0,N,N,N,N,N,N,N,Y,Standard PPO,Family,28910,15901,13009,0,0,Y,15901
+E0141,Supervisor,Male,White,47,N,2022-11-01,4.16,Full-time,37.5,Lab - RTP,N,86630,83300,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,1200,Y,8060
+E0142,Professional/Technical,Female,White,40,N,2019-05-26,7.6,Full-time,42,Cambridge HQ,N,123990,120610,0,N,N,N,N,N,N,N,Y,Standard PPO,Family,28910,15901,13009,0,0,Y,15901
+E0143,Professional/Technical,Female,White,49,N,2024-03-08,2.81,Full-time,40,Lab - San Diego,N,95790,93810,0,N,N,N,N,N,Y,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,2000,Y,8860
+E0144,Hourly Operations,Female,Hispanic or Latino,53,N,2021-01-08,5.98,Full-time,37.5,Lab - San Diego,N,57090,54170,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0145,Professional/Technical,Female,White,28,N,2023-01-06,3.98,Full-time,40,Lab - RTP,N,111320,106950,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,0,Y,6860
+E0146,Administrative,Male,Two or More Races,42,N,2025-01-07,1.98,Full-time,40,Lab - RTP,N,78950,76990,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0147,Administrative,Male,Hispanic or Latino,41,N,2016-07-29,10.42,Full-time,42,Lab - RTP,N,58830,56700,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0148,Administrative,Female,Hispanic or Latino,34,N,2020-02-11,6.89,Full-time,42,Cambridge HQ,N,46930,44790,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0149,Hourly Operations,Female,White,25,N,2023-09-25,3.27,Full-time,40,Lab - RTP,N,58620,57350,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0150,Professional/Technical,Female,White,38,Y,2024-09-08,2.31,Full-time,40,Lab - RTP,N,98600,94220,0,N,N,N,N,N,Y,N,Y,Standard PPO,Family,28910,15901,13009,0,0,Y,15901
+E0151,Administrative,Female,White,28,N,2024-04-11,2.72,Full-time,42,Lab - San Diego,N,64410,61210,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0152,Administrative,Female,White,43,N,2026-11-23,0.1,Full-time,40,Cambridge HQ,N,58130,56910,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0153,Hourly Operations,Male,White,59,N,2020-12-09,6.06,Full-time,37.5,Lab - San Diego,N,56860,53870,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0154,Professional/Technical,Male,White,37,N,2026-04-14,0.71,Full-time,40,Cambridge HQ,N,120260,115480,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0155,Hourly Operations,Female,White,34,N,2026-10-29,0.17,Full-time,40,Cambridge HQ,N,41680,39970,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0156,Administrative,Male,Hispanic or Latino,37,Y,2019-10-03,7.24,Full-time,40,Cambridge HQ,N,64050,61460,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0157,Administrative,Female,Asian,51,N,2023-07-16,3.46,Full-time,42,Lab - San Diego,N,73510,71780,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0158,Professional/Technical,Male,Hispanic or Latino,51,N,2026-01-05,0.99,Full-time,40,Cambridge HQ,N,142120,135740,0,N,N,N,N,Y,Y,N,N,,,0,0,0,0,0,N,0
+E0159,Administrative,Female,White,35,N,2025-11-27,1.09,Full-time,40,Lab - RTP,N,63090,59970,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0160,Supervisor,Male,White,45,N,2026-04-03,0.74,Full-time,40,Lab - RTP,N,112600,109920,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0161,Professional/Technical,Female,White,30,N,2023-04-12,3.72,Full-time,40,Lab - San Diego,N,102150,99950,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,0,Y,6860
+E0162,Hourly Operations,Male,White,22,N,2022-12-31,4,Full-time,40,Lab - RTP,N,49490,47770,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0163,Hourly Operations,Female,White,18,N,2026-12-13,0.05,Full-time,40,Lab - RTP,N,52830,49970,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0164,Professional/Technical,Male,Asian,32,N,2012-12-31,14,Full-time,42,Cambridge HQ,N,152380,147240,0,N,N,N,N,Y,N,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,0,Y,6860
+E0165,Administrative,Male,White,54,N,2024-04-29,2.67,Full-time,42,Lab - San Diego,N,81140,78620,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0166,Hourly Operations,Female,Black or African American,23,N,2026-11-22,0.11,Full-time,37.5,Cambridge HQ,N,46760,44710,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0167,Supervisor,Male,White,57,N,2022-01-23,4.94,Full-time,40,Cambridge HQ,N,82490,78960,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,0,Y,6860
+E0168,Senior Management,Male,White,45,N,2012-01-09,14.98,Full-time,40,Cambridge HQ,N,243300,238020,0,N,N,Y,N,Y,N,Y,Y,Executive PPO,Family,38940,33099,5841,0,0,Y,33099
+E0169,Administrative,Male,Black or African American,39,N,2019-07-01,7.5,Full-time,37.5,Cambridge HQ,N,84000,79740,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0170,Professional/Technical,Female,White,28,N,2016-12-31,10,Full-time,40,Lab - San Diego,N,150520,147550,0,N,N,N,N,Y,N,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,0,Y,6860
+E0171,Professional/Technical,Male,White,32,N,2024-05-25,2.6,Full-time,42,Lab - RTP,N,138820,134660,0,N,N,N,N,Y,Y,N,Y,Standard PPO,Employee + Spouse,20090,11050,9040,0,0,Y,11050
+E0172,Administrative,Male,Black or African American,36,N,2026-07-14,0.47,Full-time,42,Lab - RTP,N,65970,64640,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0173,Hourly Operations,Male,Black or African American,32,N,2023-06-19,3.53,Seasonal,28,Lab - San Diego,N,35340,33780,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0174,Supervisor,Male,White,40,N,2016-03-22,10.78,Full-time,42,Lab - RTP,N,84050,81770,0,N,N,N,N,N,N,N,Y,Standard PPO,Family,28910,15901,13009,0,0,Y,15901
+E0175,Hourly Operations,Female,Hispanic or Latino,31,N,2020-02-22,6.86,Full-time,37.5,Lab - RTP,N,85840,83180,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0176,Professional/Technical,Female,Hispanic or Latino,41,N,2022-08-12,4.39,Full-time,40,Lab - RTP,N,125680,120850,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee + Child(ren),17640,9702,7938,0,0,Y,9702
+E0177,Professional/Technical,Female,Asian,39,N,2011-10-27,15.18,Full-time,40,Cambridge HQ,N,137840,132840,0,N,N,N,N,Y,N,N,Y,Standard PPO,Employee + Child(ren),17640,9702,7938,0,0,Y,9702
+E0178,Administrative,Female,White,42,N,2013-03-14,13.8,Full-time,37.5,Cambridge HQ,N,55660,54360,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0179,Professional/Technical,Male,White,31,N,2026-12-13,0.05,Full-time,40,Cambridge HQ,N,108140,105160,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0180,Hourly Operations,Male,Hispanic or Latino,58,N,2026-03-13,0.8,Full-time,37.5,Lab - San Diego,N,43270,41640,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0181,Professional/Technical,Male,Hispanic or Latino,30,N,2021-05-20,5.62,Full-time,42,Cambridge HQ,N,129340,123760,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0182,Hourly Operations,Male,Black or African American,37,N,2025-03-04,1.83,Full-time,40,Lab - RTP,N,56120,53550,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0183,Professional/Technical,Female,Black or African American,40,N,2019-03-28,7.76,Full-time,42,Lab - RTP,N,134610,128600,0,N,N,N,N,N,N,N,Y,Standard PPO,Family,28910,15901,13009,0,0,Y,15901
+E0184,Professional/Technical,Female,White,18,N,2026-12-13,0.05,Full-time,40,Lab - RTP,N,103640,97900,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0185,Hourly Operations,Female,Hispanic or Latino,32,N,2023-04-18,3.7,Full-time,40,Lab - San Diego,N,40620,38400,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0186,Professional/Technical,Male,White,49,N,2026-08-18,0.37,Full-time,37.5,Cambridge HQ,N,148670,144210,0,N,N,N,N,Y,Y,N,N,,,0,0,0,0,0,N,0
+E0187,Hourly Operations,Female,White,28,N,2025-12-23,1.02,Full-time,37.5,Lab - RTP,N,44390,42740,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0188,Professional/Technical,Male,White,35,N,2018-01-29,8.92,Full-time,37.5,Lab - San Diego,N,102550,98120,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee + Spouse,20090,11050,9040,0,0,Y,11050
+E0189,Professional/Technical,Female,White,44,N,2012-12-12,14.05,Full-time,40,Lab - RTP,N,106110,101230,0,N,N,N,N,N,N,N,Y,Standard PPO,Family,28910,15901,13009,0,0,Y,15901
+E0190,Administrative,Female,Hispanic or Latino,32,N,2019-12-12,7.05,Full-time,40,Lab - San Diego,N,68820,65240,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0191,Professional/Technical,Female,White,51,N,2012-11-13,14.13,Full-time,40,Cambridge HQ,N,148660,145530,0,N,N,N,N,Y,N,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,2000,Y,8860
+E0192,Hourly Operations,Male,Hispanic or Latino,27,N,2025-03-18,1.79,Full-time,42,Lab - San Diego,N,42040,40420,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0193,Administrative,Female,White,20,N,2024-12-31,2,Full-time,42,Lab - RTP,N,44910,43990,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0194,Professional/Technical,Male,White,35,N,2025-10-09,1.23,Full-time,42,Lab - RTP,N,155600,146800,0,N,N,N,N,Y,Y,N,N,,,0,0,0,0,0,N,0
+E0195,Hourly Operations,Female,Hispanic or Latino,39,N,2021-10-05,5.24,Full-time,42,Lab - San Diego,N,49180,46610,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0196,Professional/Technical,Male,White,36,N,2023-06-18,3.54,Full-time,40,Cambridge HQ,N,128440,124880,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,2000,Y,8860
+E0197,Senior Management,Male,Hispanic or Latino,44,N,2023-09-29,3.26,Full-time,40,Lab - San Diego,N,235490,229740,0,N,N,Y,N,Y,N,Y,Y,,,0,0,0,0,0,N,0
+E0198,Professional/Technical,Male,White,23,N,2021-12-31,5,Full-time,37.5,Lab - RTP,N,129080,122000,0,N,N,N,N,N,Y,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,2000,Y,8860
+E0199,Administrative,Female,Two or More Races,32,N,2012-12-31,14,Full-time,42,Lab - San Diego,N,63470,61790,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0200,Administrative,Female,Asian,51,N,2024-11-23,2.1,Full-time,40,Lab - RTP,N,76480,72510,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0201,Executive,Male,White,52,N,2009-09-18,17.28,Full-time,42,Lab - San Diego,N,573920,561450,0,Y,N,Y,Y,Y,N,Y,Y,Executive PPO,Employee + Spouse,27060,23001,4059,0,0,Y,23001
+E0202,Hourly Operations,Male,Hispanic or Latino,18,N,2026-12-13,0.05,Full-time,40,Lab - RTP,N,58130,55890,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0203,Administrative,Female,Hispanic or Latino,39,N,2015-06-22,11.53,Full-time,40,Cambridge HQ,N,65980,64290,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0204,Supervisor,Female,White,52,N,2023-02-12,3.88,Full-time,37.5,Cambridge HQ,N,75150,72870,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,0,Y,6860
+E0205,Hourly Operations,Male,Asian,35,Y,2025-07-09,1.48,Full-time,40,Cambridge HQ,N,43860,42170,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0206,Professional/Technical,Male,White,44,N,2005-05-22,21.61,Full-time,42,Lab - RTP,N,126520,121360,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee + Child(ren),17640,9702,7938,0,0,Y,9702
+E0207,Hourly Operations,Male,Black or African American,26,N,2026-06-09,0.56,Full-time,37.5,Lab - San Diego,N,49210,47210,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0208,Executive,Male,White,51,N,2024-07-24,2.44,Full-time,37.5,Lab - San Diego,N,310700,303650,0,Y,N,Y,Y,Y,Y,Y,Y,Executive PPO,Family,38940,33099,5841,0,3400,Y,36499
+E0209,Senior Management,Male,White,43,N,2009-05-04,17.66,Full-time,40,Lab - RTP,N,257070,250070,0,N,N,Y,N,Y,N,Y,Y,,,0,0,0,0,0,N,0
+E0210,Administrative,Male,White,40,N,2025-11-11,1.14,Full-time,42,Lab - San Diego,N,79060,76420,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0211,Administrative,Female,Asian,24,N,2026-02-28,0.84,Full-time,40,Cambridge HQ,N,71200,67600,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0212,Administrative,Male,Hispanic or Latino,28,N,2025-08-21,1.36,Full-time,40,Lab - RTP,N,61150,57970,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0213,Supervisor,Female,Black or African American,47,N,2000-11-19,26.11,Full-time,37.5,Cambridge HQ,N,107650,104630,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0214,Senior Management,Male,White,49,N,2020-01-07,6.98,Full-time,37.5,Lab - RTP,N,200750,195530,0,N,N,Y,N,Y,N,Y,Y,Executive PPO,Family,38940,33099,5841,0,2000,Y,35099
+E0215,Professional/Technical,Female,White,29,N,2024-04-28,2.67,Full-time,40,Lab - San Diego,N,136460,131530,0,N,N,N,N,N,Y,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,0,Y,6860
+E0216,Professional/Technical,Female,White,52,N,2026-03-18,0.79,Full-time,40,Lab - RTP,N,120200,116830,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0217,Hourly Operations,Male,White,32,N,2026-02-05,0.9,Full-time,40,Cambridge HQ,N,50790,48730,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0218,Hourly Operations,Female,Hispanic or Latino,18,N,2026-12-13,0.05,Full-time,37.5,Lab - RTP,N,40770,39340,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0219,Hourly Operations,Male,Hispanic or Latino,47,Y,2026-05-18,0.62,Full-time,42,Lab - RTP,N,46880,44400,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0220,Executive,Male,Asian,49,N,2012-04-19,14.7,Full-time,37.5,Cambridge HQ,N,515460,496630,0,Y,N,Y,Y,Y,N,Y,Y,Executive PPO,Family,38940,33099,5841,0,0,Y,33099
+E0221,Professional/Technical,Female,White,36,N,2025-11-03,1.16,Full-time,40,Lab - RTP,N,126200,119930,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0222,Professional/Technical,Male,White,29,N,2018-07-26,8.43,Full-time,40,Lab - San Diego,N,117140,112460,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,0,Y,6860
+E0223,Professional/Technical,Male,Asian,42,N,2021-12-31,5,Full-time,40,Lab - San Diego,N,138720,131720,0,N,N,N,N,Y,N,N,Y,Standard PPO,Family,28910,15901,13009,0,1200,Y,17101
+E0224,Professional/Technical,Female,White,35,N,2024-05-08,2.65,Full-time,40,Lab - San Diego,N,144270,138900,0,N,N,N,N,Y,Y,N,Y,Standard PPO,Employee + Spouse,20090,11050,9040,0,600,Y,11650
+E0225,Senior Management,Male,White,56,N,1998-11-27,28.09,Full-time,40,Cambridge HQ,N,198850,189200,0,N,N,Y,N,Y,N,Y,Y,Executive PPO,Family,38940,33099,5841,0,3400,Y,36499
+E0226,Hourly Operations,Male,Black or African American,36,N,2026-05-16,0.63,Full-time,37.5,Cambridge HQ,N,48140,46870,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0227,Professional/Technical,Female,White,45,N,2024-05-28,2.59,Full-time,40,Lab - RTP,N,146280,141830,0,N,N,N,N,Y,Y,N,Y,Standard PPO,Employee + Spouse,20090,11050,9040,0,1200,Y,12250
+E0228,Hourly Operations,Male,Hispanic or Latino,18,N,2026-12-13,0.05,Full-time,42,Cambridge HQ,N,49330,46910,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0229,Administrative,Female,Black or African American,47,Y,2005-05-06,21.65,Full-time,42,Lab - RTP,N,52630,51230,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0230,Administrative,Female,Hispanic or Latino,21,N,2026-01-20,0.94,Full-time,40,Lab - San Diego,N,78670,75000,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0231,Hourly Operations,Male,White,22,N,2025-05-08,1.65,Full-time,40,Cambridge HQ,N,48360,47030,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0232,Professional/Technical,Male,White,32,N,2015-08-02,11.41,Full-time,42,Cambridge HQ,N,146320,143060,0,N,N,N,N,Y,N,N,Y,Standard PPO,Employee + Spouse,20090,11050,9040,0,0,Y,11050
+E0233,Professional/Technical,Male,White,27,N,2022-02-25,4.85,Full-time,37.5,Lab - San Diego,N,152390,145310,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,0,N,0
+E0234,Administrative,Female,Asian,37,N,2009-11-06,17.15,Full-time,40,Lab - San Diego,N,71810,68380,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0235,Senior Management,Female,White,49,N,2017-08-04,9.41,Full-time,40,Cambridge HQ,N,266550,256810,0,N,N,Y,N,Y,N,Y,Y,Executive PPO,Family,38940,33099,5841,0,3400,Y,36499
+E0236,Hourly Operations,Female,White,40,N,2026-09-08,0.31,Part-time,24,Lab - San Diego,N,30610,29820,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0237,Hourly Operations,Male,Hispanic or Latino,47,N,2026-09-02,0.33,Full-time,40,Lab - San Diego,N,49580,46910,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0238,Administrative,Female,Asian,41,N,2026-04-09,0.73,Full-time,40,Cambridge HQ,N,48530,47430,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0239,Hourly Operations,Male,White,34,N,2020-06-07,6.57,Full-time,40,Lab - RTP,N,38950,37640,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0240,Professional/Technical,Female,White,35,N,2025-10-23,1.19,Full-time,40,Lab - San Diego,N,103950,101460,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0241,Supervisor,Female,White,53,N,2006-06-06,20.57,Full-time,42,Lab - San Diego,N,80800,77710,0,N,N,N,N,N,N,N,Y,Standard PPO,Family,28910,15901,13009,0,0,Y,15901
+E0242,Supervisor,Female,Asian,46,N,2016-08-27,10.34,Full-time,40,Lab - San Diego,N,80120,76880,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,0,Y,6860
+E0243,Professional/Technical,Male,White,65,N,2025-07-20,1.45,Full-time,40,Lab - RTP,N,126080,119820,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0244,Executive,Female,White,46,N,2017-02-27,9.84,Full-time,40,Lab - San Diego,N,559700,536610,0,Y,N,Y,Y,Y,N,Y,Y,Executive PPO,Employee + Child(ren),23760,20196,3564,0,0,Y,20196
+E0245,Hourly Operations,Male,Black or African American,38,N,2021-01-19,5.95,Full-time,40,Lab - RTP,N,55040,53030,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0246,Hourly Operations,Male,Black or African American,44,N,2019-01-21,7.94,Full-time,40,Lab - San Diego,N,44330,43230,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0247,Professional/Technical,Male,White,52,N,2012-03-24,14.77,Full-time,42,Cambridge HQ,N,106500,103550,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee + Child(ren),17640,9702,7938,0,2750,Y,12452
+E0248,Administrative,Female,Black or African American,53,N,2026-04-16,0.71,Full-time,40,Lab - San Diego,N,56560,53400,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0249,Hourly Operations,Male,Hispanic or Latino,18,N,2026-12-13,0.05,Full-time,40,Lab - RTP,N,43620,42470,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0250,Hourly Operations,Male,Black or African American,44,N,2026-09-05,0.32,Full-time,40,Cambridge HQ,N,51680,49320,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0251,Supervisor,Male,White,45,N,2022-07-22,4.44,Full-time,40,Cambridge HQ,N,79100,77030,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee + Spouse,20090,11050,9040,0,2000,Y,13050
+E0252,Hourly Operations,Male,White,46,N,2023-10-03,3.24,Part-time,27,Cambridge HQ,N,27130,26330,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0253,Hourly Operations,Male,Hispanic or Latino,36,N,2018-12-15,8.04,Part-time,19,Lab - San Diego,N,21130,20590,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0254,Hourly Operations,Female,Hispanic or Latino,38,N,2018-03-19,8.79,Part-time,19,Lab - RTP,N,29160,28520,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0255,Professional/Technical,Female,White,41,N,2021-11-03,5.16,Full-time,37.5,Lab - San Diego,N,128730,125250,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee + Spouse,20090,11050,9040,0,0,Y,11050
+E0256,Professional/Technical,Male,White,38,N,2016-03-22,10.78,Full-time,37.5,Lab - RTP,N,124210,119180,0,N,N,N,N,N,N,N,Y,Standard PPO,Family,28910,15901,13009,0,0,Y,15901
+E0257,Hourly Operations,Female,White,20,N,2024-12-31,2,Full-time,40,Lab - San Diego,N,55000,53570,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0258,Administrative,Male,Two or More Races,43,N,2020-11-02,6.16,Full-time,37.5,Lab - RTP,N,65880,63650,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0259,Hourly Operations,Female,Hispanic or Latino,27,N,2026-06-17,0.54,Full-time,42,Lab - San Diego,N,45190,43180,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0260,Supervisor,Female,White,50,N,2022-11-12,4.13,Full-time,40,Cambridge HQ,N,91270,86380,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee + Spouse,20090,11050,9040,0,0,Y,11050
+E0261,Professional/Technical,Male,White,32,N,2018-09-26,8.26,Full-time,40,Lab - RTP,N,107470,105160,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee + Child(ren),17640,9702,7938,0,0,Y,9702
+E0262,Supervisor,Male,Hispanic or Latino,39,N,2024-07-03,2.49,Full-time,40,Lab - RTP,N,96980,93260,0,N,N,N,N,N,Y,N,Y,Standard PPO,Family,28910,15901,13009,0,0,Y,15901
+E0263,Hourly Operations,Male,Hispanic or Latino,31,N,2025-03-18,1.79,Full-time,40,Lab - RTP,N,42770,41190,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0264,Professional/Technical,Female,Asian,48,N,2021-02-20,5.86,Full-time,42,Lab - RTP,N,152370,144990,0,N,N,N,N,Y,N,N,Y,Standard PPO,Employee + Child(ren),17640,9702,7938,0,0,Y,9702
+E0265,Administrative,Male,Hispanic or Latino,29,N,2025-02-18,1.86,Full-time,40,Lab - RTP,N,64150,61150,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0266,Professional/Technical,Male,Asian,40,N,2024-03-17,2.79,Full-time,40,Lab - RTP,N,143770,140720,0,N,N,N,N,Y,Y,N,Y,Standard PPO,Family,28910,15901,13009,0,0,Y,15901
+E0267,Hourly Operations,Male,White,32,N,2023-07-18,3.46,Full-time,40,Lab - RTP,N,49400,47360,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0268,Professional/Technical,Female,White,58,N,2021-03-10,5.81,Full-time,40,Lab - San Diego,N,126770,122340,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,0,Y,6860
+E0269,Hourly Operations,Male,Black or African American,36,N,2024-01-24,2.93,Full-time,37.5,Lab - San Diego,N,42230,40190,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0270,Administrative,Female,Hispanic or Latino,20,N,2024-12-31,2,Full-time,40,Lab - San Diego,N,60640,57790,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0271,Professional/Technical,Male,Black or African American,46,N,2025-02-01,1.91,Full-time,40,Lab - San Diego,N,96580,93050,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0272,Hourly Operations,Male,White,32,N,2024-08-06,2.4,Full-time,40,Lab - San Diego,N,50960,48090,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0273,Administrative,Female,White,35,N,2018-01-24,8.93,Full-time,42,Lab - San Diego,N,66600,64550,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0274,Professional/Technical,Male,Hispanic or Latino,40,N,2022-12-13,4.05,Full-time,40,Lab - San Diego,N,129770,126700,0,N,N,N,N,N,N,N,Y,Standard PPO,Family,28910,15901,13009,0,0,Y,15901
+E0275,Professional/Technical,Male,White,27,N,2025-07-28,1.43,Full-time,40,Cambridge HQ,N,145800,142680,0,N,N,N,N,Y,Y,N,N,,,0,0,0,0,0,N,0
+E0276,Professional/Technical,Female,White,35,N,2025-10-03,1.24,Full-time,42,Lab - San Diego,N,116750,113490,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0277,Supervisor,Female,Hispanic or Latino,32,N,2014-10-24,12.19,Full-time,42,Lab - RTP,N,95420,92390,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0278,Hourly Operations,Male,Black or African American,45,Y,2020-01-05,6.99,Full-time,37.5,Lab - RTP,N,39640,37860,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0279,Professional/Technical,Male,White,48,N,2020-04-29,6.67,Full-time,42,Cambridge HQ,N,141620,134250,0,N,N,N,N,Y,N,N,Y,Standard PPO,Family,28910,15901,13009,0,0,Y,15901
+E0280,Hourly Operations,Female,White,47,N,2023-12-28,3.01,Full-time,37.5,Cambridge HQ,N,40770,38650,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0281,Hourly Operations,Male,Black or African American,34,N,2024-03-18,2.79,Full-time,42,Lab - RTP,N,43300,41760,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0282,Hourly Operations,Male,Black or African American,39,N,2020-12-25,6.02,Full-time,40,Lab - San Diego,N,44640,42780,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0283,Administrative,Female,Hispanic or Latino,38,N,2026-02-02,0.91,Full-time,37.5,Cambridge HQ,N,73570,71480,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0284,Hourly Operations,Male,White,18,N,2026-12-13,0.05,Full-time,40,Lab - RTP,N,49960,48260,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0285,Professional/Technical,Male,White,39,N,2026-01-18,0.95,Full-time,40,Lab - San Diego,N,112410,108260,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0286,Hourly Operations,Male,Hispanic or Latino,36,N,2026-05-18,0.62,Full-time,40,Cambridge HQ,N,44060,42670,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0287,Professional/Technical,Female,Black or African American,49,N,2024-12-27,2.01,Full-time,40,Lab - San Diego,N,129640,122400,0,N,N,N,N,N,Y,N,Y,Standard PPO,Family,28910,15901,13009,0,0,Y,15901
+E0288,Supervisor,Male,White,40,N,2017-02-08,9.89,Full-time,40,Lab - San Diego,N,114970,112600,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee + Spouse,20090,11050,9040,0,0,Y,11050
+E0289,Hourly Operations,Male,White,35,N,2024-01-06,2.98,Full-time,40,Lab - RTP,N,37680,36680,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0290,Administrative,Male,White,38,N,2022-04-18,4.7,Full-time,37.5,Lab - RTP,N,70920,67500,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0291,Hourly Operations,Female,Black or African American,43,N,2025-06-05,1.57,Full-time,40,Cambridge HQ,N,46720,44190,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0292,Professional/Technical,Male,Hispanic or Latino,44,N,2014-07-30,12.42,Full-time,40,Lab - RTP,N,166800,157440,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,0,N,0
+E0293,Hourly Operations,Female,White,29,N,2026-01-05,0.99,Full-time,37.5,Cambridge HQ,N,52770,51650,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0294,Supervisor,Male,White,37,N,2012-12-22,14.02,Full-time,40,Lab - San Diego,N,89450,86910,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,0,Y,6860
+E0295,Administrative,Female,Hispanic or Latino,24,N,2020-12-31,6,Full-time,40,Cambridge HQ,N,64900,61830,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0296,Supervisor,Male,Black or African American,50,N,2013-11-14,13.13,Full-time,40,Cambridge HQ,N,93930,90790,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee + Spouse,20090,11050,9040,0,600,Y,11650
+E0297,Professional/Technical,Female,Black or African American,39,N,2024-10-27,2.18,Full-time,40,Lab - San Diego,N,158420,150140,0,N,N,N,N,Y,Y,N,Y,Standard PPO,Family,28910,15901,13009,0,0,Y,15901
+E0298,Professional/Technical,Male,White,51,N,2018-02-07,8.9,Full-time,40,Lab - RTP,N,156060,150310,0,N,N,N,N,Y,N,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,0,Y,6860
+E0299,Professional/Technical,Female,White,29,N,2026-08-08,0.4,Full-time,37.5,Lab - RTP,N,128200,121110,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0300,Supervisor,Female,Asian,43,N,2010-11-18,16.12,Full-time,40,Lab - San Diego,N,83830,81910,0,N,N,N,N,N,N,N,Y,Standard PPO,Family,28910,15901,13009,0,0,Y,15901
+E0301,Professional/Technical,Male,White,46,N,2003-08-17,23.37,Full-time,37.5,Lab - RTP,N,111550,108020,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,0,Y,6860
+E0302,Professional/Technical,Female,White,38,N,2021-12-17,5.04,Full-time,40,Cambridge HQ,N,111150,107510,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,0,Y,6860
+E0303,Hourly Operations,Male,Hispanic or Latino,57,N,2013-01-10,13.97,Full-time,40,Lab - San Diego,N,47510,44900,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0304,Hourly Operations,Male,Hispanic or Latino,28,N,2016-12-31,10,Full-time,37.5,Lab - San Diego,N,45230,42710,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0305,Senior Management,Male,White,50,N,2020-10-29,6.17,Full-time,42,Lab - RTP,N,315020,308810,0,N,N,Y,N,Y,N,Y,Y,Executive PPO,Employee + Spouse,27060,23001,4059,0,2750,Y,25751
+E0306,Senior Management,Male,White,45,N,2013-07-08,13.48,Full-time,37.5,Lab - San Diego,N,221140,209910,0,N,N,Y,N,Y,N,Y,Y,Executive PPO,Employee Only,13200,12540,660,0,3400,Y,15940
+E0307,Hourly Operations,Male,Hispanic or Latino,33,N,2021-08-31,5.33,Full-time,40,Cambridge HQ,N,33450,32290,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0308,Supervisor,Male,White,39,N,2017-05-26,9.6,Full-time,40,Lab - RTP,N,97040,94500,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0309,Executive,Male,White,61,N,2017-11-10,9.14,Full-time,40,Cambridge HQ,N,632130,602820,0,Y,N,Y,Y,Y,N,Y,Y,Executive PPO,Employee Only,13200,12540,660,0,3400,Y,15940
+E0310,Professional/Technical,Male,Asian,30,N,2021-02-27,5.84,Full-time,37.5,Cambridge HQ,N,133910,126960,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0311,Administrative,Female,White,42,N,2002-12-31,24,Full-time,40,Cambridge HQ,N,57000,53780,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0312,Hourly Operations,Male,White,26,N,2018-12-31,8,Full-time,40,Lab - San Diego,N,44840,43900,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0313,Professional/Technical,Female,White,51,N,2017-09-01,9.33,Full-time,37.5,Cambridge HQ,N,109850,104830,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0314,Administrative,Female,White,20,N,2024-12-31,2,Full-time,40,Lab - San Diego,N,95770,92550,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0315,Hourly Operations,Female,Asian,43,N,2025-11-27,1.09,Full-time,42,Cambridge HQ,N,47650,45420,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0316,Professional/Technical,Male,Asian,46,N,2021-12-23,5.02,Full-time,40,Lab - San Diego,N,128350,124290,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,1200,N,1200
+E0317,Professional/Technical,Male,Asian,40,N,2004-12-31,22,Full-time,40,Lab - RTP,N,158280,153330,0,N,N,N,N,Y,N,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,0,Y,6860
+E0318,Hourly Operations,Male,Hispanic or Latino,39,N,2026-05-07,0.65,Full-time,40,Lab - RTP,N,51220,48560,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0319,Professional/Technical,Male,White,48,N,2026-03-08,0.82,Full-time,40,Lab - RTP,N,146270,140740,0,N,N,N,N,Y,Y,N,N,,,0,0,0,0,0,N,0
+E0320,Administrative,Female,White,26,N,2026-10-27,0.18,Full-time,42,Lab - RTP,N,68300,64660,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0321,Professional/Technical,Male,White,33,N,2021-09-08,5.31,Full-time,42,Cambridge HQ,N,110470,105140,0,N,N,N,N,N,N,N,Y,Standard PPO,Family,28910,15901,13009,0,600,Y,16501
+E0322,Administrative,Male,Hispanic or Latino,42,N,2016-04-19,10.7,Full-time,40,Cambridge HQ,N,73590,72040,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0323,Professional/Technical,Female,Black or African American,35,N,2026-03-08,0.82,Full-time,40,Lab - San Diego,N,135110,130030,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0324,Senior Management,Male,White,55,N,2017-02-26,9.84,Full-time,42,Lab - San Diego,N,312980,303090,0,N,N,Y,N,Y,N,Y,Y,Executive PPO,Employee Only,13200,12540,660,0,0,Y,12540
+E0325,Supervisor,Male,White,52,N,1992-12-31,34,Full-time,40,Lab - RTP,N,82480,78120,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee + Spouse,20090,11050,9040,0,600,Y,11650
+E0326,Professional/Technical,Male,White,30,N,2014-12-31,12,Full-time,40,Lab - San Diego,N,246990,238670,0,N,N,Y,N,Y,N,Y,Y,Standard PPO,Family,28910,15901,13009,0,3400,Y,19301
+E0327,Hourly Operations,Male,White,35,N,2024-02-17,2.87,Full-time,40,Lab - San Diego,N,47500,45830,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0328,Administrative,Female,White,45,N,2021-08-14,5.38,Full-time,40,Cambridge HQ,N,79960,76670,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0329,Hourly Operations,Female,Hispanic or Latino,46,N,2025-04-17,1.71,Full-time,40,Lab - San Diego,N,53280,50870,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0330,Administrative,Female,White,43,N,2025-06-04,1.57,Full-time,37.5,Cambridge HQ,N,54540,51980,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0331,Administrative,Female,Two or More Races,22,N,2022-12-31,4,Full-time,37.5,Lab - San Diego,N,64110,61460,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0332,Professional/Technical,Female,Black or African American,40,N,2023-03-15,3.8,Full-time,40,Cambridge HQ,N,127520,123790,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0333,Administrative,Female,White,25,N,2025-10-15,1.21,Full-time,40,Cambridge HQ,N,71050,67500,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0334,Senior Management,Male,White,49,N,2011-04-30,15.67,Full-time,40,Lab - RTP,N,373800,353760,0,N,N,Y,N,Y,N,Y,Y,Executive PPO,Employee Only,13200,12540,660,0,1200,Y,13740
+E0335,Hourly Operations,Male,Hispanic or Latino,53,Y,2025-10-26,1.18,Full-time,40,Lab - San Diego,N,49620,48360,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0336,Professional/Technical,Female,White,33,N,2012-01-01,15,Full-time,40,Lab - RTP,N,126330,121810,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,2000,Y,8860
+E0337,Hourly Operations,Female,White,31,N,2024-12-31,2,Full-time,40,Lab - RTP,N,73580,70120,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0338,Hourly Operations,Male,White,18,N,2026-12-13,0.05,Full-time,40,Cambridge HQ,N,38070,36980,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0339,Professional/Technical,Female,White,22,N,2022-12-31,4,Full-time,40,Cambridge HQ,N,100640,95800,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,600,N,600
+E0340,Professional/Technical,Male,White,30,N,2014-12-31,12,Full-time,40,Cambridge HQ,N,106820,101380,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,0,Y,6860
+E0341,Professional/Technical,Male,White,18,N,2026-12-13,0.05,Full-time,40,Cambridge HQ,N,118450,113390,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0342,Executive,Male,White,59,N,2006-08-16,20.38,Full-time,37.5,Lab - San Diego,N,457650,433880,0,Y,N,Y,Y,Y,N,Y,Y,,,0,0,0,0,0,N,0
+E0343,Professional/Technical,Male,White,44,Y,2022-05-16,4.63,Full-time,40,Lab - RTP,N,139020,133450,0,N,N,N,N,Y,N,N,Y,Standard PPO,Employee + Child(ren),17640,9702,7938,0,0,Y,9702
+E0344,Administrative,Male,Black or African American,40,N,2019-10-11,7.22,Full-time,42,Lab - RTP,N,67450,65250,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0345,Hourly Operations,Male,Hispanic or Latino,60,N,2022-01-20,4.94,Part-time,26,Cambridge HQ,N,43270,41340,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0346,Hourly Operations,Male,Black or African American,19,N,2025-12-31,1,Full-time,40,Lab - RTP,N,39240,37170,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0347,Professional/Technical,Female,White,37,N,2024-07-24,2.44,Full-time,40,Lab - San Diego,N,150110,143850,0,N,N,N,N,Y,Y,N,Y,,,0,0,0,0,0,N,0
+E0348,Professional/Technical,Male,White,40,N,2016-12-09,10.06,Full-time,40,Lab - San Diego,N,143750,136900,0,N,N,N,N,Y,N,N,Y,Standard PPO,Family,28910,15901,13009,0,0,Y,15901
+E0349,Hourly Operations,Female,White,27,N,2025-05-05,1.66,Full-time,37.5,Lab - RTP,N,62230,60140,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0350,Supervisor,Male,White,48,N,2023-03-31,3.75,Full-time,40,Lab - San Diego,N,71150,69510,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,0,Y,6860
+E0351,Hourly Operations,Male,Black or African American,39,N,2023-08-31,3.33,Full-time,40,Lab - San Diego,N,47420,45060,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0352,Hourly Operations,Male,Asian,35,N,2025-11-29,1.09,Part-time,26,Lab - San Diego,N,34730,33010,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0353,Senior Management,Male,White,45,N,2023-09-03,3.33,Full-time,42,Lab - San Diego,N,239250,231900,0,N,N,Y,N,Y,N,Y,Y,,,0,0,0,0,0,N,0
+E0354,Senior Management,Male,White,36,N,2015-11-11,11.14,Full-time,37.5,Lab - RTP,N,183170,176800,0,N,N,Y,N,Y,N,Y,Y,Executive PPO,Employee Only,13200,12540,660,0,3400,Y,15940
+E0355,Supervisor,Female,Black or African American,42,N,2026-02-15,0.87,Full-time,37.5,Lab - San Diego,N,100880,95980,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0356,Hourly Operations,Female,Black or African American,49,Y,2023-06-05,3.57,Full-time,40,Lab - San Diego,N,28210,27610,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0357,Hourly Operations,Male,White,65,N,2023-11-28,3.09,Full-time,40,Lab - San Diego,N,45330,42980,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0358,Senior Management,Female,White,57,N,2020-07-10,6.48,Full-time,40,Cambridge HQ,N,245230,236650,0,N,N,Y,N,Y,N,Y,Y,,,0,0,0,0,3400,N,3400
+E0359,Hourly Operations,Female,White,47,Y,2026-05-29,0.59,Full-time,40,Cambridge HQ,N,40950,38810,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0360,Professional/Technical,Male,White,24,Y,2020-12-31,6,Full-time,42,Cambridge HQ,N,152670,148410,0,N,N,N,N,Y,Y,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,0,Y,6860
+E0361,Professional/Technical,Male,Hispanic or Latino,45,N,2000-01-01,27,Full-time,40,Lab - San Diego,N,147920,142640,0,N,N,N,N,Y,N,N,Y,Standard PPO,Employee + Spouse,20090,11050,9040,0,0,Y,11050
+E0362,Hourly Operations,Male,Asian,27,N,2018-11-11,8.14,Full-time,42,Lab - San Diego,N,54840,53200,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0363,Professional/Technical,Male,Black or African American,44,Y,2025-03-26,1.77,Full-time,40,Lab - San Diego,N,172290,166680,0,N,N,Y,N,Y,Y,Y,N,,,0,0,0,0,0,N,0
+E0364,Hourly Operations,Male,Black or African American,37,N,2020-12-18,6.03,Full-time,40,Lab - RTP,N,56200,54850,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0365,Professional/Technical,Male,White,48,N,2026-09-07,0.31,Full-time,42,Lab - RTP,N,134140,127160,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0366,Professional/Technical,Male,White,34,N,2022-01-31,4.91,Full-time,40,Lab - San Diego,N,117140,114520,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,600,N,600
+E0367,Professional/Technical,Male,Asian,41,Y,2021-11-14,5.13,Full-time,37.5,Lab - San Diego,N,149300,141940,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,1200,N,1200
+E0368,Hourly Operations,Male,Hispanic or Latino,33,N,2024-09-27,2.26,Full-time,42,Lab - RTP,N,54490,52650,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0369,Administrative,Female,White,40,N,2026-06-14,0.55,Full-time,40,Lab - RTP,N,50990,49570,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0370,Professional/Technical,Male,White,33,Y,2024-09-24,2.27,Full-time,37.5,Lab - San Diego,N,128090,122130,0,N,N,N,N,N,Y,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,0,Y,6860
+E0371,Hourly Operations,Male,Asian,26,N,2020-08-28,6.34,Full-time,37.5,Cambridge HQ,N,41270,39980,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0372,Hourly Operations,Male,Hispanic or Latino,36,N,2026-10-26,0.18,Part-time,18,Lab - RTP,N,18900,17910,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0373,Professional/Technical,Female,Asian,48,N,2026-02-23,0.85,Full-time,42,Cambridge HQ,N,108110,104290,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0374,Senior Management,Female,White,58,N,2020-07-02,6.5,Full-time,42,Cambridge HQ,N,232800,225950,0,N,N,Y,N,Y,N,Y,Y,Executive PPO,Employee + Spouse,27060,23001,4059,0,0,Y,23001
+E0375,Hourly Operations,Male,Black or African American,26,N,2026-07-05,0.49,Full-time,40,Cambridge HQ,N,33940,32500,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0376,Administrative,Male,Hispanic or Latino,52,N,2023-04-02,3.75,Full-time,40,Lab - San Diego,N,65770,64160,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0377,Senior Management,Female,White,59,N,2003-07-24,23.44,Full-time,40,Lab - RTP,N,253050,246800,0,N,N,Y,N,Y,N,Y,Y,Executive PPO,Family,38940,33099,5841,0,600,Y,33699
+E0378,Professional/Technical,Female,Asian,50,N,2025-10-28,1.17,Full-time,37.5,Lab - RTP,N,113610,107470,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0379,Professional/Technical,Male,White,28,N,2016-12-31,10,Full-time,40,Lab - RTP,N,107520,102270,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,0,Y,6860
+E0380,Professional/Technical,Female,White,36,N,2026-07-20,0.45,Full-time,42,Lab - RTP,N,112430,106290,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0381,Professional/Technical,Male,White,38,N,2006-12-31,20,Full-time,42,Lab - RTP,N,113660,109970,0,N,N,N,N,N,N,N,Y,Standard PPO,Family,28910,15901,13009,0,0,Y,15901
+E0382,Administrative,Female,Asian,40,N,2004-12-31,22,Full-time,37.5,Lab - RTP,N,71660,69450,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0383,Professional/Technical,Male,White,38,N,2021-06-30,5.5,Full-time,40,Cambridge HQ,N,135150,130430,0,N,N,N,N,N,N,N,Y,Standard PPO,Family,28910,15901,13009,0,600,Y,16501
+E0384,Administrative,Female,White,48,Y,2023-11-17,3.12,Full-time,40,Lab - San Diego,N,72870,69430,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0385,Professional/Technical,Male,Other (AIAN/NHPI),31,N,2026-02-23,0.85,Full-time,37.5,Cambridge HQ,N,158190,152020,0,N,N,N,N,Y,Y,N,N,,,0,0,0,0,0,N,0
+E0386,Senior Management,Male,White,53,N,2022-11-20,4.11,Full-time,37.5,Cambridge HQ,N,273330,267250,0,N,N,Y,N,Y,N,Y,Y,,,0,0,0,0,2000,N,2000
+E0387,Hourly Operations,Male,Hispanic or Latino,50,N,2026-03-01,0.84,Full-time,40,Cambridge HQ,N,43000,41880,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0388,Administrative,Male,Hispanic or Latino,27,N,2025-04-10,1.72,Full-time,40,Lab - RTP,N,76750,74070,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0389,Supervisor,Female,White,53,N,2024-02-07,2.9,Full-time,37.5,Cambridge HQ,N,70960,68580,0,N,N,N,N,N,Y,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,0,Y,6860
+E0390,Professional/Technical,Male,White,51,N,2024-10-27,2.18,Full-time,40,Lab - San Diego,N,97360,93920,0,N,N,N,N,N,Y,N,Y,Standard PPO,Family,28910,15901,13009,0,0,Y,15901
+E0391,Professional/Technical,Male,White,22,N,2026-02-21,0.86,Full-time,40,Lab - San Diego,N,189190,181820,0,N,N,Y,N,Y,Y,Y,N,,,0,0,0,0,0,N,0
+E0392,Supervisor,Female,Asian,47,N,2025-11-11,1.14,Full-time,40,Cambridge HQ,N,104190,100710,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0393,Professional/Technical,Female,White,43,N,2026-04-03,0.74,Full-time,40,Lab - RTP,N,192260,185040,0,N,N,Y,N,Y,Y,Y,N,,,0,0,0,0,0,N,0
+E0394,Professional/Technical,Female,White,60,N,2009-06-29,17.51,Full-time,40,Cambridge HQ,N,126910,124060,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0395,Administrative,Female,Hispanic or Latino,24,N,2021-05-09,5.65,Full-time,40,Cambridge HQ,N,51340,48440,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0396,Professional/Technical,Female,Other (AIAN/NHPI),37,Y,2026-07-20,0.45,Full-time,42,Cambridge HQ,N,158850,153490,0,N,N,N,N,Y,Y,N,N,,,0,0,0,0,0,N,0
+E0397,Hourly Operations,Female,White,25,N,2020-01-01,7,Full-time,37.5,Lab - San Diego,N,48570,46310,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0398,Senior Management,Male,White,56,N,2026-01-31,0.91,Full-time,42,Cambridge HQ,N,252910,242520,0,N,N,Y,N,Y,Y,Y,N,,,0,0,0,0,0,N,0
+E0399,Professional/Technical,Male,Black or African American,29,N,2016-01-01,11,Full-time,42,Lab - San Diego,N,106970,101970,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,0,Y,6860
+E0400,Hourly Operations,Male,Black or African American,62,N,2026-07-20,0.45,Full-time,37.5,Lab - RTP,N,34260,32360,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0401,Administrative,Female,White,47,N,2009-01-10,17.97,Full-time,42,Cambridge HQ,N,71120,67940,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0402,Professional/Technical,Male,White,44,N,2026-03-22,0.78,Full-time,40,Cambridge HQ,N,211530,200230,0,N,N,Y,N,Y,Y,Y,N,,,0,0,0,0,0,N,0
+E0403,Professional/Technical,Female,White,35,N,2026-05-06,0.65,Full-time,42,Lab - San Diego,N,130330,123340,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0404,Administrative,Male,White,62,Y,2019-06-09,7.56,Full-time,40,Lab - San Diego,N,63150,61390,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0405,Professional/Technical,Male,White,30,N,2020-06-20,6.53,Full-time,40,Lab - RTP,N,124400,118960,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,0,Y,6860
+E0406,Administrative,Female,White,42,N,2025-01-02,1.99,Full-time,40,Cambridge HQ,N,64740,62780,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0407,Hourly Operations,Male,Other (AIAN/NHPI),37,N,2023-12-09,3.06,Full-time,40,Lab - San Diego,N,43230,42010,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0408,Professional/Technical,Female,White,48,N,2013-07-09,13.48,Full-time,42,Lab - San Diego,N,151790,148590,0,N,N,N,N,Y,N,N,Y,Standard PPO,Employee + Spouse,20090,11050,9040,0,2750,Y,13800
+E0409,Administrative,Male,White,34,N,2010-12-31,16,Full-time,40,Cambridge HQ,N,55540,52930,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0410,Hourly Operations,Female,Black or African American,27,N,2026-12-02,0.08,Full-time,40,Lab - RTP,N,50910,48610,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0411,Supervisor,Female,White,34,N,2020-11-30,6.08,Full-time,42,Lab - RTP,N,78550,75750,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,0,Y,6860
+E0412,Senior Management,Female,White,45,N,2020-08-23,6.35,Full-time,40,Cambridge HQ,N,263660,254330,0,N,N,Y,N,Y,N,Y,Y,Executive PPO,Employee Only,13200,12540,660,0,3400,Y,15940
+E0413,Professional/Technical,Male,Hispanic or Latino,55,N,2022-10-30,4.17,Full-time,40,Lab - San Diego,N,134830,130170,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee + Spouse,20090,11050,9040,0,0,Y,11050
+E0414,Professional/Technical,Male,Asian,47,N,2026-12-13,0.05,Full-time,40,Lab - RTP,N,149040,146000,0,N,N,N,N,Y,Y,N,N,,,0,0,0,0,0,N,0
+E0415,Professional/Technical,Female,White,36,N,2025-03-02,1.83,Full-time,40,Lab - San Diego,N,111400,109020,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0416,Hourly Operations,Male,Hispanic or Latino,20,N,2026-03-21,0.78,Full-time,40,Lab - San Diego,N,43590,41260,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0417,Professional/Technical,Female,White,18,N,2026-12-13,0.05,Full-time,40,Lab - San Diego,N,97940,95120,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0418,Professional/Technical,Male,Hispanic or Latino,54,Y,2019-08-11,7.39,Full-time,37.5,Lab - San Diego,N,116860,112840,0,N,N,N,N,N,N,N,Y,Standard PPO,Family,28910,15901,13009,0,1200,Y,17101
+E0419,Professional/Technical,Female,White,36,N,2025-11-29,1.09,Full-time,40,Lab - San Diego,N,136370,129050,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0420,Professional/Technical,Female,Other (AIAN/NHPI),37,N,2018-10-11,8.22,Full-time,40,Lab - San Diego,N,140010,135090,0,N,N,N,N,Y,N,N,Y,Standard PPO,Family,28910,15901,13009,0,2000,Y,17901
+E0421,Supervisor,Female,White,53,N,2020-03-16,6.79,Full-time,42,Cambridge HQ,N,96890,91550,0,N,N,N,N,N,N,N,Y,Standard PPO,Family,28910,15901,13009,0,0,Y,15901
+E0422,Hourly Operations,Male,Hispanic or Latino,18,N,2026-12-13,0.05,Full-time,40,Lab - RTP,N,33410,32390,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0423,Hourly Operations,Male,Asian,36,Y,2026-11-05,0.15,Full-time,42,Lab - RTP,N,52640,50710,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0424,Professional/Technical,Male,Black or African American,47,N,2026-11-07,0.15,Full-time,40,Lab - San Diego,N,146490,143410,0,N,N,N,N,Y,Y,N,N,,,0,0,0,0,0,N,0
+E0425,Professional/Technical,Male,Hispanic or Latino,38,N,2021-02-13,5.88,Full-time,40,Lab - RTP,N,146310,139350,0,N,N,N,N,Y,N,N,Y,Standard PPO,Family,28910,15901,13009,0,0,Y,15901
+E0426,Professional/Technical,Female,White,42,Y,2011-08-12,15.39,Full-time,42,Lab - RTP,N,143240,140140,0,N,N,N,N,Y,N,N,Y,Standard PPO,Family,28910,15901,13009,0,2000,Y,17901
+E0427,Administrative,Male,White,43,N,2024-11-20,2.11,Full-time,40,Lab - RTP,N,53090,51960,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0428,Professional/Technical,Female,Black or African American,46,N,2020-02-17,6.87,Full-time,42,Lab - San Diego,N,102620,99210,0,N,N,N,N,N,N,N,Y,Standard PPO,Family,28910,15901,13009,0,0,Y,15901
+E0429,Senior Management,Male,Black or African American,44,N,2026-06-11,0.56,Full-time,40,Cambridge HQ,N,222240,217060,0,N,N,Y,N,Y,Y,Y,N,,,0,0,0,0,0,N,0
+E0430,Professional/Technical,Male,Hispanic or Latino,47,N,2021-04-13,5.72,Full-time,40,Lab - RTP,N,134950,128320,0,N,N,N,N,N,N,N,Y,Standard PPO,Family,28910,15901,13009,0,0,Y,15901
+E0431,Hourly Operations,Female,Hispanic or Latino,24,N,2023-05-31,3.59,Full-time,40,Cambridge HQ,N,35500,33610,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0432,Professional/Technical,Male,White,30,N,2025-08-11,1.39,Full-time,40,Lab - San Diego,N,131360,128550,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0433,Hourly Operations,Male,Black or African American,35,N,2014-04-04,12.74,Full-time,40,Lab - San Diego,N,48330,46040,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0434,Hourly Operations,Male,White,32,N,2026-04-29,0.67,Full-time,42,Cambridge HQ,N,39940,38720,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0435,Professional/Technical,Female,White,42,N,2024-10-08,2.23,Full-time,40,Cambridge HQ,N,95280,90710,0,N,N,N,N,N,Y,N,Y,Standard PPO,Family,28910,15901,13009,0,0,Y,15901
+E0436,Administrative,Female,Black or African American,42,N,2019-08-05,7.41,Full-time,40,Cambridge HQ,N,72870,71080,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0437,Hourly Operations,Male,Hispanic or Latino,35,N,2017-07-04,9.49,Seasonal,32,Lab - RTP,N,32500,30690,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0438,Senior Management,Male,White,55,N,2018-04-26,8.68,Full-time,37.5,Lab - RTP,N,239930,230910,0,N,N,Y,N,Y,N,Y,Y,Executive PPO,Family,38940,33099,5841,0,0,Y,33099
+E0439,Professional/Technical,Male,Asian,35,N,2013-05-15,13.63,Full-time,40,Lab - San Diego,N,107750,101910,0,N,N,N,N,N,N,N,Y,Standard PPO,Family,28910,15901,13009,0,0,Y,15901
+E0440,Supervisor,Female,Hispanic or Latino,52,N,2024-10-24,2.18,Full-time,40,Cambridge HQ,N,62320,59460,0,N,N,N,N,N,Y,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,0,Y,6860
+E0441,Professional/Technical,Male,White,30,N,2023-12-15,3.04,Full-time,40,Lab - RTP,N,157160,151600,0,N,N,N,N,Y,N,N,Y,Standard PPO,Family,28910,15901,13009,0,0,Y,15901
+E0442,Professional/Technical,Male,White,32,N,2012-12-31,14,Full-time,40,Lab - RTP,N,121830,115750,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,2750,Y,9610
+E0443,Supervisor,Male,Asian,43,N,2024-05-06,2.65,Full-time,37.5,Lab - RTP,N,115320,111020,0,N,N,N,N,N,Y,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,1200,Y,8060
+E0444,Professional/Technical,Male,White,46,Y,2022-08-22,4.36,Full-time,40,Cambridge HQ,N,162450,158950,0,N,N,N,N,Y,N,N,Y,Standard PPO,Employee + Child(ren),17640,9702,7938,0,0,Y,9702
+E0445,Hourly Operations,Male,White,20,N,2024-12-31,2,Full-time,42,Cambridge HQ,N,41150,40320,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0446,Professional/Technical,Male,White,38,N,2024-05-24,2.6,Full-time,37.5,Lab - RTP,N,129300,125220,0,N,N,N,N,N,Y,N,Y,Standard PPO,Employee + Child(ren),17640,9702,7938,0,0,Y,9702
+E0447,Hourly Operations,Male,Hispanic or Latino,37,N,2024-05-18,2.62,Full-time,40,Cambridge HQ,N,53670,51600,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0448,Administrative,Female,Black or African American,44,N,2021-05-20,5.62,Full-time,40,Lab - San Diego,N,68880,67140,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0449,Hourly Operations,Male,Black or African American,32,Y,2020-06-12,6.55,Full-time,40,Lab - RTP,N,61860,58620,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0450,Professional/Technical,Male,White,52,N,2011-07-04,15.49,Full-time,40,Lab - San Diego,N,134860,132150,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee + Spouse,20090,11050,9040,0,0,Y,11050
+E0451,Hourly Operations,Female,Hispanic or Latino,18,N,2026-12-13,0.05,Full-time,40,Cambridge HQ,N,37320,36000,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0452,Executive,Male,White,61,N,2019-09-04,7.32,Full-time,42,Lab - San Diego,N,437260,425680,0,Y,N,Y,Y,Y,N,Y,Y,Executive PPO,Family,38940,33099,5841,0,0,Y,33099
+E0453,Professional/Technical,Male,Asian,38,N,2025-05-22,1.61,Full-time,40,Cambridge HQ,N,184500,177370,0,N,N,Y,N,Y,Y,Y,N,,,0,0,0,0,0,N,0
+E0454,Professional/Technical,Male,Hispanic or Latino,30,N,2025-01-28,1.92,Full-time,40,Lab - San Diego,N,130690,126330,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0455,Professional/Technical,Female,White,44,N,2026-09-13,0.3,Full-time,40,Lab - RTP,N,94780,92840,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0456,Professional/Technical,Male,Asian,22,N,2022-12-31,4,Full-time,40,Lab - San Diego,N,157130,152960,0,N,N,N,N,Y,Y,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,0,Y,6860
+E0457,Supervisor,Male,Asian,48,N,2026-01-06,0.98,Full-time,37.5,Lab - RTP,N,94430,90650,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0458,Professional/Technical,Female,Hispanic or Latino,48,N,2014-10-26,12.18,Full-time,42,Cambridge HQ,N,161550,155240,0,N,N,N,N,Y,N,N,Y,Standard PPO,Family,28910,15901,13009,0,0,Y,15901
+E0459,Hourly Operations,Male,Black or African American,29,N,2025-07-15,1.46,Full-time,40,Lab - San Diego,N,43310,41060,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0460,Administrative,Male,White,36,Y,2022-10-11,4.22,Full-time,40,Cambridge HQ,N,69430,67810,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0461,Hourly Operations,Female,Hispanic or Latino,41,N,2023-07-29,3.43,Full-time,37.5,Lab - San Diego,N,39450,38040,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0462,Professional/Technical,Female,White,37,N,2026-10-05,0.24,Full-time,40,Lab - San Diego,N,119970,114150,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0463,Professional/Technical,Male,Hispanic or Latino,40,N,2023-01-31,3.92,Full-time,40,Lab - San Diego,N,129820,124410,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,1200,N,1200
+E0464,Administrative,Female,White,42,N,2014-12-13,12.05,Full-time,40,Lab - RTP,N,66330,63300,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0465,Hourly Operations,Male,Hispanic or Latino,40,N,2025-05-08,1.65,Part-time,29,Lab - San Diego,N,42890,41160,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0466,Professional/Technical,Male,White,57,N,2022-09-23,4.27,Full-time,40,Lab - RTP,N,130740,126200,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,0,Y,6860
+E0467,Senior Management,Female,White,41,N,2021-10-21,5.19,Full-time,40,Lab - San Diego,N,312550,301730,0,N,N,Y,N,Y,N,Y,Y,Executive PPO,Family,38940,33099,5841,0,0,Y,33099
+E0468,Hourly Operations,Female,White,18,N,2026-12-13,0.05,Full-time,40,Cambridge HQ,N,41330,39190,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0469,Professional/Technical,Male,White,52,N,2024-12-29,2,Full-time,40,Lab - San Diego,N,165840,159040,0,N,N,N,N,Y,Y,N,Y,,,0,0,0,0,0,N,0
+E0470,Professional/Technical,Male,White,37,N,2019-06-25,7.52,Full-time,40,Lab - RTP,N,119580,116600,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,2000,N,2000
+E0471,Professional/Technical,Male,White,35,N,2026-04-14,0.71,Full-time,40,Lab - RTP,N,126270,121540,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0472,Professional/Technical,Male,White,44,N,2024-12-19,2.03,Full-time,42,Lab - RTP,N,120290,117520,0,N,N,N,N,N,Y,N,Y,Standard PPO,Family,28910,15901,13009,0,0,Y,15901
+E0473,Professional/Technical,Male,Hispanic or Latino,61,N,2025-03-10,1.81,Full-time,40,Lab - San Diego,N,165790,157850,0,N,N,N,N,Y,Y,N,N,,,0,0,0,0,0,N,0
+E0474,Professional/Technical,Male,White,25,N,2020-01-01,7,Full-time,37.5,Cambridge HQ,N,123840,120950,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,0,Y,6860
+E0475,Professional/Technical,Female,Black or African American,38,N,2023-01-25,3.93,Full-time,40,Lab - RTP,N,126970,121960,0,N,N,N,N,N,N,N,Y,Standard PPO,Employee + Child(ren),17640,9702,7938,0,2000,Y,11702
+E0476,Supervisor,Female,Hispanic or Latino,42,N,2022-08-13,4.38,Full-time,40,Lab - RTP,N,76820,75100,0,N,N,N,N,N,N,N,Y,Standard PPO,Family,28910,15901,13009,0,0,Y,15901
+E0477,Hourly Operations,Male,Black or African American,35,N,2026-07-15,0.46,Full-time,40,Lab - San Diego,N,31810,30430,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0478,Administrative,Female,Hispanic or Latino,36,N,2008-12-31,18,Full-time,40,Cambridge HQ,N,74030,71280,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0479,Professional/Technical,Female,Asian,38,N,2018-05-19,8.62,Full-time,37.5,Cambridge HQ,N,161660,157450,0,N,N,N,N,Y,N,N,Y,Standard PPO,Employee Only,9800,6860,2940,0,0,Y,6860
+E0480,Executive,Male,White,48,N,2023-12-18,3.04,Full-time,40,Cambridge HQ,N,452880,443040,0,Y,N,Y,Y,Y,N,Y,Y,Executive PPO,Employee Only,13200,12540,660,0,3400,Y,15940
+E0481,Administrative,Female,White,29,Y,2025-12-11,1.05,Full-time,40,Lab - San Diego,N,59140,56180,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0482,Professional/Technical,Male,Hispanic or Latino,30,N,2021-03-13,5.8,Full-time,40,Lab - San Diego,N,189930,180240,0,N,N,Y,N,Y,N,Y,Y,Standard PPO,Employee + Child(ren),17640,9702,7938,0,0,Y,9702
+E0483,Professional/Technical,Male,Two or More Races,18,N,2026-12-13,0.05,Full-time,40,Lab - RTP,N,127030,120060,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0484,Professional/Technical,Male,Asian,34,N,2026-11-10,0.14,Full-time,40,Lab - RTP,N,134170,131360,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0485,Administrative,Female,Black or African American,56,N,2025-01-25,1.93,Full-time,40,Lab - RTP,N,56580,53410,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0486,Administrative,Female,Asian,55,N,2025-09-29,1.25,Full-time,40,Lab - San Diego,N,48240,46760,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0487,Hourly Operations,Male,Black or African American,41,N,2022-10-22,4.19,Full-time,40,Lab - San Diego,N,67270,63710,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0488,Hourly Operations,Female,White,30,N,2023-06-07,3.57,Full-time,40,Cambridge HQ,N,39010,37740,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0489,Professional/Technical,Female,Asian,47,N,2026-08-04,0.41,Full-time,42,Cambridge HQ,N,172270,168720,0,N,N,Y,N,Y,Y,Y,N,,,0,0,0,0,0,N,0
+E0490,Professional/Technical,Male,Two or More Races,42,N,2024-07-12,2.47,Full-time,40,Lab - RTP,N,129320,125200,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,600,N,600
+E0491,Hourly Operations,Male,Hispanic or Latino,18,N,2026-12-13,0.05,Full-time,40,Lab - San Diego,N,44610,42890,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0492,Hourly Operations,Male,White,32,N,2020-02-18,6.87,Full-time,37.5,Cambridge HQ,N,53610,52180,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0493,Professional/Technical,Male,Asian,49,N,2016-09-07,10.31,Full-time,37.5,Lab - San Diego,N,148100,140920,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,0,N,0
+E0494,Administrative,Female,Asian,59,Y,2025-02-18,1.86,Full-time,37.5,Cambridge HQ,N,89710,87730,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0495,Senior Management,Male,White,43,N,2004-12-18,22.03,Full-time,40,Lab - RTP,N,235550,228740,0,N,N,Y,N,Y,N,Y,Y,Executive PPO,Family,38940,33099,5841,0,3400,Y,36499
+E0496,Supervisor,Male,White,47,N,2025-03-31,1.75,Full-time,40,Cambridge HQ,N,124340,119350,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0497,Administrative,Female,White,42,N,2004-11-23,22.1,Full-time,42,Lab - San Diego,N,73550,70030,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0498,Professional/Technical,Female,White,57,N,2024-05-02,2.66,Full-time,40,Lab - RTP,N,141670,136670,0,N,N,N,N,Y,Y,N,Y,Standard PPO,Family,28910,15901,13009,0,0,Y,15901
+E0499,Hourly Operations,Female,White,38,N,2023-11-05,3.15,Full-time,42,Lab - San Diego,N,53900,51280,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0500,Hourly Operations,Male,Hispanic or Latino,41,N,2026-03-13,0.8,Full-time,37.5,Cambridge HQ,N,39400,37700,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0

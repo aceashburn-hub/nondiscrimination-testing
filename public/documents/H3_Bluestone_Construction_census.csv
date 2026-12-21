@@ -1,0 +1,501 @@
+Employee_ID,Job_Class,Gender,Race_Ethnicity,Age,Disability_Self_ID,Hire_Date,Years_of_Service,Employment_Status,Hours_Per_Week,Location,Union_CBA,Compensation_2026,Compensation_2025,Ownership_Pct,Officer,Family_of_5pct_Owner,HCE,Key_Employee,HCI_105h,Excludable_105h,HCE_125,Eligible,Plan_Option,Coverage_Tier,Total_Premium_$,Employer_Premium_$,Employee_Premium_$,Employer_HSA_$,FSA_Election_$,Enrolled,Cafeteria_NonTaxable_$
+E0001,Hourly Operations,Male,White,55,N,2020-10-23,6.19,Full-time,42,Field Ops - Mountain,Y,33680,31910,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0002,Professional/Technical,Male,Asian,29,N,2023-05-15,3.63,Full-time,40,Denver HQ,N,142540,136090,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,0,N,0
+E0003,Hourly Operations,Male,Hispanic or Latino,28,N,2026-09-01,0.33,Full-time,42,Denver HQ,N,38400,36930,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0004,Hourly Operations,Male,Black or African American,45,N,2026-10-11,0.22,Full-time,40,Field Ops - Plains,Y,55060,52040,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0005,Hourly Operations,Male,Hispanic or Latino,41,N,2023-07-09,3.48,Full-time,42,Field Ops - Plains,Y,39810,38960,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0006,Administrative,Male,White,33,N,2026-12-13,0.05,Full-time,37.5,Field Ops - Plains,N,51240,50090,0,N,Y,Y,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0007,Supervisor,Female,White,42,N,2020-02-24,6.85,Full-time,40,Denver HQ,N,115720,109520,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,2750,Y,10400
+E0008,Supervisor,Male,White,35,N,2023-01-20,3.95,Full-time,42,Field Ops - Mountain,N,114750,109080,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0009,Senior Management,Male,White,50,N,2019-10-14,7.21,Full-time,40,Field Ops - Mountain,N,167770,163800,1.5,Y,N,Y,Y,Y,N,Y,Y,HDHP/HSA,Employee + Spouse,16810,10086,6724,3000,0,Y,13086
+E0010,Professional/Technical,Female,White,55,Y,2021-02-10,5.89,Full-time,40,Denver HQ,N,134220,128960,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Employee + Child(ren),14760,8856,5904,3000,0,Y,11856
+E0011,Professional/Technical,Female,White,46,N,2013-03-29,13.76,Full-time,42,Field Ops - Plains,N,101160,96350,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0012,Hourly Operations,Female,Black or African American,35,N,2023-05-22,3.61,Part-time,28,Field Ops - Plains,Y,31180,29680,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0013,Hourly Operations,Female,Asian,29,N,2025-08-22,1.36,Full-time,40,Denver HQ,N,33550,32240,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0014,Supervisor,Male,Black or African American,38,N,2019-12-18,7.04,Full-time,40,Field Ops - Plains,N,72920,69920,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0015,Executive,Female,White,49,N,2007-12-06,19.07,Full-time,40,Field Ops - Mountain,N,353860,338580,22,Y,N,Y,Y,Y,N,Y,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0016,Hourly Operations,Male,Black or African American,46,N,2025-02-08,1.89,Full-time,40,Field Ops - Mountain,Y,47610,45620,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0017,Supervisor,Female,White,47,N,2026-12-01,0.08,Full-time,40,Field Ops - Plains,N,78170,75830,0,N,N,N,N,Y,Y,N,N,,,0,0,0,0,0,N,0
+E0018,Hourly Operations,Male,White,45,N,2025-11-25,1.1,Part-time,15,Field Ops - Mountain,N,17620,17040,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0019,Professional/Technical,Female,White,42,N,2012-06-23,14.52,Full-time,42,Field Ops - Plains,N,148140,141340,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,2750,Y,20264
+E0020,Supervisor,Female,Asian,52,N,2024-09-02,2.33,Full-time,40,Field Ops - Plains,N,56530,53450,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0021,Hourly Operations,Male,White,43,Y,2020-04-02,6.75,Full-time,40,Field Ops - Mountain,N,35780,34990,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,24190,14514,9676,1500,0,Y,16014
+E0022,Hourly Operations,Male,White,39,N,2026-11-03,0.16,Part-time,24,Denver HQ,N,28560,27340,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0023,Hourly Operations,Male,White,27,N,2017-12-31,9,Full-time,42,Field Ops - Mountain,Y,36290,35510,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0024,Hourly Operations,Male,White,18,N,2026-12-13,0.05,Full-time,40,Field Ops - Plains,N,41470,40250,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0025,Administrative,Female,White,56,N,2024-08-21,2.36,Full-time,40,Field Ops - Mountain,N,82970,79190,0,N,N,N,N,Y,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0026,Hourly Operations,Male,Black or African American,48,N,2026-11-13,0.13,Full-time,42,Field Ops - Plains,Y,41460,39750,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0027,Administrative,Male,White,44,N,2024-02-20,2.86,Full-time,40,Denver HQ,N,80790,77050,0,N,N,N,N,Y,Y,N,Y,,,0,0,0,0,0,N,0
+E0028,Hourly Operations,Male,Black or African American,43,N,2018-10-31,8.17,Full-time,37.5,Field Ops - Plains,Y,29020,27920,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0029,Hourly Operations,Male,White,41,N,2026-06-15,0.54,Full-time,37.5,Field Ops - Plains,N,56040,54780,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0030,Hourly Operations,Male,White,60,Y,2023-12-31,3,Full-time,40,Denver HQ,N,25350,24360,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee + Spouse,16810,10086,6724,1500,0,Y,11586
+E0031,Hourly Operations,Male,White,36,N,2025-08-11,1.39,Full-time,37.5,Denver HQ,N,45020,43500,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0032,Hourly Operations,Female,White,44,N,2024-03-18,2.79,Full-time,42,Field Ops - Plains,N,41790,40040,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,2750,N,2750
+E0033,Hourly Operations,Male,White,19,N,2025-12-31,1,Full-time,40,Field Ops - Plains,N,41550,40460,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0034,Hourly Operations,Male,White,36,N,2023-12-27,3.01,Part-time,20,Field Ops - Plains,N,15380,14510,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0035,Senior Management,Female,White,50,N,2016-05-05,10.66,Full-time,40,Field Ops - Mountain,N,230550,218440,1.5,Y,N,Y,Y,Y,N,Y,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0036,Hourly Operations,Male,Black or African American,62,N,2021-10-07,5.23,Full-time,40,Field Ops - Mountain,N,37050,35990,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0037,Hourly Operations,Male,Hispanic or Latino,18,N,2026-12-13,0.05,Full-time,37.5,Field Ops - Plains,N,33300,32390,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0038,Hourly Operations,Male,White,21,N,2026-07-11,0.47,Full-time,40,Field Ops - Mountain,N,37410,36470,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0039,Hourly Operations,Male,Hispanic or Latino,51,Y,2019-04-09,7.73,Full-time,40,Field Ops - Plains,N,33400,32430,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,24190,14514,9676,1500,0,Y,16014
+E0040,Professional/Technical,Male,White,50,N,2020-11-19,6.11,Full-time,40,Field Ops - Mountain,N,195370,190730,0,N,N,Y,N,Y,N,Y,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0041,Hourly Operations,Male,Black or African American,41,N,2026-03-27,0.76,Full-time,40,Denver HQ,Y,38890,38100,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0042,Hourly Operations,Male,White,18,N,2026-12-13,0.05,Full-time,40,Denver HQ,N,34110,33340,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0043,Supervisor,Male,White,48,N,2022-03-13,4.8,Full-time,42,Field Ops - Plains,N,79490,76340,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,0,N,0
+E0044,Hourly Operations,Male,White,24,N,2024-09-08,2.31,Full-time,40,Denver HQ,N,38140,37310,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0045,Hourly Operations,Male,Two or More Races,20,N,2024-12-31,2,Full-time,37.5,Field Ops - Mountain,Y,40670,39610,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0046,Supervisor,Male,White,36,N,2009-11-07,17.15,Full-time,37.5,Denver HQ,N,73870,71910,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,1200,N,1200
+E0047,Executive,Male,White,61,N,2026-02-09,0.89,Full-time,42,Denver HQ,N,378810,359060,12,Y,N,Y,Y,Y,Y,Y,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0048,Hourly Operations,Male,Hispanic or Latino,45,N,2026-09-18,0.28,Full-time,37.5,Denver HQ,Y,34270,32900,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0049,Professional/Technical,Male,Black or African American,46,N,2018-08-15,8.38,Full-time,42,Field Ops - Mountain,N,127920,123030,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0050,Administrative,Female,White,32,N,2019-10-08,7.23,Full-time,40,Denver HQ,N,50440,49010,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0051,Hourly Operations,Male,Black or African American,18,N,2026-12-13,0.05,Full-time,37.5,Denver HQ,Y,40190,38110,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0052,Hourly Operations,Male,Hispanic or Latino,35,N,2025-11-11,1.14,Full-time,40,Denver HQ,N,41280,40260,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,600,N,600
+E0053,Hourly Operations,Male,White,40,N,2024-12-31,2,Part-time,25,Denver HQ,N,25680,25020,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0054,Administrative,Female,Black or African American,52,N,2026-09-02,0.33,Full-time,37.5,Field Ops - Plains,N,43710,41550,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,1200,Y,8850
+E0055,Hourly Operations,Male,Black or African American,47,N,2022-03-25,4.77,Full-time,37.5,Field Ops - Plains,N,39570,37380,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,24190,14514,9676,1500,1200,Y,17214
+E0056,Administrative,Female,White,35,N,2013-11-27,13.09,Full-time,42,Field Ops - Mountain,N,63310,60910,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0057,Hourly Operations,Male,White,29,N,2023-10-23,3.19,Full-time,40,Field Ops - Mountain,N,34040,32280,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,600,N,600
+E0058,Administrative,Male,White,70,N,2021-07-13,5.47,Full-time,40,Field Ops - Plains,N,38360,37190,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee + Child(ren),14760,8856,5904,3000,0,Y,11856
+E0059,Hourly Operations,Male,White,50,N,2025-11-03,1.16,Full-time,37.5,Denver HQ,N,31480,30340,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Family,24190,14514,9676,1500,0,Y,16014
+E0060,Hourly Operations,Male,Hispanic or Latino,18,N,2026-12-13,0.05,Full-time,40,Denver HQ,N,32570,31810,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0061,Hourly Operations,Male,Hispanic or Latino,64,N,2026-12-06,0.07,Full-time,40,Field Ops - Plains,N,46950,44800,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0062,Professional/Technical,Male,White,43,N,2022-04-08,4.73,Full-time,37.5,Denver HQ,N,104290,99430,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,0,N,0
+E0063,Administrative,Male,White,35,N,2023-06-24,3.52,Full-time,42,Denver HQ,N,44680,43180,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,600,Y,8250
+E0064,Hourly Operations,Male,Asian,38,N,2020-10-26,6.18,Part-time,27,Field Ops - Mountain,N,25380,23980,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0065,Hourly Operations,Male,Two or More Races,31,N,2026-05-19,0.62,Full-time,40,Field Ops - Mountain,N,36870,34940,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0066,Hourly Operations,Male,Hispanic or Latino,18,N,2026-12-13,0.05,Full-time,40,Field Ops - Mountain,N,43820,41940,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0067,Hourly Operations,Male,Hispanic or Latino,21,N,2024-01-01,3,Full-time,40,Field Ops - Plains,Y,44350,43370,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0068,Hourly Operations,Male,Black or African American,36,N,2019-07-24,7.44,Full-time,37.5,Field Ops - Plains,N,32520,31330,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,24190,14514,9676,1500,0,Y,16014
+E0069,Hourly Operations,Male,Hispanic or Latino,22,N,2024-12-05,2.07,Full-time,40,Denver HQ,N,40900,39300,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0070,Hourly Operations,Female,White,27,N,2024-07-14,2.46,Part-time,15,Denver HQ,Y,14060,13560,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0071,Administrative,Female,White,52,N,2025-11-07,1.15,Full-time,42,Field Ops - Plains,N,39900,37990,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0072,Hourly Operations,Female,White,18,N,2026-12-13,0.05,Full-time,37.5,Denver HQ,N,39170,38070,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0073,Hourly Operations,Male,Hispanic or Latino,22,N,2022-12-31,4,Full-time,40,Field Ops - Plains,N,45050,42590,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0074,Supervisor,Female,White,34,N,2010-12-31,16,Full-time,40,Field Ops - Mountain,N,72780,70550,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0075,Hourly Operations,Male,White,34,N,2025-10-08,1.23,Full-time,37.5,Field Ops - Mountain,N,38200,36350,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Family,24190,14514,9676,1500,0,Y,16014
+E0076,Hourly Operations,Male,Black or African American,18,N,2026-12-13,0.05,Full-time,40,Field Ops - Plains,N,34990,33580,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0077,Hourly Operations,Male,Black or African American,33,N,2025-03-28,1.76,Full-time,40,Field Ops - Mountain,Y,46150,44790,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0078,Professional/Technical,Male,White,38,N,2014-03-09,12.81,Full-time,40,Field Ops - Mountain,N,108190,105040,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0079,Hourly Operations,Male,Hispanic or Latino,51,N,2023-12-02,3.08,Full-time,40,Field Ops - Mountain,N,30680,29090,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,24190,14514,9676,1500,0,Y,16014
+E0080,Senior Management,Female,White,50,N,2017-12-03,9.08,Full-time,40,Denver HQ,N,217310,209200,0,Y,N,Y,N,Y,N,Y,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0081,Hourly Operations,Male,Hispanic or Latino,18,N,2026-12-13,0.05,Full-time,40,Denver HQ,N,43190,42050,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0082,Professional/Technical,Male,Asian,35,N,2021-08-12,5.39,Full-time,40,Field Ops - Mountain,N,167610,160680,0,N,N,Y,N,Y,N,Y,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0083,Hourly Operations,Female,Hispanic or Latino,22,N,2022-12-31,4,Full-time,40,Denver HQ,N,38330,36980,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0084,Supervisor,Female,White,47,N,2023-12-12,3.05,Full-time,40,Field Ops - Mountain,N,80130,78430,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,0,N,0
+E0085,Professional/Technical,Male,White,28,N,2018-01-20,8.94,Full-time,40,Field Ops - Plains,N,100370,95480,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,0,N,0
+E0086,Hourly Operations,Male,Two or More Races,32,N,2026-09-18,0.28,Full-time,40,Field Ops - Plains,N,34250,32720,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0087,Hourly Operations,Male,White,49,N,2023-05-10,3.64,Full-time,42,Denver HQ,N,37930,36130,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,24190,14514,9676,1500,0,Y,16014
+E0088,Executive,Male,Asian,49,N,2020-11-01,6.16,Full-time,42,Field Ops - Mountain,N,428470,415660,6.5,Y,N,Y,Y,Y,N,Y,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0089,Hourly Operations,Male,Hispanic or Latino,26,N,2024-12-16,2.04,Full-time,40,Denver HQ,N,38360,36670,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0090,Hourly Operations,Male,Black or African American,32,N,2024-04-18,2.7,Full-time,42,Denver HQ,N,40330,38390,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0091,Supervisor,Male,White,39,N,2026-08-28,0.34,Full-time,40,Field Ops - Mountain,N,76860,74420,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0092,Hourly Operations,Male,Black or African American,46,N,2025-07-20,1.45,Full-time,37.5,Denver HQ,N,52440,51040,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0093,Professional/Technical,Female,Black or African American,42,N,2023-05-09,3.65,Full-time,37.5,Field Ops - Mountain,N,102460,100330,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0094,Hourly Operations,Male,Asian,27,N,2024-05-10,2.64,Part-time,29,Denver HQ,N,32080,30990,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0095,Supervisor,Male,Asian,56,N,2020-08-20,6.36,Full-time,40,Denver HQ,N,83860,80510,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0096,Hourly Operations,Male,Black or African American,25,N,2026-04-11,0.72,Full-time,40,Field Ops - Plains,N,27070,25860,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0097,Hourly Operations,Male,Hispanic or Latino,41,N,2026-08-29,0.34,Full-time,40,Denver HQ,N,35560,33810,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Family,24190,14514,9676,1500,0,Y,16014
+E0098,Hourly Operations,Male,Black or African American,27,N,2026-12-11,0.05,Full-time,42,Denver HQ,Y,45490,43410,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0099,Supervisor,Female,White,32,N,2017-01-08,9.98,Full-time,42,Denver HQ,N,64540,61760,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,2750,Y,10400
+E0100,Hourly Operations,Female,Asian,39,N,2025-12-01,1.08,Full-time,40,Field Ops - Plains,N,30550,28970,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0101,Senior Management,Female,Asian,45,N,2012-01-16,14.96,Full-time,40,Field Ops - Mountain,N,171270,165530,0,Y,N,Y,N,Y,N,Y,Y,HDHP/HSA,Family,24190,14514,9676,3000,3400,Y,20914
+E0102,Supervisor,Female,White,41,Y,2026-02-23,0.85,Full-time,37.5,Field Ops - Mountain,N,94240,90870,0,N,N,N,N,Y,Y,N,Y,,,0,0,0,0,2000,N,2000
+E0103,Hourly Operations,Male,White,41,N,2023-11-16,3.12,Part-time,15,Field Ops - Plains,N,15820,14990,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0104,Hourly Operations,Male,Black or African American,27,N,2025-02-14,1.88,Full-time,37.5,Field Ops - Plains,Y,50580,49510,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0105,Hourly Operations,Male,Hispanic or Latino,40,N,2022-12-18,4.04,Full-time,40,Field Ops - Mountain,N,37310,35280,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,24190,14514,9676,1500,0,Y,16014
+E0106,Professional/Technical,Male,Hispanic or Latino,46,N,2023-02-07,3.9,Full-time,42,Field Ops - Mountain,N,113250,109390,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Employee + Spouse,16810,10086,6724,3000,0,Y,13086
+E0107,Supervisor,Male,Asian,28,N,2016-12-31,10,Full-time,37.5,Field Ops - Plains,N,94060,91170,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,0,N,0
+E0108,Hourly Operations,Male,White,29,N,2025-06-24,1.52,Part-time,21,Field Ops - Mountain,N,16640,15910,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0109,Hourly Operations,Male,White,47,N,2026-06-20,0.53,Full-time,40,Denver HQ,N,37540,35890,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0110,Hourly Operations,Male,Two or More Races,38,N,2026-07-24,0.44,Full-time,40,Denver HQ,Y,41610,40050,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0111,Professional/Technical,Male,White,35,N,2026-06-24,0.52,Full-time,40,Field Ops - Plains,N,84890,81640,0,N,N,N,N,Y,Y,N,Y,HDHP/HSA,Employee + Child(ren),14760,8856,5904,3000,1200,Y,13056
+E0112,Hourly Operations,Male,White,18,N,2026-12-13,0.05,Full-time,42,Field Ops - Plains,N,31870,30430,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0113,Administrative,Female,Black or African American,35,N,2026-09-07,0.31,Full-time,40,Denver HQ,N,52950,50160,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0114,Hourly Operations,Female,Hispanic or Latino,38,N,2024-10-17,2.2,Full-time,42,Field Ops - Mountain,Y,34770,33550,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0115,Supervisor,Male,Hispanic or Latino,39,N,2023-05-27,3.6,Full-time,42,Denver HQ,N,60450,58800,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee + Child(ren),14760,8856,5904,3000,0,Y,11856
+E0116,Hourly Operations,Female,Black or African American,37,Y,2018-10-05,8.24,Full-time,37.5,Field Ops - Mountain,N,51770,50700,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0117,Supervisor,Female,Hispanic or Latino,48,N,2015-09-24,11.27,Full-time,37.5,Field Ops - Plains,N,61770,60300,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0118,Hourly Operations,Female,Hispanic or Latino,47,N,2025-12-28,1.01,Full-time,40,Field Ops - Plains,Y,47660,45870,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0119,Hourly Operations,Male,Hispanic or Latino,44,N,2025-01-31,1.91,Full-time,37.5,Field Ops - Plains,Y,46430,43850,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0120,Hourly Operations,Male,Hispanic or Latino,31,N,2021-03-26,5.77,Full-time,40,Field Ops - Mountain,N,40630,38670,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,24190,14514,9676,1500,0,Y,16014
+E0121,Hourly Operations,Male,White,32,N,2014-02-03,12.91,Full-time,37.5,Denver HQ,N,44790,42640,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0122,Professional/Technical,Male,White,34,N,2025-10-17,1.2,Full-time,40,Denver HQ,N,105090,100580,0,N,N,N,N,Y,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0123,Hourly Operations,Male,White,30,N,2022-03-20,4.78,Full-time,40,Field Ops - Mountain,N,32140,31460,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0124,Administrative,Female,White,44,N,2023-11-10,3.14,Full-time,37.5,Field Ops - Plains,N,55670,52650,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0125,Hourly Operations,Male,White,35,N,2019-02-17,7.87,Full-time,40,Denver HQ,Y,33330,32550,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0126,Hourly Operations,Male,Black or African American,18,N,2026-12-13,0.05,Full-time,40,Field Ops - Plains,N,37990,37000,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0127,Hourly Operations,Male,Hispanic or Latino,58,N,2022-08-25,4.35,Full-time,40,Denver HQ,N,35390,33800,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee + Spouse,16810,10086,6724,1500,0,Y,11586
+E0128,Professional/Technical,Female,White,54,N,2019-11-12,7.13,Full-time,40,Denver HQ,N,106400,101380,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,2750,Y,10400
+E0129,Hourly Operations,Female,Black or African American,43,N,2026-08-28,0.34,Full-time,40,Denver HQ,N,37220,36310,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee + Child(ren),14760,8856,5904,1500,0,Y,10356
+E0130,Hourly Operations,Male,White,26,N,2018-12-31,8,Part-time,28,Field Ops - Plains,N,31950,30770,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0131,Hourly Operations,Male,Hispanic or Latino,36,N,2018-08-11,8.39,Full-time,42,Field Ops - Plains,N,29960,28460,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0132,Professional/Technical,Male,White,49,N,2020-09-23,6.27,Full-time,40,Field Ops - Plains,N,108190,102770,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0133,Hourly Operations,Male,White,18,Y,2026-12-13,0.05,Full-time,40,Field Ops - Mountain,N,36410,35690,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0134,Supervisor,Female,Two or More Races,54,Y,2019-06-22,7.53,Full-time,40,Field Ops - Plains,N,84370,80580,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0135,Administrative,Female,White,59,N,2022-06-02,4.58,Full-time,37.5,Denver HQ,N,53410,51270,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0136,Hourly Operations,Male,Asian,47,N,2020-05-10,6.64,Full-time,42,Field Ops - Mountain,N,38720,37920,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0137,Hourly Operations,Male,Hispanic or Latino,41,N,2025-10-30,1.17,Full-time,42,Denver HQ,N,28140,26880,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Family,24190,14514,9676,1500,600,Y,16614
+E0138,Senior Management,Male,White,52,N,2016-10-04,10.24,Full-time,40,Field Ops - Plains,N,185440,180020,0,Y,N,Y,N,Y,N,Y,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0139,Supervisor,Male,Hispanic or Latino,23,N,2021-12-31,5,Full-time,40,Denver HQ,N,87870,84900,0,N,N,N,N,Y,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0140,Hourly Operations,Female,Hispanic or Latino,47,N,2026-11-17,0.12,Seasonal,35,Field Ops - Mountain,Y,25470,24890,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0141,Hourly Operations,Male,White,31,Y,2013-12-31,13,Full-time,40,Field Ops - Plains,Y,34880,34150,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0142,Supervisor,Female,White,56,N,2022-07-01,4.5,Full-time,40,Field Ops - Mountain,N,66700,63140,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,600,Y,8250
+E0143,Hourly Operations,Male,Hispanic or Latino,24,N,2025-02-22,1.85,Full-time,40,Field Ops - Plains,Y,37830,36990,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0144,Hourly Operations,Male,Two or More Races,39,N,2026-12-05,0.07,Full-time,40,Field Ops - Plains,N,42230,40280,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0145,Hourly Operations,Female,White,33,Y,2018-10-10,8.22,Full-time,40,Field Ops - Mountain,N,37620,36570,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0146,Administrative,Female,Black or African American,42,N,2023-11-03,3.16,Full-time,42,Denver HQ,N,61430,58660,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0147,Hourly Operations,Female,Hispanic or Latino,42,N,2025-07-30,1.42,Full-time,42,Field Ops - Plains,Y,32170,31030,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0148,Hourly Operations,Male,White,42,N,2024-01-25,2.93,Full-time,42,Field Ops - Mountain,Y,35310,34010,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0149,Professional/Technical,Male,White,54,N,2023-12-23,3.02,Full-time,42,Denver HQ,N,114130,110420,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0150,Hourly Operations,Male,White,38,Y,2023-11-23,3.1,Full-time,40,Denver HQ,Y,32360,30590,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0151,Professional/Technical,Male,White,38,N,2018-05-07,8.65,Full-time,40,Field Ops - Mountain,N,109990,105940,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,0,N,0
+E0152,Hourly Operations,Male,White,31,N,2025-01-28,1.92,Full-time,40,Field Ops - Plains,N,42520,40690,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee + Spouse,16810,10086,6724,1500,0,Y,11586
+E0153,Supervisor,Male,White,54,N,2026-01-02,0.99,Full-time,40,Field Ops - Mountain,N,69180,66620,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0154,Hourly Operations,Male,White,34,N,2026-09-17,0.29,Full-time,40,Field Ops - Mountain,Y,50230,49060,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0155,Supervisor,Male,White,56,N,2021-03-28,5.76,Full-time,42,Field Ops - Mountain,N,87020,83980,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Employee + Child(ren),14760,8856,5904,3000,0,Y,11856
+E0156,Hourly Operations,Male,Hispanic or Latino,33,N,2024-02-15,2.87,Part-time,21,Field Ops - Plains,N,16290,15570,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0157,Administrative,Male,Black or African American,55,N,2010-12-29,16.01,Full-time,40,Denver HQ,N,56670,55070,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee + Spouse,16810,10086,6724,3000,0,Y,13086
+E0158,Hourly Operations,Male,Black or African American,47,N,2026-04-26,0.68,Full-time,37.5,Field Ops - Plains,Y,54420,52030,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0159,Hourly Operations,Female,White,43,N,2026-12-13,0.05,Full-time,37.5,Denver HQ,N,35860,34130,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0160,Hourly Operations,Male,White,58,N,2026-02-14,0.88,Full-time,42,Field Ops - Mountain,Y,36020,34150,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0161,Administrative,Female,Black or African American,39,N,2023-03-01,3.84,Full-time,42,Denver HQ,N,56610,55210,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,2750,N,2750
+E0162,Hourly Operations,Female,Hispanic or Latino,45,N,2023-04-08,3.73,Full-time,42,Denver HQ,N,42590,40730,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,24190,14514,9676,1500,0,Y,16014
+E0163,Hourly Operations,Female,Black or African American,36,N,2023-09-08,3.31,Full-time,40,Field Ops - Mountain,Y,37860,36510,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0164,Hourly Operations,Male,White,23,N,2021-12-31,5,Full-time,37.5,Denver HQ,N,36440,34400,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0165,Professional/Technical,Male,White,43,N,2022-04-23,4.69,Full-time,40,Field Ops - Mountain,N,86100,82430,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0166,Hourly Operations,Female,Hispanic or Latino,28,N,2024-12-08,2.06,Full-time,42,Field Ops - Plains,N,35280,33870,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Family,24190,14514,9676,1500,0,Y,16014
+E0167,Hourly Operations,Male,Black or African American,51,N,2026-08-11,0.39,Full-time,42,Denver HQ,Y,36420,34490,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0168,Supervisor,Female,White,44,N,2000-12-31,26,Full-time,37.5,Field Ops - Plains,N,94510,91590,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Employee + Spouse,16810,10086,6724,3000,0,Y,13086
+E0169,Supervisor,Female,Hispanic or Latino,44,N,2026-02-21,0.86,Full-time,40,Field Ops - Mountain,N,91650,88170,0,N,N,N,N,Y,Y,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0170,Hourly Operations,Male,Black or African American,45,N,2024-02-12,2.88,Full-time,40,Field Ops - Plains,N,34330,33130,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0171,Hourly Operations,Male,Black or African American,24,N,2025-08-20,1.36,Full-time,40,Denver HQ,N,35980,34030,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0172,Hourly Operations,Male,Black or African American,36,N,2020-10-03,6.24,Full-time,42,Denver HQ,N,37720,36390,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0173,Professional/Technical,Male,White,43,N,2008-09-19,18.28,Full-time,40,Field Ops - Plains,N,90220,86780,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0174,Professional/Technical,Female,White,44,N,2025-02-06,1.9,Full-time,40,Field Ops - Plains,N,100710,96640,0,N,N,N,N,Y,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,2000,Y,9650
+E0175,Hourly Operations,Male,Black or African American,34,N,2025-12-26,1.01,Full-time,40,Field Ops - Mountain,N,39730,37670,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee + Spouse,16810,10086,6724,1500,0,Y,11586
+E0176,Hourly Operations,Male,Asian,46,N,2025-11-04,1.16,Full-time,42,Denver HQ,N,46310,44360,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee + Spouse,16810,10086,6724,1500,0,Y,11586
+E0177,Hourly Operations,Male,White,30,N,2020-08-23,6.35,Full-time,42,Field Ops - Mountain,N,33590,31720,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0178,Professional/Technical,Female,White,43,Y,2022-01-11,4.97,Full-time,40,Field Ops - Mountain,N,124460,119280,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0179,Hourly Operations,Male,Hispanic or Latino,60,N,2024-11-02,2.16,Full-time,40,Field Ops - Plains,N,40030,38340,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0180,Professional/Technical,Male,Asian,52,N,2026-09-03,0.33,Full-time,40,Denver HQ,N,129280,124860,0,N,N,N,N,Y,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0181,Administrative,Male,Asian,28,N,2017-03-27,9.76,Full-time,42,Denver HQ,N,57180,54240,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,2000,Y,19514
+E0182,Supervisor,Female,White,35,N,2011-09-22,15.27,Full-time,40,Denver HQ,N,68420,66700,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0183,Senior Management,Male,White,55,N,2010-07-30,16.42,Full-time,40,Field Ops - Mountain,N,283900,277430,0,N,N,Y,N,Y,N,Y,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,2750,Y,10400
+E0184,Supervisor,Male,Black or African American,42,N,2022-10-28,4.18,Full-time,42,Denver HQ,N,100050,94480,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,600,Y,18114
+E0185,Administrative,Female,White,55,N,2020-10-01,6.25,Full-time,40,Field Ops - Mountain,N,43210,41390,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0186,Supervisor,Female,White,45,N,2025-05-27,1.6,Full-time,42,Field Ops - Mountain,N,100570,98100,0,N,N,N,N,Y,Y,N,Y,,,0,0,0,0,0,N,0
+E0187,Administrative,Female,White,29,N,2022-07-10,4.48,Full-time,40,Denver HQ,N,63100,59710,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee + Spouse,16810,10086,6724,3000,0,Y,13086
+E0188,Hourly Operations,Male,Hispanic or Latino,23,N,2024-10-17,2.2,Full-time,40,Field Ops - Mountain,Y,40870,39030,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0189,Supervisor,Male,Black or African American,37,N,2008-01-01,19,Full-time,42,Field Ops - Mountain,N,83080,80000,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0190,Administrative,Female,White,27,N,2026-11-18,0.12,Full-time,40,Field Ops - Plains,N,41300,39780,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0191,Hourly Operations,Male,White,33,N,2022-03-09,4.81,Full-time,40,Denver HQ,N,36350,34430,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0192,Professional/Technical,Male,Black or African American,32,N,2024-07-12,2.47,Full-time,42,Field Ops - Mountain,N,99770,97400,0,N,N,N,N,Y,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,1200,Y,8850
+E0193,Hourly Operations,Male,Hispanic or Latino,22,N,2026-06-25,0.52,Full-time,40,Field Ops - Mountain,N,38690,36900,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0194,Administrative,Female,White,39,Y,2021-04-12,5.72,Full-time,37.5,Field Ops - Plains,N,50710,48320,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,2750,Y,20264
+E0195,Hourly Operations,Female,Asian,32,N,2025-10-07,1.23,Full-time,40,Denver HQ,N,41410,39310,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0196,Hourly Operations,Male,Hispanic or Latino,33,Y,2024-07-23,2.44,Full-time,42,Field Ops - Mountain,N,28030,26790,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Family,24190,14514,9676,1500,0,Y,16014
+E0197,Hourly Operations,Male,Black or African American,29,N,2021-02-24,5.85,Part-time,20,Field Ops - Plains,N,26240,25530,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0198,Professional/Technical,Female,White,37,N,2022-10-17,4.21,Full-time,42,Denver HQ,N,142660,135050,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0199,Supervisor,Male,White,67,N,2021-04-12,5.72,Full-time,40,Field Ops - Plains,N,84480,79790,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0200,Hourly Operations,Male,White,55,N,2023-06-21,3.53,Full-time,40,Denver HQ,Y,34610,33100,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0201,Hourly Operations,Male,White,32,N,2026-06-27,0.51,Full-time,42,Field Ops - Plains,Y,31660,29900,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0202,Executive,Male,White,59,N,2017-03-28,9.76,Full-time,40,Denver HQ,N,451880,437820,0,Y,N,Y,Y,Y,N,Y,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,2750,Y,10400
+E0203,Hourly Operations,Male,Hispanic or Latino,43,N,2025-08-02,1.41,Full-time,42,Field Ops - Plains,Y,29960,29110,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0204,Hourly Operations,Male,Black or African American,40,N,2025-05-03,1.66,Full-time,40,Field Ops - Mountain,N,42710,40560,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0205,Hourly Operations,Male,Black or African American,34,N,2023-10-06,3.24,Full-time,40,Field Ops - Plains,N,38080,37010,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,24190,14514,9676,1500,0,Y,16014
+E0206,Professional/Technical,Male,White,49,N,2023-05-28,3.59,Full-time,37.5,Field Ops - Mountain,N,167180,160810,0,N,N,Y,N,Y,N,Y,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0207,Senior Management,Female,Black or African American,54,N,2020-08-03,6.41,Full-time,40,Field Ops - Mountain,N,224280,215350,0,N,N,Y,N,Y,N,Y,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0208,Professional/Technical,Male,Two or More Races,38,N,2024-06-21,2.53,Full-time,40,Field Ops - Plains,N,132530,125580,0,N,N,N,N,Y,Y,N,Y,HDHP/HSA,Employee + Child(ren),14760,8856,5904,3000,0,Y,11856
+E0209,Administrative,Female,Hispanic or Latino,39,N,2010-11-21,16.11,Full-time,37.5,Field Ops - Plains,N,53720,51690,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0210,Senior Management,Male,White,53,N,2026-03-16,0.79,Full-time,40,Field Ops - Plains,N,173060,165490,0,N,N,Y,N,Y,Y,Y,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0211,Hourly Operations,Male,White,21,N,2024-01-01,3,Seasonal,26,Denver HQ,Y,41050,39940,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0212,Hourly Operations,Male,Hispanic or Latino,21,N,2026-05-06,0.65,Full-time,37.5,Field Ops - Mountain,Y,45140,42960,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0213,Supervisor,Male,White,46,N,2021-06-24,5.52,Full-time,40,Field Ops - Mountain,N,69000,66660,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0214,Hourly Operations,Male,White,36,N,2026-09-17,0.29,Full-time,40,Denver HQ,Y,54690,53400,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0215,Hourly Operations,Male,Asian,29,N,2023-06-12,3.55,Full-time,37.5,Field Ops - Plains,N,37050,35150,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0216,Hourly Operations,Male,Hispanic or Latino,28,N,2026-03-01,0.84,Full-time,40,Field Ops - Mountain,N,34930,33340,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Family,24190,14514,9676,1500,1200,Y,17214
+E0217,Hourly Operations,Male,Hispanic or Latino,48,N,2024-02-17,2.87,Full-time,40,Denver HQ,N,36880,34970,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Family,24190,14514,9676,1500,2750,Y,18764
+E0218,Professional/Technical,Male,White,41,N,2021-09-21,5.28,Full-time,40,Field Ops - Plains,N,99500,96770,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Employee + Child(ren),14760,8856,5904,3000,0,Y,11856
+E0219,Hourly Operations,Male,Hispanic or Latino,44,Y,2017-08-22,9.36,Full-time,40,Denver HQ,Y,43140,41970,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0220,Hourly Operations,Male,Hispanic or Latino,34,N,2026-09-06,0.32,Part-time,28,Field Ops - Plains,N,24470,23390,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0221,Administrative,Female,Hispanic or Latino,67,Y,2022-01-12,4.97,Full-time,37.5,Field Ops - Mountain,N,53910,51790,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0222,Hourly Operations,Male,Black or African American,18,N,2026-12-13,0.05,Full-time,42,Field Ops - Mountain,N,58630,57210,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0223,Hourly Operations,Female,Other (AIAN/NHPI),31,N,2025-02-06,1.9,Full-time,37.5,Field Ops - Mountain,Y,58500,55660,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0224,Hourly Operations,Male,Hispanic or Latino,47,N,2021-09-13,5.3,Full-time,40,Denver HQ,Y,51260,49890,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0225,Professional/Technical,Male,White,50,N,2018-09-13,8.3,Full-time,40,Field Ops - Mountain,N,146700,142370,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0226,Administrative,Female,Black or African American,25,N,2024-11-20,2.11,Full-time,37.5,Field Ops - Plains,N,47520,45950,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,1200,Y,8850
+E0227,Hourly Operations,Male,Hispanic or Latino,50,N,2017-02-28,9.84,Full-time,40,Denver HQ,N,33330,32520,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,24190,14514,9676,1500,0,Y,16014
+E0228,Senior Management,Female,White,49,N,2025-01-30,1.92,Full-time,40,Denver HQ,N,176820,172510,0,N,N,Y,N,Y,Y,Y,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0229,Hourly Operations,Male,White,30,N,2024-05-28,2.59,Full-time,42,Denver HQ,N,56620,53940,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,2000,Y,8900
+E0230,Supervisor,Male,Hispanic or Latino,36,N,2010-10-22,16.19,Full-time,37.5,Denver HQ,N,114830,112520,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0231,Professional/Technical,Female,Two or More Races,18,Y,2026-12-13,0.05,Full-time,40,Denver HQ,N,117980,112220,0,N,N,N,N,Y,Y,N,N,,,0,0,0,0,0,N,0
+E0232,Professional/Technical,Male,White,37,N,2016-11-25,10.1,Full-time,40,Field Ops - Mountain,N,119880,113660,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,2750,Y,20264
+E0233,Professional/Technical,Female,White,45,N,2023-11-20,3.11,Full-time,42,Denver HQ,N,72740,69830,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee + Spouse,16810,10086,6724,3000,0,Y,13086
+E0234,Hourly Operations,Male,White,53,N,2025-06-20,1.53,Full-time,40,Field Ops - Plains,N,35570,34750,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee + Spouse,16810,10086,6724,1500,0,Y,11586
+E0235,Supervisor,Male,Asian,45,N,2009-05-06,17.65,Full-time,40,Denver HQ,N,79310,77270,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0236,Professional/Technical,Female,Hispanic or Latino,53,N,2026-11-25,0.1,Full-time,42,Denver HQ,N,112420,107610,0,N,N,N,N,Y,Y,N,N,,,0,0,0,0,0,N,0
+E0237,Supervisor,Female,Two or More Races,42,N,2026-07-20,0.45,Full-time,40,Field Ops - Plains,N,87610,82700,0,N,N,N,N,Y,Y,N,Y,,,0,0,0,0,0,N,0
+E0238,Executive,Female,White,48,N,2011-03-30,15.76,Full-time,40,Denver HQ,N,381690,364070,0,Y,N,Y,Y,Y,N,Y,Y,HDHP/HSA,Family,24190,14514,9676,3000,3400,Y,20914
+E0239,Hourly Operations,Male,White,18,N,2026-12-13,0.05,Full-time,40,Field Ops - Mountain,Y,48690,46950,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0240,Hourly Operations,Male,White,41,N,2025-03-19,1.79,Full-time,40,Field Ops - Plains,N,45480,44210,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0241,Hourly Operations,Male,White,33,N,2012-01-01,15,Full-time,40,Field Ops - Plains,N,39190,37080,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,24190,14514,9676,1500,0,Y,16014
+E0242,Hourly Operations,Male,Asian,29,N,2016-06-19,10.53,Seasonal,36,Denver HQ,N,35700,34850,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0243,Administrative,Female,White,44,N,2009-10-18,17.2,Full-time,40,Field Ops - Plains,N,67850,66220,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0244,Administrative,Male,White,55,N,2020-01-15,6.96,Full-time,42,Denver HQ,N,49080,48030,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,1200,Y,8850
+E0245,Supervisor,Female,White,50,N,2014-06-24,12.52,Full-time,40,Denver HQ,N,75950,72420,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0246,Hourly Operations,Male,Black or African American,21,N,2026-07-14,0.47,Full-time,40,Field Ops - Plains,N,30360,29170,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0247,Supervisor,Male,White,39,N,2024-11-25,2.1,Full-time,40,Field Ops - Plains,N,79490,76270,0,N,N,N,N,Y,Y,N,Y,HDHP/HSA,Employee + Spouse,16810,10086,6724,3000,0,Y,13086
+E0248,Hourly Operations,Male,White,18,N,2026-12-13,0.05,Full-time,40,Field Ops - Mountain,N,39810,38970,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0249,Supervisor,Male,White,40,N,2007-03-28,19.76,Full-time,37.5,Denver HQ,N,77500,74570,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,600,Y,18114
+E0250,Supervisor,Male,White,23,N,2022-01-17,4.95,Full-time,42,Field Ops - Mountain,N,79250,77610,0,N,N,N,N,Y,Y,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0251,Professional/Technical,Male,Hispanic or Latino,41,N,2026-04-30,0.67,Full-time,40,Field Ops - Plains,N,158060,154290,0,N,N,N,N,Y,Y,N,Y,HDHP/HSA,Employee + Spouse,16810,10086,6724,3000,0,Y,13086
+E0252,Hourly Operations,Male,White,36,N,2022-10-29,4.17,Full-time,40,Denver HQ,Y,30120,28730,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0253,Hourly Operations,Male,Black or African American,23,N,2026-08-30,0.34,Full-time,40,Field Ops - Plains,N,48770,47520,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0254,Supervisor,Male,Black or African American,48,N,2026-08-06,0.4,Full-time,40,Field Ops - Mountain,N,69070,65900,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,2000,N,2000
+E0255,Hourly Operations,Male,Hispanic or Latino,29,N,2025-01-11,1.97,Full-time,40,Denver HQ,N,36310,34550,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0256,Hourly Operations,Male,Hispanic or Latino,38,N,2024-01-25,2.93,Full-time,42,Field Ops - Plains,Y,40590,39620,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0257,Hourly Operations,Male,Black or African American,44,N,2023-05-14,3.63,Full-time,42,Denver HQ,Y,45510,43480,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0258,Hourly Operations,Male,White,37,N,2015-06-15,11.55,Full-time,40,Field Ops - Plains,N,41780,39980,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,600,Y,7500
+E0259,Hourly Operations,Male,Hispanic or Latino,41,N,2024-04-08,2.73,Full-time,37.5,Field Ops - Mountain,Y,33430,31860,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0260,Professional/Technical,Female,Hispanic or Latino,49,N,2019-06-13,7.55,Full-time,40,Field Ops - Mountain,N,94620,90570,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0261,Supervisor,Male,Hispanic or Latino,37,N,2017-06-23,9.52,Full-time,40,Field Ops - Plains,N,72010,70030,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0262,Professional/Technical,Female,White,21,N,2024-10-12,2.22,Full-time,40,Denver HQ,N,103050,98080,0,N,N,N,N,Y,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0263,Hourly Operations,Male,White,49,N,2018-05-10,8.64,Full-time,40,Field Ops - Mountain,Y,38560,36380,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0264,Hourly Operations,Male,White,32,N,2023-06-12,3.55,Full-time,40,Field Ops - Mountain,N,38680,36710,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0265,Professional/Technical,Female,Asian,59,N,2018-07-02,8.5,Full-time,40,Denver HQ,N,108280,103110,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0266,Hourly Operations,Male,Hispanic or Latino,54,N,2020-12-30,6,Full-time,40,Denver HQ,N,37810,36370,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee + Child(ren),14760,8856,5904,1500,0,Y,10356
+E0267,Supervisor,Male,Asian,45,N,2019-07-11,7.47,Full-time,42,Field Ops - Mountain,N,57540,56210,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0268,Hourly Operations,Male,Black or African American,35,N,2026-11-14,0.13,Full-time,37.5,Field Ops - Plains,N,38120,36770,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0269,Administrative,Male,White,32,N,2019-12-08,7.06,Full-time,37.5,Field Ops - Plains,N,54060,51150,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0270,Supervisor,Female,Hispanic or Latino,44,N,2013-08-26,13.35,Full-time,37.5,Denver HQ,N,69230,67740,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0271,Hourly Operations,Male,Black or African American,20,N,2024-12-31,2,Full-time,42,Field Ops - Plains,N,39430,37670,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0272,Hourly Operations,Male,Hispanic or Latino,48,N,2016-03-21,10.78,Full-time,37.5,Denver HQ,Y,36280,35110,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0273,Supervisor,Female,White,39,Y,2019-07-07,7.49,Full-time,40,Field Ops - Plains,N,83820,81160,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,2000,Y,9650
+E0274,Supervisor,Female,White,42,N,2024-01-28,2.92,Full-time,40,Field Ops - Mountain,N,74420,71250,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0275,Hourly Operations,Male,Hispanic or Latino,33,N,2026-06-20,0.53,Full-time,40,Denver HQ,N,34680,33020,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,1200,Y,8100
+E0276,Supervisor,Female,Hispanic or Latino,35,N,2012-03-31,14.75,Full-time,40,Denver HQ,N,56460,53860,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee + Spouse,16810,10086,6724,3000,0,Y,13086
+E0277,Hourly Operations,Male,Black or African American,18,N,2026-12-13,0.05,Full-time,37.5,Denver HQ,Y,44350,42010,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0278,Supervisor,Male,White,43,N,2026-04-14,0.71,Full-time,40,Denver HQ,N,84690,82560,0,N,N,N,N,Y,Y,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0279,Hourly Operations,Male,Black or African American,27,N,2026-05-28,0.59,Full-time,42,Denver HQ,Y,46330,43810,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0280,Supervisor,Male,White,43,N,2017-11-02,9.16,Full-time,42,Field Ops - Mountain,N,69190,65520,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee + Spouse,16810,10086,6724,3000,0,Y,13086
+E0281,Hourly Operations,Male,Hispanic or Latino,28,N,2026-05-22,0.61,Full-time,40,Field Ops - Plains,Y,49050,46930,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0282,Hourly Operations,Male,White,31,N,2023-08-26,3.35,Full-time,40,Field Ops - Plains,N,42200,39820,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0283,Hourly Operations,Male,White,38,N,2022-04-17,4.71,Full-time,40,Field Ops - Plains,Y,35740,34940,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0284,Hourly Operations,Male,White,34,N,2024-02-17,2.87,Full-time,42,Denver HQ,Y,48740,46350,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0285,Hourly Operations,Male,White,28,Y,2025-11-26,1.1,Full-time,37.5,Denver HQ,Y,45390,44100,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0286,Hourly Operations,Male,White,24,N,2024-03-08,2.81,Part-time,16,Field Ops - Mountain,Y,20860,20040,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0287,Hourly Operations,Male,White,40,Y,2026-06-03,0.58,Part-time,27,Field Ops - Mountain,Y,19140,18420,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0288,Hourly Operations,Male,Black or African American,30,N,2026-10-17,0.21,Full-time,42,Denver HQ,Y,37810,36710,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0289,Professional/Technical,Male,White,42,N,2020-02-15,6.87,Full-time,40,Field Ops - Mountain,N,90010,85970,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Employee + Spouse,16810,10086,6724,3000,0,Y,13086
+E0290,Supervisor,Female,Hispanic or Latino,46,N,2021-01-20,5.94,Full-time,40,Field Ops - Mountain,N,76500,74350,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0291,Hourly Operations,Male,White,42,N,2022-06-27,4.51,Full-time,40,Field Ops - Mountain,N,40670,38770,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0292,Administrative,Female,Hispanic or Latino,28,N,2017-10-18,9.2,Full-time,40,Field Ops - Mountain,N,51450,49500,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0293,Hourly Operations,Male,Black or African American,22,N,2025-04-18,1.7,Full-time,40,Field Ops - Plains,Y,63570,61410,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0294,Administrative,Female,White,41,N,2024-12-17,2.04,Full-time,42,Denver HQ,N,47790,46590,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0295,Senior Management,Male,White,60,N,2021-11-25,5.1,Full-time,40,Field Ops - Plains,N,204020,198830,0,N,N,Y,N,Y,N,Y,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,3400,Y,11050
+E0296,Administrative,Female,White,41,N,2025-04-28,1.68,Full-time,40,Field Ops - Plains,N,57010,54860,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0297,Hourly Operations,Male,Hispanic or Latino,23,N,2021-12-31,5,Full-time,37.5,Field Ops - Mountain,N,38140,37040,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0298,Hourly Operations,Male,White,30,N,2026-10-11,0.22,Full-time,37.5,Field Ops - Mountain,N,49890,47290,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0299,Administrative,Male,White,44,N,2014-08-21,12.36,Full-time,40,Denver HQ,N,50800,48830,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0300,Administrative,Female,White,30,N,2026-06-01,0.58,Full-time,42,Field Ops - Mountain,N,47900,46950,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0301,Hourly Operations,Male,White,49,N,2025-11-20,1.11,Full-time,42,Field Ops - Plains,N,36870,35750,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee + Child(ren),14760,8856,5904,1500,0,Y,10356
+E0302,Supervisor,Female,White,40,N,2024-06-04,2.57,Full-time,40,Field Ops - Mountain,N,89650,86200,0,N,N,N,N,Y,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,2000,Y,9650
+E0303,Administrative,Female,Hispanic or Latino,51,N,2018-05-20,8.62,Full-time,37.5,Field Ops - Plains,N,54510,52660,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0304,Hourly Operations,Male,White,39,N,2025-07-06,1.49,Part-time,20,Field Ops - Plains,Y,17350,16760,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0305,Hourly Operations,Male,Black or African American,28,N,2017-10-15,9.21,Full-time,40,Field Ops - Mountain,Y,43790,42500,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0306,Hourly Operations,Male,Two or More Races,52,N,2026-04-10,0.73,Full-time,40,Denver HQ,N,44750,43280,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee + Spouse,16810,10086,6724,1500,0,Y,11586
+E0307,Hourly Operations,Female,White,49,N,2016-12-17,10.04,Full-time,40,Field Ops - Plains,N,39700,37800,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0308,Hourly Operations,Female,White,57,N,2022-01-29,4.92,Full-time,40,Field Ops - Mountain,N,41300,39090,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0309,Supervisor,Male,Black or African American,43,N,2023-01-17,3.95,Full-time,37.5,Field Ops - Plains,N,57920,56350,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee + Spouse,16810,10086,6724,3000,0,Y,13086
+E0310,Professional/Technical,Male,Asian,47,N,2022-11-04,4.16,Full-time,37.5,Field Ops - Plains,N,130380,123580,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Employee + Spouse,16810,10086,6724,3000,0,Y,13086
+E0311,Administrative,Male,White,28,N,2025-04-03,1.74,Full-time,40,Field Ops - Plains,N,53120,50670,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0312,Professional/Technical,Female,Black or African American,31,N,2026-03-08,0.82,Full-time,42,Denver HQ,N,109710,104110,0,N,N,N,N,Y,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,2000,Y,9650
+E0313,Senior Management,Male,White,48,Y,2008-03-07,18.82,Full-time,42,Field Ops - Mountain,N,211790,205340,0,N,N,Y,N,Y,N,Y,Y,HDHP/HSA,Family,24190,14514,9676,3000,600,Y,18114
+E0314,Hourly Operations,Male,Asian,21,N,2025-08-22,1.36,Full-time,42,Field Ops - Plains,Y,33120,31850,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0315,Supervisor,Male,White,50,N,1994-12-31,32,Full-time,40,Field Ops - Plains,N,80170,76330,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,2750,Y,20264
+E0316,Hourly Operations,Male,Hispanic or Latino,31,N,2017-03-29,9.76,Full-time,40,Field Ops - Mountain,N,35180,34130,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0317,Professional/Technical,Female,White,38,N,2009-07-10,17.48,Full-time,40,Denver HQ,N,116960,112380,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0318,Administrative,Female,Black or African American,44,Y,2020-12-25,6.02,Full-time,37.5,Field Ops - Plains,N,58610,57310,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0319,Supervisor,Male,White,36,N,2019-06-29,7.51,Full-time,42,Denver HQ,N,100950,98620,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0320,Hourly Operations,Male,White,35,N,2018-12-04,8.07,Full-time,42,Field Ops - Mountain,N,44140,41850,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,24190,14514,9676,1500,0,Y,16014
+E0321,Administrative,Female,Two or More Races,23,N,2023-08-01,3.42,Full-time,37.5,Field Ops - Mountain,N,56440,54140,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,1200,Y,8850
+E0322,Hourly Operations,Male,Black or African American,39,N,2017-05-10,9.64,Full-time,40,Field Ops - Plains,N,48660,46920,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,24190,14514,9676,1500,0,Y,16014
+E0323,Professional/Technical,Male,White,47,N,2018-12-25,8.02,Full-time,40,Denver HQ,N,126180,121130,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0324,Hourly Operations,Male,White,36,N,2026-06-28,0.51,Full-time,40,Field Ops - Plains,N,41490,39830,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Family,24190,14514,9676,1500,0,Y,16014
+E0325,Hourly Operations,Male,Hispanic or Latino,32,N,2026-10-05,0.24,Full-time,40,Field Ops - Mountain,N,33270,31870,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0326,Administrative,Male,White,42,N,2011-01-17,15.95,Full-time,40,Field Ops - Mountain,N,57710,55350,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee + Spouse,16810,10086,6724,3000,0,Y,13086
+E0327,Hourly Operations,Male,Black or African American,44,N,2024-12-08,2.06,Full-time,40,Denver HQ,Y,33760,33010,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0328,Hourly Operations,Male,White,51,N,2023-07-17,3.46,Full-time,42,Field Ops - Mountain,Y,37980,36910,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0329,Hourly Operations,Male,Hispanic or Latino,43,N,2019-08-29,7.34,Full-time,40,Field Ops - Mountain,Y,45230,43570,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0330,Supervisor,Male,White,37,N,2026-05-31,0.59,Full-time,40,Field Ops - Mountain,N,78030,75030,0,N,N,N,N,Y,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0331,Supervisor,Male,Black or African American,32,N,2012-12-31,14,Full-time,42,Field Ops - Mountain,N,74870,70870,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0332,Supervisor,Female,Black or African American,62,N,2023-11-25,3.1,Full-time,40,Denver HQ,N,90780,88250,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Employee + Spouse,16810,10086,6724,3000,0,Y,13086
+E0333,Hourly Operations,Male,Hispanic or Latino,38,N,2025-05-24,1.6,Full-time,40,Denver HQ,Y,33450,32580,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0334,Hourly Operations,Male,White,28,N,2025-01-28,1.92,Full-time,37.5,Field Ops - Mountain,N,35420,33560,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0335,Administrative,Female,Hispanic or Latino,30,N,2018-05-26,8.6,Full-time,42,Field Ops - Mountain,N,60300,58160,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee + Spouse,16810,10086,6724,3000,0,Y,13086
+E0336,Administrative,Female,Hispanic or Latino,22,N,2022-12-31,4,Full-time,42,Field Ops - Mountain,N,50880,48920,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0337,Hourly Operations,Male,Hispanic or Latino,42,N,2026-04-01,0.75,Full-time,40,Field Ops - Mountain,Y,38220,36080,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0338,Hourly Operations,Male,Hispanic or Latino,45,N,2024-05-12,2.64,Full-time,40,Field Ops - Plains,N,33360,32340,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee + Child(ren),14760,8856,5904,1500,0,Y,10356
+E0339,Hourly Operations,Male,Black or African American,44,N,2026-08-04,0.41,Full-time,40,Field Ops - Mountain,N,32580,31330,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0340,Hourly Operations,Male,Hispanic or Latino,51,N,2026-10-06,0.24,Full-time,40,Field Ops - Mountain,N,51210,48900,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0341,Hourly Operations,Male,White,37,N,2026-08-02,0.41,Full-time,37.5,Denver HQ,N,41070,39680,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Family,24190,14514,9676,1500,0,Y,16014
+E0342,Hourly Operations,Male,White,27,N,2026-04-17,0.71,Full-time,40,Denver HQ,N,41330,40020,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0343,Hourly Operations,Male,Hispanic or Latino,28,N,2024-06-30,2.5,Full-time,42,Denver HQ,Y,46300,44080,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0344,Senior Management,Male,White,53,N,2026-03-22,0.78,Full-time,40,Field Ops - Plains,N,157770,152330,0,N,N,N,N,Y,Y,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0345,Professional/Technical,Male,White,41,N,2020-09-20,6.28,Full-time,40,Denver HQ,N,119560,113190,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,600,Y,18114
+E0346,Hourly Operations,Male,Hispanic or Latino,27,N,2022-01-10,4.97,Full-time,40,Field Ops - Plains,N,42370,40450,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0347,Hourly Operations,Male,White,51,N,2022-02-18,4.87,Full-time,42,Denver HQ,N,45550,42980,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0348,Hourly Operations,Male,Hispanic or Latino,49,N,2025-11-22,1.11,Full-time,40,Field Ops - Mountain,N,34360,33040,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Family,24190,14514,9676,1500,0,Y,16014
+E0349,Hourly Operations,Female,Black or African American,23,N,2023-09-12,3.3,Full-time,40,Field Ops - Mountain,Y,35030,33850,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0350,Hourly Operations,Female,White,25,Y,2025-12-19,1.03,Full-time,40,Field Ops - Mountain,Y,34020,32410,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0351,Hourly Operations,Male,White,28,N,2026-08-04,0.41,Full-time,40,Field Ops - Mountain,N,45480,43290,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0352,Hourly Operations,Male,White,40,N,2021-05-13,5.63,Full-time,42,Denver HQ,N,31570,30380,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee + Child(ren),14760,8856,5904,1500,2750,Y,13106
+E0353,Hourly Operations,Male,Hispanic or Latino,41,N,2020-11-19,6.11,Full-time,37.5,Field Ops - Mountain,N,29180,28020,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,600,N,600
+E0354,Hourly Operations,Male,White,36,N,2012-10-05,14.24,Full-time,40,Field Ops - Plains,N,30080,29260,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,24190,14514,9676,1500,0,Y,16014
+E0355,Hourly Operations,Male,Other (AIAN/NHPI),28,Y,2025-03-24,1.77,Full-time,37.5,Field Ops - Plains,Y,47100,44630,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0356,Hourly Operations,Male,Black or African American,45,N,2024-05-08,2.65,Full-time,40,Denver HQ,N,39600,38080,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0357,Hourly Operations,Male,Black or African American,40,N,2019-11-20,7.11,Full-time,37.5,Field Ops - Mountain,N,37190,36350,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0358,Hourly Operations,Male,Hispanic or Latino,20,N,2026-10-06,0.24,Full-time,40,Field Ops - Plains,N,37880,36430,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Family,24190,14514,9676,1500,2750,Y,18764
+E0359,Supervisor,Male,White,29,N,2020-03-10,6.81,Full-time,42,Field Ops - Plains,N,79860,76420,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0360,Hourly Operations,Male,White,22,N,2025-10-02,1.25,Full-time,40,Field Ops - Mountain,N,39180,37910,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0361,Hourly Operations,Male,Black or African American,18,N,2026-12-13,0.05,Seasonal,30,Field Ops - Plains,Y,33230,32120,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0362,Supervisor,Male,White,52,N,2021-06-02,5.58,Full-time,37.5,Field Ops - Plains,N,61490,59520,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,2750,N,2750
+E0363,Hourly Operations,Male,Hispanic or Latino,25,N,2020-01-01,7,Full-time,40,Denver HQ,N,41430,39420,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0364,Administrative,Female,White,41,N,2022-01-13,4.96,Full-time,42,Field Ops - Mountain,N,43110,41000,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0365,Professional/Technical,Male,White,36,N,2024-08-06,2.4,Full-time,40,Field Ops - Plains,N,142710,136230,0,N,N,N,N,Y,Y,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0366,Professional/Technical,Male,White,45,N,2026-12-13,0.05,Full-time,40,Field Ops - Plains,N,115300,112840,0,N,N,N,N,Y,Y,N,N,,,0,0,0,0,0,N,0
+E0367,Professional/Technical,Male,Asian,42,N,2021-01-21,5.94,Full-time,40,Field Ops - Mountain,N,118050,115040,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0368,Senior Management,Male,Asian,48,N,2026-07-12,0.47,Full-time,40,Denver HQ,N,258270,244610,0,N,N,Y,N,Y,Y,Y,Y,HDHP/HSA,Employee + Child(ren),14760,8856,5904,3000,0,Y,11856
+E0369,Administrative,Female,Black or African American,44,N,2020-04-05,6.74,Full-time,40,Denver HQ,N,54060,52580,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0370,Hourly Operations,Male,Hispanic or Latino,24,N,2026-07-02,0.5,Full-time,37.5,Field Ops - Mountain,N,33430,31950,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,600,N,600
+E0371,Hourly Operations,Male,White,39,N,2025-04-01,1.75,Full-time,40,Denver HQ,N,39360,37140,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee + Spouse,16810,10086,6724,1500,0,Y,11586
+E0372,Hourly Operations,Male,Hispanic or Latino,45,N,2020-09-06,6.32,Full-time,40,Denver HQ,Y,43490,42210,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0373,Hourly Operations,Female,Two or More Races,45,N,2024-03-08,2.81,Full-time,40,Field Ops - Mountain,N,49100,46880,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,2000,N,2000
+E0374,Senior Management,Male,White,32,N,2012-12-31,14,Full-time,40,Field Ops - Plains,N,197390,190480,0,N,N,Y,N,Y,N,Y,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0375,Supervisor,Male,White,51,Y,2023-05-06,3.66,Full-time,40,Field Ops - Plains,N,84240,80440,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0376,Supervisor,Female,Black or African American,46,N,2020-05-20,6.61,Full-time,40,Field Ops - Plains,N,71280,68620,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0377,Hourly Operations,Male,Hispanic or Latino,46,N,2024-12-17,2.04,Full-time,40,Field Ops - Mountain,N,28650,27320,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0378,Hourly Operations,Male,White,24,N,2021-09-17,5.29,Full-time,37.5,Field Ops - Mountain,N,38560,36780,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0379,Administrative,Male,Hispanic or Latino,34,N,2010-12-31,16,Full-time,40,Field Ops - Plains,N,58770,57360,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0380,Hourly Operations,Male,Hispanic or Latino,33,N,2024-02-03,2.91,Full-time,40,Field Ops - Plains,N,32990,31490,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,1200,Y,8100
+E0381,Professional/Technical,Female,Asian,32,Y,2026-03-18,0.79,Full-time,42,Field Ops - Plains,N,115010,111180,0,N,N,N,N,Y,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0382,Supervisor,Male,Hispanic or Latino,51,N,2006-04-01,20.75,Full-time,40,Denver HQ,N,74120,71690,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0383,Hourly Operations,Male,White,39,N,2026-10-03,0.24,Seasonal,28,Field Ops - Plains,N,26840,26070,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0384,Hourly Operations,Female,White,35,N,2023-03-24,3.77,Full-time,40,Denver HQ,Y,55650,52820,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0385,Hourly Operations,Male,Black or African American,49,Y,2026-08-06,0.4,Full-time,40,Denver HQ,Y,42450,41390,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0386,Hourly Operations,Male,Black or African American,30,N,2020-09-25,6.26,Seasonal,36,Field Ops - Mountain,N,30310,29490,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0387,Hourly Operations,Male,White,38,N,2025-07-07,1.48,Full-time,40,Field Ops - Plains,N,38630,37730,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0388,Hourly Operations,Male,Black or African American,39,N,2021-08-28,5.34,Full-time,42,Field Ops - Plains,N,44280,42860,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0389,Hourly Operations,Female,Hispanic or Latino,24,N,2021-10-27,5.18,Full-time,40,Denver HQ,N,36350,35560,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0390,Hourly Operations,Female,Hispanic or Latino,19,N,2025-12-31,1,Full-time,42,Denver HQ,Y,41650,40340,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0391,Hourly Operations,Male,Hispanic or Latino,33,N,2024-12-25,2.02,Full-time,40,Field Ops - Mountain,Y,44230,42680,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0392,Hourly Operations,Male,Hispanic or Latino,22,N,2022-12-31,4,Full-time,40,Field Ops - Plains,N,36400,35350,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0393,Administrative,Female,White,47,N,2004-07-27,22.43,Full-time,42,Field Ops - Plains,N,70440,68390,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0394,Hourly Operations,Male,White,18,N,2026-12-13,0.05,Seasonal,34,Denver HQ,N,38600,37440,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0395,Administrative,Female,Black or African American,38,N,2006-12-31,20,Full-time,40,Field Ops - Mountain,N,63780,61550,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0396,Hourly Operations,Male,Hispanic or Latino,48,N,2023-03-02,3.83,Full-time,40,Field Ops - Mountain,N,45160,43470,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,2000,Y,8900
+E0397,Hourly Operations,Male,Black or African American,44,N,2024-08-24,2.35,Full-time,40,Denver HQ,N,31940,31140,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee + Child(ren),14760,8856,5904,1500,0,Y,10356
+E0398,Professional/Technical,Male,White,49,Y,2010-03-08,16.82,Full-time,40,Field Ops - Mountain,N,117690,113940,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Employee + Child(ren),14760,8856,5904,3000,0,Y,11856
+E0399,Hourly Operations,Male,Hispanic or Latino,21,N,2025-01-22,1.94,Full-time,42,Field Ops - Mountain,N,51260,48420,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Family,24190,14514,9676,1500,0,Y,16014
+E0400,Supervisor,Male,Hispanic or Latino,44,N,2026-09-07,0.31,Full-time,40,Field Ops - Mountain,N,84020,81600,0,N,N,N,N,Y,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0401,Hourly Operations,Male,Hispanic or Latino,48,N,2024-01-26,2.93,Full-time,40,Field Ops - Mountain,N,43270,41940,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Family,24190,14514,9676,1500,0,Y,16014
+E0402,Hourly Operations,Male,Black or African American,28,N,2026-07-31,0.42,Full-time,40,Field Ops - Mountain,Y,44860,42960,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0403,Professional/Technical,Female,Asian,58,N,2026-03-28,0.76,Full-time,37.5,Denver HQ,N,124320,120120,0,N,N,N,N,Y,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,1200,Y,8850
+E0404,Hourly Operations,Male,Black or African American,30,N,2026-03-06,0.82,Full-time,40,Field Ops - Mountain,N,35930,34530,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0405,Administrative,Female,Other (AIAN/NHPI),32,N,2024-02-13,2.88,Full-time,37.5,Field Ops - Mountain,N,50330,48630,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0406,Hourly Operations,Male,White,51,N,2025-06-22,1.52,Full-time,37.5,Field Ops - Mountain,Y,32140,30880,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0407,Professional/Technical,Male,White,34,N,2024-10-27,2.18,Full-time,40,Denver HQ,N,115300,110880,0,N,N,N,N,Y,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0408,Hourly Operations,Male,White,34,N,2021-04-04,5.74,Full-time,40,Field Ops - Plains,Y,41940,40250,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0409,Hourly Operations,Male,Hispanic or Latino,47,N,2015-10-30,11.17,Full-time,42,Field Ops - Mountain,N,34330,33040,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,2000,N,2000
+E0410,Administrative,Female,Black or African American,41,N,2021-01-06,5.98,Full-time,40,Denver HQ,N,72500,69220,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee + Spouse,16810,10086,6724,3000,0,Y,13086
+E0411,Supervisor,Female,White,29,Y,2016-04-05,10.74,Full-time,42,Field Ops - Mountain,N,88540,84210,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0412,Supervisor,Female,White,58,N,2014-07-26,12.43,Full-time,40,Field Ops - Plains,N,65670,61990,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0413,Hourly Operations,Male,Black or African American,52,N,2026-05-09,0.65,Full-time,40,Field Ops - Mountain,N,35970,34970,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0414,Professional/Technical,Male,White,44,N,2022-05-26,4.6,Full-time,42,Field Ops - Plains,N,74400,70280,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0415,Hourly Operations,Male,Black or African American,57,N,2019-05-19,7.62,Full-time,42,Field Ops - Plains,Y,45630,44200,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0416,Hourly Operations,Male,Asian,31,N,2020-12-17,6.04,Full-time,40,Denver HQ,N,33900,32760,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,24190,14514,9676,1500,0,Y,16014
+E0417,Executive,Male,Asian,55,N,1998-07-30,28.42,Full-time,40,Field Ops - Mountain,N,326850,310600,0,Y,N,Y,Y,Y,N,Y,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0418,Hourly Operations,Male,White,36,N,2025-12-09,1.06,Full-time,37.5,Denver HQ,Y,42030,39890,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0419,Hourly Operations,Male,Black or African American,53,N,2022-10-06,4.24,Full-time,40,Field Ops - Plains,Y,38770,37690,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0420,Hourly Operations,Male,Hispanic or Latino,31,N,2024-08-21,2.36,Full-time,40,Field Ops - Plains,Y,36470,35620,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0421,Hourly Operations,Male,Hispanic or Latino,23,N,2026-05-02,0.67,Full-time,42,Field Ops - Plains,Y,46090,44590,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0422,Hourly Operations,Male,Black or African American,43,N,2023-03-16,3.79,Full-time,37.5,Field Ops - Mountain,N,41240,39030,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,24190,14514,9676,1500,0,Y,16014
+E0423,Supervisor,Female,Black or African American,57,N,2022-09-21,4.28,Full-time,40,Field Ops - Mountain,N,106360,100890,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0424,Supervisor,Female,White,55,N,2009-01-09,17.97,Full-time,40,Field Ops - Mountain,N,61900,59030,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0425,Hourly Operations,Male,White,33,N,2013-09-18,13.28,Full-time,40,Field Ops - Mountain,N,29640,28000,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0426,Hourly Operations,Male,Hispanic or Latino,41,N,2023-02-28,3.84,Full-time,42,Denver HQ,Y,29260,28430,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0427,Supervisor,Male,Hispanic or Latino,53,N,2024-09-20,2.28,Full-time,40,Field Ops - Mountain,N,124020,117830,0,N,N,N,N,Y,Y,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0428,Professional/Technical,Female,Black or African American,28,N,2022-04-28,4.68,Full-time,37.5,Denver HQ,N,122880,120430,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0429,Professional/Technical,Female,White,38,N,2019-11-19,7.12,Full-time,40,Field Ops - Mountain,N,96400,91250,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0430,Hourly Operations,Male,Hispanic or Latino,38,N,2025-01-14,1.96,Full-time,42,Field Ops - Plains,N,28620,27590,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Family,24190,14514,9676,1500,0,Y,16014
+E0431,Hourly Operations,Male,Black or African American,18,N,2026-12-13,0.05,Full-time,37.5,Denver HQ,N,48490,47170,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0432,Hourly Operations,Male,White,23,N,2022-08-31,4.33,Seasonal,25,Denver HQ,N,28130,26600,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0433,Executive,Male,White,55,N,2006-06-11,20.56,Full-time,40,Field Ops - Plains,N,367830,354900,0,Y,N,Y,Y,Y,N,Y,Y,,,0,0,0,0,3400,N,3400
+E0434,Hourly Operations,Male,White,54,N,2023-01-26,3.93,Full-time,40,Field Ops - Mountain,Y,40730,38690,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0435,Hourly Operations,Male,White,20,N,2026-10-01,0.25,Full-time,37.5,Field Ops - Plains,N,36670,35950,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0436,Supervisor,Male,White,45,N,2024-03-07,2.82,Full-time,37.5,Field Ops - Plains,N,92580,88680,0,N,N,N,N,Y,Y,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0437,Hourly Operations,Male,Hispanic or Latino,35,N,2012-06-29,14.51,Full-time,40,Field Ops - Mountain,N,50370,49090,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee + Spouse,16810,10086,6724,1500,600,Y,12186
+E0438,Administrative,Male,Hispanic or Latino,48,N,2024-08-15,2.38,Full-time,40,Field Ops - Mountain,N,43950,41880,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0439,Hourly Operations,Male,Black or African American,37,N,2025-01-05,1.98,Full-time,40,Field Ops - Mountain,N,32460,31430,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Family,24190,14514,9676,1500,0,Y,16014
+E0440,Hourly Operations,Male,Hispanic or Latino,24,N,2023-06-16,3.54,Part-time,16,Field Ops - Plains,Y,18570,17590,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0441,Professional/Technical,Female,Asian,37,N,2010-05-13,16.64,Full-time,40,Denver HQ,N,116220,113100,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0442,Supervisor,Male,White,32,N,2026-09-12,0.3,Full-time,37.5,Field Ops - Plains,N,68300,66340,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0443,Administrative,Female,Black or African American,46,N,2024-03-14,2.8,Full-time,40,Denver HQ,N,61410,59510,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0444,Administrative,Female,White,39,N,2021-10-12,5.22,Full-time,40,Field Ops - Plains,N,46660,45180,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0445,Professional/Technical,Male,White,44,N,2019-02-15,7.87,Full-time,40,Denver HQ,N,111850,107900,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Employee + Child(ren),14760,8856,5904,3000,0,Y,11856
+E0446,Hourly Operations,Male,White,40,N,2024-09-04,2.32,Full-time,40,Field Ops - Mountain,N,34790,32990,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee + Child(ren),14760,8856,5904,1500,0,Y,10356
+E0447,Executive,Male,White,44,N,2003-04-23,23.69,Full-time,42,Field Ops - Plains,N,322350,305760,0,Y,N,Y,Y,Y,N,Y,Y,,,0,0,0,0,3400,N,3400
+E0448,Hourly Operations,Male,Black or African American,23,N,2026-10-07,0.23,Full-time,40,Field Ops - Plains,N,32260,31190,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee + Child(ren),14760,8856,5904,1500,0,Y,10356
+E0449,Hourly Operations,Male,White,36,N,2025-06-06,1.57,Full-time,40,Field Ops - Mountain,N,28190,27120,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Family,24190,14514,9676,1500,0,Y,16014
+E0450,Hourly Operations,Male,White,64,N,2022-02-06,4.9,Full-time,40,Field Ops - Mountain,N,40660,39590,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,600,Y,7500
+E0451,Hourly Operations,Male,Asian,50,N,2021-10-04,5.24,Full-time,42,Denver HQ,N,28700,27760,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,24190,14514,9676,1500,0,Y,16014
+E0452,Hourly Operations,Male,Black or African American,22,N,2025-03-12,1.8,Full-time,40,Field Ops - Mountain,N,36610,35860,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0453,Hourly Operations,Male,Hispanic or Latino,23,N,2024-04-28,2.67,Full-time,40,Field Ops - Plains,Y,37920,37100,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0454,Hourly Operations,Male,Black or African American,40,N,2026-07-10,0.48,Full-time,40,Field Ops - Plains,N,50670,48590,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Family,24190,14514,9676,1500,0,Y,16014
+E0455,Hourly Operations,Female,White,37,N,2026-08-25,0.35,Full-time,42,Denver HQ,N,37660,35940,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Family,24190,14514,9676,1500,2000,Y,18014
+E0456,Supervisor,Male,White,55,N,2022-07-09,4.48,Full-time,42,Denver HQ,N,77090,74030,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,2000,N,2000
+E0457,Administrative,Female,Asian,32,N,2023-03-16,3.79,Full-time,40,Field Ops - Mountain,N,53000,50170,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0458,Supervisor,Male,White,54,N,2004-03-09,22.81,Full-time,42,Field Ops - Mountain,N,68420,66720,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee + Spouse,16810,10086,6724,3000,2000,Y,15086
+E0459,Supervisor,Female,White,53,N,2026-06-14,0.55,Full-time,42,Denver HQ,N,83490,79150,0,N,N,N,N,Y,Y,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,600,Y,18114
+E0460,Hourly Operations,Male,Black or African American,18,N,2026-12-13,0.05,Full-time,37.5,Field Ops - Mountain,Y,35540,34210,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0461,Hourly Operations,Male,White,20,N,2026-05-25,0.6,Full-time,40,Field Ops - Plains,N,50950,48440,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0462,Hourly Operations,Male,Hispanic or Latino,34,N,2026-11-20,0.11,Full-time,42,Denver HQ,N,35650,34180,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0463,Professional/Technical,Female,Black or African American,50,N,2016-05-01,10.67,Full-time,40,Field Ops - Mountain,N,109600,106280,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0464,Hourly Operations,Male,White,61,N,2023-06-27,3.51,Full-time,37.5,Denver HQ,N,34810,33070,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0465,Hourly Operations,Female,Black or African American,18,N,2026-12-13,0.05,Full-time,40,Denver HQ,Y,40770,39160,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0466,Hourly Operations,Male,White,58,N,2026-08-28,0.34,Full-time,40,Field Ops - Plains,N,32930,31900,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Family,24190,14514,9676,1500,0,Y,16014
+E0467,Professional/Technical,Female,Black or African American,36,N,2026-01-10,0.97,Full-time,42,Field Ops - Plains,N,115380,111370,0,N,N,N,N,Y,Y,N,Y,,,0,0,0,0,0,N,0
+E0468,Professional/Technical,Male,White,46,N,2024-05-18,2.62,Full-time,42,Field Ops - Plains,N,99960,95820,0,N,N,N,N,Y,Y,N,Y,,,0,0,0,0,0,N,0
+E0469,Hourly Operations,Male,Black or African American,38,N,2026-12-13,0.05,Part-time,17,Field Ops - Plains,N,22780,22330,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0470,Hourly Operations,Female,Two or More Races,20,N,2024-12-31,2,Part-time,18,Denver HQ,N,18660,18240,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0471,Professional/Technical,Male,White,43,N,2024-08-01,2.41,Full-time,40,Field Ops - Plains,N,140590,135460,0,N,N,N,N,Y,Y,N,Y,,,0,0,0,0,0,N,0
+E0472,Supervisor,Female,White,44,N,2022-09-10,4.31,Full-time,42,Field Ops - Plains,N,107190,101190,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0473,Hourly Operations,Male,Black or African American,33,N,2026-10-04,0.24,Full-time,37.5,Denver HQ,N,30620,29220,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0474,Hourly Operations,Male,White,36,N,2026-08-25,0.35,Full-time,40,Denver HQ,Y,30990,29870,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0475,Hourly Operations,Male,Two or More Races,39,N,2026-07-26,0.43,Full-time,37.5,Denver HQ,Y,39000,37680,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0476,Supervisor,Male,White,57,N,2025-02-18,1.86,Full-time,40,Denver HQ,N,97030,92720,0,N,N,N,N,Y,Y,N,Y,HDHP/HSA,Employee + Child(ren),14760,8856,5904,3000,0,Y,11856
+E0477,Professional/Technical,Female,White,54,N,2026-01-16,0.96,Full-time,42,Field Ops - Plains,N,100170,97900,0,N,N,N,N,Y,Y,N,Y,HDHP/HSA,Employee + Spouse,16810,10086,6724,3000,1200,Y,14286
+E0478,Hourly Operations,Female,White,27,N,2024-03-02,2.83,Full-time,40,Field Ops - Mountain,Y,38850,37090,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0479,Hourly Operations,Male,Black or African American,49,N,2024-06-25,2.52,Full-time,42,Field Ops - Mountain,N,37590,36310,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Family,24190,14514,9676,1500,0,Y,16014
+E0480,Hourly Operations,Male,White,38,N,2019-02-18,7.87,Full-time,40,Denver HQ,Y,46660,45440,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0481,Senior Management,Female,White,47,N,1997-12-31,29,Full-time,40,Denver HQ,N,164550,160480,0,N,N,Y,N,Y,N,Y,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0482,Hourly Operations,Male,Hispanic or Latino,31,N,2025-04-04,1.74,Full-time,40,Field Ops - Mountain,N,30080,28510,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0483,Hourly Operations,Female,Hispanic or Latino,25,N,2020-01-01,7,Full-time,40,Denver HQ,Y,30500,29820,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0484,Hourly Operations,Male,Black or African American,26,N,2025-08-26,1.35,Full-time,40,Field Ops - Plains,N,29710,29120,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,600,Y,7500
+E0485,Hourly Operations,Female,Hispanic or Latino,24,N,2024-05-12,2.64,Full-time,37.5,Field Ops - Plains,Y,33120,32430,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0486,Hourly Operations,Male,Hispanic or Latino,33,N,2025-04-23,1.69,Full-time,37.5,Field Ops - Mountain,N,46450,44160,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,0,Y,6900
+E0487,Administrative,Female,White,48,N,2003-05-04,23.66,Full-time,37.5,Field Ops - Plains,N,61900,58860,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,2000,Y,19514
+E0488,Hourly Operations,Male,Black or African American,41,N,2020-12-14,6.05,Full-time,40,Denver HQ,N,33720,32560,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0489,Hourly Operations,Male,White,30,N,2026-05-14,0.63,Full-time,40,Field Ops - Plains,Y,24880,24100,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0490,Administrative,Male,White,45,N,2019-11-20,7.11,Full-time,40,Denver HQ,N,54060,52690,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0491,Hourly Operations,Male,Hispanic or Latino,24,N,2023-12-29,3.01,Full-time,42,Denver HQ,Y,34690,33790,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0492,Professional/Technical,Male,White,58,N,2025-09-05,1.32,Full-time,42,Field Ops - Mountain,N,125080,118200,0,N,N,N,N,Y,Y,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,1200,Y,18714
+E0493,Hourly Operations,Male,Black or African American,30,N,2023-12-06,3.07,Full-time,40,Field Ops - Mountain,N,37090,35350,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,2000,Y,8900
+E0494,Hourly Operations,Male,White,19,N,2026-08-05,0.41,Full-time,42,Field Ops - Mountain,N,44750,43810,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,750,600,Y,7500
+E0495,Supervisor,Female,White,51,N,2024-01-06,2.98,Full-time,40,Field Ops - Mountain,N,77630,74900,0,N,N,N,N,Y,Y,N,Y,HDHP/HSA,Family,24190,14514,9676,3000,0,Y,17514
+E0496,Senior Management,Male,White,50,N,1994-12-31,32,Full-time,37.5,Denver HQ,N,236300,225850,0,N,N,Y,N,Y,N,Y,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0497,Administrative,Male,White,36,N,2023-10-29,3.17,Full-time,37.5,Field Ops - Plains,N,75660,73850,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee + Child(ren),14760,8856,5904,3000,0,Y,11856
+E0498,Administrative,Female,White,34,N,2021-06-20,5.53,Full-time,40,Field Ops - Mountain,N,51520,50270,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,8200,6150,2050,1500,0,Y,7650
+E0499,Hourly Operations,Male,Hispanic or Latino,44,N,2021-10-28,5.17,Full-time,40,Field Ops - Plains,N,39030,38100,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,24190,14514,9676,1500,0,Y,16014
+E0500,Administrative,Female,White,33,N,2021-07-11,5.47,Full-time,37.5,Field Ops - Plains,N,54050,51220,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0

@@ -11,6 +11,7 @@ const NAV = [
   { href: "/app/tests", label: "Test library", icon: "M4 4h16v16H4zM8 8h8M8 12h8M8 16h5" },
   { href: "/app/ask", label: "Ask", icon: "M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-6.4A8 8 0 1 1 21 12z" },
   { href: "/app/add", label: "Add plan", icon: "M12 5v14M5 12h14" },
+  { href: "/app/documents", label: "Documents", icon: "M14 3H6v18h12V7zM14 3v4h4M9 13h6M9 17h6" },
 ];
 const TITLES: [RegExp, string][] = [
   [/^\/app\/plans\//, "Plan report"],
@@ -18,6 +19,7 @@ const TITLES: [RegExp, string][] = [
   [/^\/app\/tests/, "Test library"],
   [/^\/app\/ask/, "Ask about your plans"],
   [/^\/app\/add/, "Add a plan"],
+  [/^\/app\/documents/, "Demo documents"],
   [/^\/app/, "Overview"],
 ];
 const SEG = [["all", "All"], ["retirement", "Retirement"], ["health", "Health"]] as const;

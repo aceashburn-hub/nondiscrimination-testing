@@ -1,0 +1,190 @@
+{
+ "bundle": {
+  "file": "ParityIQ_sample_plans.zip",
+  "bytes": 1224313
+ },
+ "shared": [
+  {
+   "label": "Overview and answer key",
+   "file": "00_Overview_and_Answer_Key.xlsx",
+   "bytes": 17324
+  },
+  {
+   "label": "List of all tests",
+   "file": "All_Tests_List.xlsx",
+   "bytes": 8904
+  }
+ ],
+ "plans": {
+  "H1": [
+   {
+    "label": "Plan summary",
+    "file": "H1_Lakeshore_Foods.docx",
+    "bytes": 37641
+   },
+   {
+    "label": "Census and expected results",
+    "file": "H1_Lakeshore_Foods.xlsx",
+    "bytes": 81078
+   },
+   {
+    "label": "Census CSV",
+    "file": "H1_Lakeshore_Foods_census.csv",
+    "bytes": 77362
+   }
+  ],
+  "H2": [
+   {
+    "label": "Plan summary",
+    "file": "H2_Orion_Biotech.docx",
+    "bytes": 37709
+   },
+   {
+    "label": "Census and expected results",
+    "file": "H2_Orion_Biotech.xlsx",
+    "bytes": 80163
+   },
+   {
+    "label": "Census CSV",
+    "file": "H2_Orion_Biotech_census.csv",
+    "bytes": 76566
+   }
+  ],
+  "H3": [
+   {
+    "label": "Plan summary",
+    "file": "H3_Bluestone_Construction.docx",
+    "bytes": 37605
+   },
+   {
+    "label": "Census and expected results",
+    "file": "H3_Bluestone_Construction.xlsx",
+    "bytes": 80596
+   },
+   {
+    "label": "Census CSV",
+    "file": "H3_Bluestone_Construction_census.csv",
+    "bytes": 81730
+   }
+  ],
+  "H4": [
+   {
+    "label": "Plan summary",
+    "file": "H4_Evergreen_Health.docx",
+    "bytes": 37972
+   },
+   {
+    "label": "Census and expected results",
+    "file": "H4_Evergreen_Health.xlsx",
+    "bytes": 81840
+   },
+   {
+    "label": "Census CSV",
+    "file": "H4_Evergreen_Health_census.csv",
+    "bytes": 82528
+   }
+  ],
+  "H5": [
+   {
+    "label": "Plan summary",
+    "file": "H5_Atlas_Retail.docx",
+    "bytes": 37736
+   },
+   {
+    "label": "Census and expected results",
+    "file": "H5_Atlas_Retail.xlsx",
+    "bytes": 80360
+   },
+   {
+    "label": "Census CSV",
+    "file": "H5_Atlas_Retail_census.csv",
+    "bytes": 75719
+   }
+  ],
+  "R1": [
+   {
+    "label": "Plan summary",
+    "file": "R1_Harborview_Logistics.docx",
+    "bytes": 37578
+   },
+   {
+    "label": "Census and expected results",
+    "file": "R1_Harborview_Logistics.xlsx",
+    "bytes": 80833
+   },
+   {
+    "label": "Census CSV",
+    "file": "R1_Harborview_Logistics_census.csv",
+    "bytes": 74731
+   }
+  ],
+  "R2": [
+   {
+    "label": "Plan summary",
+    "file": "R2_Summit_Software.docx",
+    "bytes": 37555
+   },
+   {
+    "label": "Census and expected results",
+    "file": "R2_Summit_Software.xlsx",
+    "bytes": 80483
+   },
+   {
+    "label": "Census CSV",
+    "file": "R2_Summit_Software_census.csv",
+    "bytes": 74631
+   }
+  ],
+  "R3": [
+   {
+    "label": "Plan summary",
+    "file": "R3_Cedar_Valley_Health_System.docx",
+    "bytes": 37506
+   },
+   {
+    "label": "Census and expected results",
+    "file": "R3_Cedar_Valley_Health_System.xlsx",
+    "bytes": 80901
+   },
+   {
+    "label": "Census CSV",
+    "file": "R3_Cedar_Valley_Health_System_census.csv",
+    "bytes": 76467
+   }
+  ],
+  "R4": [
+   {
+    "label": "Plan summary",
+    "file": "R4_Pinnacle_Professional_Services.docx",
+    "bytes": 37600
+   },
+   {
+    "label": "Census and expected results",
+    "file": "R4_Pinnacle_Professional_Services.xlsx",
+    "bytes": 84299
+   },
+   {
+    "label": "Census CSV",
+    "file": "R4_Pinnacle_Professional_Services_census.csv",
+    "bytes": 78111
+   }
+  ],
+  "R5": [
+   {
+    "label": "Plan summary",
+    "file": "R5_Redwood_Retail_Group.docx",
+    "bytes": 37595
+   },
+   {
+    "label": "Census and expected results",
+    "file": "R5_Redwood_Retail_Group.xlsx",
+    "bytes": 79001
+   },
+   {
+    "label": "Census CSV",
+    "file": "R5_Redwood_Retail_Group_census.csv",
+    "bytes": 75914
+   }
+  ]
+ }
+}

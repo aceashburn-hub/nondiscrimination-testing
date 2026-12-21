@@ -1,0 +1,501 @@
+Employee_ID,Job_Class,Gender,Race_Ethnicity,Age,Disability_Self_ID,Hire_Date,Years_of_Service,Employment_Status,Hours_Per_Week,Location,Union_CBA,Compensation_2026,Compensation_2025,Ownership_Pct,Officer,Family_of_5pct_Owner,HCE,Key_Employee,HCI_105h,Excludable_105h,HCE_125,Eligible,Plan_Option,Coverage_Tier,Total_Premium_$,Employer_Premium_$,Employee_Premium_$,Employer_HSA_$,FSA_Election_$,Enrolled,Cafeteria_NonTaxable_$
+E0001,Hourly Operations,Male,Black or African American,26,N,2026-03-12,0.8,Full-time,40,Plant 1,N,41110,38850,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Spouse,18860,12259,6601,0,0,Y,12259
+E0002,Hourly Operations,Female,White,29,N,2026-10-27,0.18,Full-time,42,Plant 1,N,34730,33010,0,N,N,N,N,N,Y,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0003,Professional/Technical,Male,White,27,N,2017-12-31,9,Full-time,40,Plant 2,N,113310,108500,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,1200,Y,8190
+E0004,Senior Management,Female,White,65,N,1985-12-19,41.03,Full-time,40,Plant 1,N,197790,192590,1.5,Y,N,Y,Y,Y,N,Y,Y,,,0,0,0,0,2750,N,2750
+E0005,Administrative,Male,White,70,N,2017-05-14,9.63,Full-time,37.5,Plant 1,N,50930,48740,0,N,Y,Y,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0006,Professional/Technical,Male,White,39,Y,2009-08-19,17.37,Full-time,40,Plant 1,N,124160,120650,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0007,Administrative,Female,Black or African American,58,N,2026-09-25,0.27,Full-time,40,Plant 2,N,58200,56280,0,N,N,N,N,N,Y,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0008,Supervisor,Female,White,43,N,2025-11-15,1.13,Full-time,40,HQ,N,92180,87650,0,N,N,N,N,Y,Y,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0009,Hourly Operations,Male,White,36,N,2024-10-23,2.19,Part-time,20,HQ,N,23890,22740,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0010,Professional/Technical,Male,White,31,N,2026-06-01,0.58,Full-time,40,Plant 1,N,104660,101800,0,N,N,N,N,Y,Y,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0011,Supervisor,Male,White,58,N,2017-10-30,9.17,Full-time,40,Plant 1,N,64830,62590,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,0,Y,16456
+E0012,Hourly Operations,Female,White,42,N,2026-11-23,0.1,Full-time,40,Plant 2,N,35810,33890,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0013,Hourly Operations,Male,White,38,N,2021-10-22,5.19,Full-time,37.5,HQ,N,44900,42480,0,N,N,N,N,N,N,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0014,Hourly Operations,Female,Hispanic or Latino,25,N,2020-01-01,7,Full-time,37.5,HQ,N,35810,34060,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,2750,N,2750
+E0015,Hourly Operations,Male,Two or More Races,27,N,2026-06-16,0.54,Part-time,29,Plant 2,N,21260,20820,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0016,Executive,Male,White,51,N,2019-08-31,7.33,Full-time,42,Plant 2,N,396580,382140,22,Y,N,Y,Y,Y,N,Y,Y,,,0,0,0,0,0,N,0
+E0017,Hourly Operations,Female,Hispanic or Latino,33,N,2021-07-02,5.5,Full-time,37.5,Plant 2,N,34010,32310,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0018,Hourly Operations,Male,White,41,N,2010-02-13,16.88,Full-time,37.5,Plant 2,N,41170,39720,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0019,Administrative,Female,White,18,N,2026-12-13,0.05,Full-time,42,HQ,N,46220,44740,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0020,Administrative,Female,White,27,N,2017-12-31,9,Full-time,40,HQ,N,50130,48420,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0021,Hourly Operations,Male,White,38,N,2026-11-28,0.09,Full-time,37.5,HQ,N,31140,30450,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0022,Executive,Male,White,53,N,2026-08-23,0.36,Full-time,40,HQ,N,341080,325920,12,Y,N,Y,Y,Y,Y,Y,Y,PPO,Family,27140,17641,9499,0,600,Y,18241
+E0023,Administrative,Female,Hispanic or Latino,48,Y,2022-03-31,4.75,Full-time,37.5,Plant 1,N,63490,61590,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0024,Professional/Technical,Female,White,30,N,2024-09-26,2.26,Full-time,40,Plant 1,N,115850,112280,0,N,N,N,N,Y,Y,N,Y,HDHP/HSA,Employee + Child(ren),14040,9126,4914,1500,0,Y,10626
+E0025,Hourly Operations,Female,Hispanic or Latino,41,N,2015-09-14,11.3,Part-time,25,HQ,N,27580,26910,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0026,Hourly Operations,Female,Black or African American,53,N,2021-10-29,5.17,Part-time,29,HQ,N,30310,29110,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0027,Supervisor,Male,White,58,N,2020-02-02,6.91,Full-time,40,Plant 1,N,70150,66980,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee + Spouse,15990,10394,5596,1500,0,Y,11894
+E0028,Professional/Technical,Female,Asian,50,N,2026-05-17,0.62,Full-time,42,HQ,N,139600,132710,0,N,N,N,N,Y,Y,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0029,Supervisor,Male,White,43,N,2023-12-02,3.08,Full-time,40,Plant 1,N,78950,76800,0,N,N,N,N,N,N,N,Y,PPO,Employee + Spouse,18860,12259,6601,0,600,Y,12859
+E0030,Hourly Operations,Male,Hispanic or Latino,43,N,2022-02-28,4.84,Full-time,40,Plant 1,N,38160,36530,0,N,N,N,N,N,N,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0031,Hourly Operations,Female,White,18,N,2026-12-13,0.05,Full-time,40,HQ,N,41370,40320,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0032,Hourly Operations,Male,Hispanic or Latino,20,N,2024-12-31,2,Full-time,40,HQ,N,45710,43820,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0033,Supervisor,Male,White,26,N,2018-12-31,8,Full-time,40,Plant 1,N,88170,83920,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0034,Supervisor,Male,Hispanic or Latino,52,N,2025-04-30,1.67,Full-time,40,HQ,N,62680,61360,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0035,Executive,Male,White,58,N,2025-05-25,1.6,Full-time,42,Plant 2,N,360770,346430,6.5,Y,N,Y,Y,Y,Y,Y,Y,,,0,0,0,0,2000,N,2000
+E0036,Hourly Operations,Female,White,18,N,2026-12-13,0.05,Full-time,37.5,Plant 1,N,33650,32630,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0037,Hourly Operations,Male,Hispanic or Latino,22,N,2024-06-09,2.56,Full-time,42,HQ,N,36010,34890,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0038,Hourly Operations,Female,Hispanic or Latino,39,N,2023-06-18,3.54,Full-time,40,Plant 2,N,34920,33800,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,0,Y,16456
+E0039,Supervisor,Female,Hispanic or Latino,41,N,2011-12-01,15.08,Full-time,42,Plant 2,N,64060,62270,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9200,7360,1840,0,600,Y,7960
+E0040,Professional/Technical,Male,Asian,48,N,2020-01-25,6.93,Full-time,40,Plant 2,N,106330,101080,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,0,Y,16456
+E0041,Hourly Operations,Male,Hispanic or Latino,23,N,2025-12-28,1.01,Part-time,27,Plant 2,N,38990,37330,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0042,Administrative,Female,Hispanic or Latino,34,N,2025-01-09,1.97,Full-time,40,HQ,N,45110,44020,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0043,Hourly Operations,Female,White,30,N,2022-11-27,4.09,Part-time,24,Plant 2,N,28290,26820,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0044,Administrative,Female,Hispanic or Latino,65,N,1997-04-09,29.73,Full-time,40,Plant 1,N,60510,58850,0,N,N,N,N,N,N,N,Y,PPO,Employee + Spouse,18860,12259,6601,0,0,Y,12259
+E0045,Administrative,Male,White,27,N,2017-12-31,9,Full-time,42,HQ,N,53620,51560,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0046,Hourly Operations,Male,White,41,Y,2016-09-24,10.27,Part-time,25,Plant 1,N,24830,23520,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0047,Professional/Technical,Male,Hispanic or Latino,47,N,2013-03-02,13.83,Full-time,42,Plant 1,N,102740,100550,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,2000,Y,8990
+E0048,Professional/Technical,Male,White,46,N,2022-08-04,4.41,Full-time,40,Plant 2,N,108020,105320,0,N,N,N,N,Y,N,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0049,Senior Management,Male,Asian,39,N,2014-10-13,12.22,Full-time,42,HQ,N,225290,220830,1.5,Y,N,Y,Y,Y,N,Y,Y,PPO,Employee + Child(ren),16560,10764,5796,0,0,Y,10764
+E0050,Hourly Operations,Female,Black or African American,32,N,2023-03-13,3.8,Full-time,40,HQ,N,37220,35980,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0051,Administrative,Male,Black or African American,19,N,2025-12-31,1,Full-time,42,HQ,N,58590,56610,0,N,N,N,N,N,Y,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0052,Hourly Operations,Male,Black or African American,36,N,2018-07-22,8.44,Full-time,40,Plant 1,N,31890,30480,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9200,7360,1840,0,1200,Y,8560
+E0053,Hourly Operations,Male,White,18,N,2026-12-13,0.05,Full-time,40,Plant 1,N,47360,46080,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0054,Senior Management,Female,White,50,N,2025-08-25,1.35,Full-time,40,Plant 2,N,188080,184050,0,Y,N,Y,N,Y,Y,Y,Y,PPO,Employee + Spouse,18860,12259,6601,0,0,Y,12259
+E0055,Professional/Technical,Female,Hispanic or Latino,18,N,2026-12-13,0.05,Full-time,42,Plant 2,N,90700,87100,0,N,N,N,N,Y,Y,N,N,,,0,0,0,0,0,N,0
+E0056,Supervisor,Male,White,29,N,2019-06-07,7.57,Full-time,40,HQ,N,86570,84050,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0057,Supervisor,Male,Two or More Races,33,N,2026-09-29,0.25,Full-time,37.5,Plant 2,N,83680,79660,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0058,Supervisor,Male,White,53,N,2019-11-30,7.09,Full-time,37.5,HQ,N,69290,67350,0,N,N,N,N,N,N,N,Y,PPO,Employee + Spouse,18860,12259,6601,0,0,Y,12259
+E0059,Administrative,Female,White,30,N,2024-11-25,2.1,Full-time,37.5,Plant 1,N,38980,38200,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,0,Y,16456
+E0060,Professional/Technical,Female,White,42,N,2011-12-07,15.07,Full-time,42,Plant 1,N,112290,108210,0,N,N,N,N,Y,N,N,Y,PPO,Employee + Spouse,18860,12259,6601,0,600,Y,12859
+E0061,Senior Management,Female,White,56,N,2020-10-15,6.21,Full-time,37.5,HQ,N,198080,190550,0,Y,N,Y,N,Y,N,Y,Y,PPO,Employee + Spouse,18860,12259,6601,0,3400,Y,15659
+E0062,Administrative,Male,White,45,N,2011-12-19,15.03,Full-time,37.5,HQ,N,49410,48120,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,600,Y,17056
+E0063,Supervisor,Female,Hispanic or Latino,36,N,2021-12-09,5.06,Full-time,40,HQ,N,64720,62150,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0064,Hourly Operations,Male,White,28,N,2016-12-31,10,Full-time,37.5,Plant 2,N,35440,33710,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,600,N,600
+E0065,Hourly Operations,Female,Black or African American,56,N,2023-02-01,3.91,Full-time,37.5,HQ,N,58890,55780,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,2750,Y,19206
+E0066,Administrative,Female,Hispanic or Latino,25,N,2023-01-10,3.97,Full-time,40,Plant 1,N,51680,50120,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0067,Hourly Operations,Female,Hispanic or Latino,39,N,2025-01-19,1.95,Full-time,40,Plant 1,N,56530,53840,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0068,Administrative,Female,Black or African American,43,N,2026-01-25,0.93,Full-time,37.5,HQ,N,58660,56860,0,N,N,N,N,N,Y,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0069,Administrative,Female,White,46,N,2015-03-13,11.8,Full-time,40,HQ,N,61650,59940,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9200,7360,1840,0,2000,Y,9360
+E0070,Hourly Operations,Male,Hispanic or Latino,63,N,2025-01-25,1.93,Full-time,42,Plant 1,N,31740,30240,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,0,Y,16456
+E0071,Hourly Operations,Female,White,37,N,2021-06-03,5.58,Full-time,40,HQ,N,45570,44310,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0072,Executive,Female,White,52,N,2003-05-20,23.62,Full-time,40,Plant 1,N,392970,383090,0,Y,N,Y,Y,Y,N,Y,Y,PPO,Employee + Spouse,18860,12259,6601,0,0,Y,12259
+E0073,Supervisor,Female,White,42,Y,2023-07-23,3.44,Full-time,40,HQ,N,63560,60960,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0074,Administrative,Female,Hispanic or Latino,40,N,2021-08-26,5.35,Full-time,40,Plant 1,N,59820,57240,0,N,N,N,N,N,N,N,Y,PPO,Family,27140,17641,9499,0,600,Y,18241
+E0075,Hourly Operations,Male,White,25,N,2023-11-12,3.13,Full-time,42,Plant 2,N,57560,54440,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0076,Professional/Technical,Male,Black or African American,37,N,2012-03-31,14.75,Full-time,40,Plant 2,N,105890,102320,0,N,N,N,N,Y,N,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0077,Hourly Operations,Male,Black or African American,20,N,2025-03-31,1.75,Full-time,40,Plant 1,N,30940,29370,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,600,N,600
+E0078,Hourly Operations,Female,Black or African American,26,N,2025-10-12,1.22,Full-time,40,HQ,N,48260,45830,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0079,Administrative,Female,Asian,47,N,2023-02-13,3.88,Full-time,37.5,Plant 2,N,49310,46900,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,0,Y,16456
+E0080,Hourly Operations,Female,Black or African American,39,N,2023-05-24,3.61,Full-time,42,Plant 2,N,34690,32770,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0081,Hourly Operations,Female,Black or African American,48,N,2025-05-17,1.62,Full-time,40,Plant 2,N,33880,32460,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee + Spouse,15990,10394,5596,1500,0,Y,11894
+E0082,Professional/Technical,Male,White,22,N,2026-05-23,0.61,Full-time,40,HQ,N,138230,131070,0,N,N,N,N,Y,Y,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,0,Y,16456
+E0083,Hourly Operations,Female,White,44,N,2025-09-18,1.28,Full-time,40,Plant 1,N,34830,33560,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0084,Senior Management,Male,White,51,N,2010-04-08,16.73,Full-time,37.5,HQ,N,230900,222550,0,Y,N,Y,N,Y,N,Y,Y,HDHP/HSA,Employee + Spouse,15990,10394,5596,1500,3400,Y,15294
+E0085,Hourly Operations,Male,Black or African American,32,N,2024-07-26,2.43,Full-time,40,Plant 1,N,38820,37880,0,N,N,N,N,N,Y,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0086,Hourly Operations,Male,White,22,N,2023-05-05,3.66,Full-time,40,Plant 1,N,37580,36220,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0087,Administrative,Male,White,63,N,2011-07-12,15.47,Full-time,40,HQ,N,41320,39280,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0088,Administrative,Female,White,56,N,2008-03-20,18.78,Full-time,40,Plant 2,N,58660,56510,0,N,N,N,N,N,N,N,Y,PPO,Family,27140,17641,9499,0,600,Y,18241
+E0089,Administrative,Male,Hispanic or Latino,36,N,2021-10-26,5.18,Full-time,42,HQ,N,51050,49610,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee + Spouse,15990,10394,5596,1500,0,Y,11894
+E0090,Supervisor,Female,White,49,N,2020-04-19,6.7,Full-time,37.5,Plant 2,N,86570,82470,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,600,Y,17056
+E0091,Administrative,Female,White,37,N,2024-07-04,2.49,Full-time,40,Plant 1,N,65050,63090,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Child(ren),16560,10764,5796,0,1200,Y,11964
+E0092,Hourly Operations,Female,White,45,N,2022-09-08,4.31,Full-time,40,Plant 2,N,45520,44300,0,N,N,N,N,N,N,N,Y,PPO,Employee + Spouse,18860,12259,6601,0,2750,Y,15009
+E0093,Senior Management,Male,White,47,Y,2009-08-27,17.34,Full-time,37.5,HQ,N,151600,147580,0,Y,N,N,N,Y,N,Y,Y,PPO,Family,27140,17641,9499,0,3400,Y,21041
+E0094,Professional/Technical,Female,White,18,N,2026-12-13,0.05,Full-time,40,HQ,N,128050,122980,0,N,N,N,N,Y,Y,N,N,,,0,0,0,0,0,N,0
+E0095,Administrative,Female,White,40,N,2014-06-21,12.53,Full-time,37.5,Plant 2,N,65390,64080,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9200,7360,1840,0,2000,Y,9360
+E0096,Executive,Female,White,58,N,2020-09-14,6.29,Full-time,40,Plant 2,N,478190,463930,0,Y,N,Y,Y,Y,N,Y,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0097,Hourly Operations,Female,Black or African American,35,N,2024-05-29,2.59,Full-time,40,Plant 2,N,46340,45180,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,2000,N,2000
+E0098,Hourly Operations,Male,Black or African American,33,N,2024-02-12,2.88,Full-time,40,Plant 2,N,43220,40890,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0099,Hourly Operations,Male,Hispanic or Latino,33,N,2019-01-27,7.93,Full-time,42,Plant 1,N,36280,34410,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0100,Professional/Technical,Male,Asian,27,N,2022-10-24,4.19,Full-time,40,Plant 2,N,123620,120990,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,0,N,0
+E0101,Hourly Operations,Female,Hispanic or Latino,30,N,2025-12-08,1.06,Full-time,40,Plant 2,N,41860,40170,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0102,Hourly Operations,Male,White,48,N,2026-05-05,0.66,Full-time,42,Plant 2,N,33290,32470,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,2000,N,2000
+E0103,Hourly Operations,Male,Black or African American,47,N,2023-04-15,3.71,Full-time,40,HQ,N,42910,40900,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,1200,N,1200
+E0104,Hourly Operations,Female,Black or African American,18,N,2026-12-13,0.05,Full-time,40,Plant 2,N,39020,37070,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0105,Professional/Technical,Female,White,43,N,2024-12-31,2,Full-time,42,Plant 2,N,120850,116980,0,N,N,N,N,Y,Y,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,0,Y,16456
+E0106,Hourly Operations,Female,White,26,N,2024-11-12,2.13,Full-time,40,Plant 1,N,43090,41940,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,9200,7360,1840,0,2000,Y,9360
+E0107,Hourly Operations,Male,White,18,N,2026-12-13,0.05,Full-time,42,Plant 1,N,31120,30040,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0108,Supervisor,Male,White,41,N,2024-02-19,2.86,Full-time,37.5,Plant 1,N,76870,74710,0,N,N,N,N,N,Y,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0109,Hourly Operations,Male,Hispanic or Latino,44,N,2022-08-21,4.36,Full-time,42,Plant 2,N,32670,31070,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0110,Administrative,Female,Hispanic or Latino,47,N,2021-08-04,5.41,Full-time,40,HQ,N,61330,57950,0,N,N,N,N,N,N,N,Y,PPO,Family,27140,17641,9499,0,600,Y,18241
+E0111,Hourly Operations,Female,Hispanic or Latino,19,N,2025-12-31,1,Full-time,40,HQ,N,45520,43410,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0112,Hourly Operations,Female,White,28,N,2022-05-31,4.59,Full-time,40,Plant 2,N,32380,31410,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0113,Administrative,Female,Hispanic or Latino,65,N,2024-09-23,2.27,Full-time,42,Plant 2,N,55460,54010,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0114,Professional/Technical,Male,Black or African American,27,N,2017-12-31,9,Full-time,37.5,Plant 1,N,128820,124090,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0115,Hourly Operations,Male,Hispanic or Latino,36,N,2024-02-19,2.86,Full-time,37.5,Plant 1,N,37570,35450,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,0,Y,16456
+E0116,Administrative,Female,Hispanic or Latino,49,N,2019-04-23,7.69,Full-time,40,HQ,N,55490,53640,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0117,Hourly Operations,Female,White,23,Y,2025-05-21,1.61,Part-time,18,Plant 1,N,18790,18070,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0118,Supervisor,Female,White,52,N,2013-02-25,13.85,Full-time,37.5,Plant 1,N,86580,84650,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0119,Administrative,Male,White,45,N,2017-09-14,9.3,Full-time,40,Plant 1,N,54930,53820,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee + Spouse,15990,10394,5596,1500,0,Y,11894
+E0120,Hourly Operations,Female,White,35,N,2015-12-06,11.07,Full-time,40,Plant 2,N,43290,41110,0,N,N,N,N,N,N,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0121,Hourly Operations,Male,White,39,N,2020-06-18,6.54,Full-time,37.5,HQ,N,49720,47330,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0122,Hourly Operations,Female,Hispanic or Latino,55,N,2024-10-18,2.2,Full-time,42,Plant 1,N,47830,46720,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0123,Hourly Operations,Female,Black or African American,44,N,2023-08-26,3.35,Full-time,40,Plant 1,N,30160,28610,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9200,7360,1840,0,2750,Y,10110
+E0124,Administrative,Female,Black or African American,46,N,2010-01-30,16.92,Full-time,40,Plant 1,N,49630,48550,0,N,N,N,N,N,N,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0125,Hourly Operations,Female,Hispanic or Latino,36,N,2024-03-16,2.79,Seasonal,37,HQ,N,41390,40170,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0126,Hourly Operations,Male,Black or African American,27,N,2024-09-20,2.28,Full-time,37.5,HQ,N,42920,40640,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,600,Y,7590
+E0127,Professional/Technical,Male,White,24,N,2020-12-31,6,Full-time,42,HQ,N,127380,124870,0,N,N,N,N,Y,Y,N,Y,,,0,0,0,0,0,N,0
+E0128,Hourly Operations,Female,Hispanic or Latino,25,N,2026-09-28,0.26,Full-time,37.5,Plant 2,N,42280,41070,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0129,Hourly Operations,Female,Black or African American,20,N,2024-12-31,2,Full-time,40,Plant 2,N,33730,32120,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,9200,7360,1840,0,2750,Y,10110
+E0130,Supervisor,Male,Hispanic or Latino,45,N,2025-06-09,1.56,Full-time,40,Plant 2,N,78030,75040,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Spouse,18860,12259,6601,0,0,Y,12259
+E0131,Hourly Operations,Male,Black or African American,18,N,2026-12-13,0.05,Full-time,40,HQ,N,43350,41180,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0132,Supervisor,Male,White,46,Y,2023-03-03,3.83,Full-time,40,Plant 2,N,80360,76140,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0133,Professional/Technical,Female,White,32,N,2024-08-25,2.35,Full-time,37.5,HQ,N,103640,100960,0,N,N,N,N,Y,Y,N,Y,,,0,0,0,0,0,N,0
+E0134,Professional/Technical,Male,White,62,Y,2021-07-06,5.49,Full-time,37.5,HQ,N,133150,129220,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,0,N,0
+E0135,Administrative,Female,White,45,N,2024-03-11,2.81,Full-time,40,Plant 1,N,51720,48960,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,2750,Y,19206
+E0136,Supervisor,Female,White,44,Y,2024-12-23,2.02,Full-time,40,Plant 2,N,75580,73270,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Child(ren),16560,10764,5796,0,0,Y,10764
+E0137,Hourly Operations,Female,Hispanic or Latino,45,N,2024-10-04,2.24,Full-time,40,Plant 2,N,45920,44130,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Spouse,18860,12259,6601,0,0,Y,12259
+E0138,Hourly Operations,Female,White,41,N,2025-11-14,1.13,Full-time,37.5,HQ,N,38020,36570,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0139,Hourly Operations,Male,Black or African American,44,N,2013-10-22,13.19,Full-time,42,Plant 2,N,37660,35950,0,N,N,N,N,N,N,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0140,Professional/Technical,Female,White,33,N,2026-10-17,0.21,Full-time,42,HQ,N,107390,104770,0,N,N,N,N,Y,Y,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0141,Hourly Operations,Male,Hispanic or Latino,31,N,2025-03-04,1.83,Full-time,42,Plant 2,N,43310,41650,0,N,N,N,N,N,Y,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0142,Professional/Technical,Female,Black or African American,37,N,2021-06-12,5.55,Full-time,40,Plant 2,N,91540,87800,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0143,Hourly Operations,Male,White,24,N,2025-06-26,1.51,Full-time,40,HQ,N,44200,43170,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0144,Hourly Operations,Female,Hispanic or Latino,41,N,2021-12-31,5,Full-time,42,Plant 2,N,48710,46120,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0145,Executive,Male,White,59,N,2016-12-10,10.06,Full-time,42,HQ,N,332300,318180,0,Y,N,Y,Y,Y,N,Y,Y,HDHP/HSA,Family,23010,14956,8054,1500,0,Y,16456
+E0146,Supervisor,Female,White,42,N,2010-02-27,16.84,Full-time,40,Plant 1,N,75620,73450,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,0,Y,16456
+E0147,Administrative,Female,White,24,N,2025-10-17,1.2,Full-time,40,Plant 1,N,42580,40650,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0148,Hourly Operations,Male,White,44,Y,2018-12-23,8.02,Part-time,21,Plant 2,N,21710,21060,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0149,Hourly Operations,Male,White,35,N,2024-04-26,2.68,Full-time,40,HQ,N,43000,42020,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0150,Administrative,Female,White,37,N,2025-10-12,1.22,Full-time,42,Plant 2,N,69400,66090,0,N,N,N,N,N,Y,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0151,Hourly Operations,Male,Asian,23,N,2021-12-31,5,Full-time,40,HQ,N,40440,39440,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0152,Professional/Technical,Male,White,45,N,2024-03-08,2.81,Full-time,40,HQ,N,89930,86440,0,N,N,N,N,Y,Y,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0153,Hourly Operations,Male,White,32,N,2024-11-12,2.13,Part-time,15,Plant 2,N,14160,13650,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0154,Supervisor,Female,White,37,N,2020-12-27,6.01,Full-time,40,HQ,N,91380,86440,0,N,N,N,N,Y,N,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0155,Professional/Technical,Male,White,42,N,2025-12-16,1.04,Full-time,40,Plant 2,N,107850,104200,0,N,N,N,N,Y,Y,N,Y,PPO,Employee + Child(ren),16560,10764,5796,0,0,Y,10764
+E0156,Senior Management,Male,Hispanic or Latino,58,N,2024-12-29,2,Full-time,37.5,Plant 2,N,219170,212930,0,Y,N,Y,N,Y,Y,Y,Y,HDHP/HSA,Employee + Child(ren),14040,9126,4914,1500,0,Y,10626
+E0157,Hourly Operations,Male,Black or African American,24,N,2024-12-26,2.01,Full-time,37.5,HQ,N,34410,33050,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,9200,7360,1840,0,600,Y,7960
+E0158,Hourly Operations,Male,White,21,N,2024-06-12,2.55,Full-time,40,Plant 2,N,49100,47320,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee + Spouse,15990,10394,5596,1500,0,Y,11894
+E0159,Administrative,Female,White,40,N,2023-09-24,3.27,Full-time,40,Plant 2,N,51790,49520,0,N,N,N,N,N,N,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0160,Professional/Technical,Male,White,38,N,2020-11-04,6.15,Full-time,40,HQ,N,150710,146740,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,9200,7360,1840,0,1200,Y,8560
+E0161,Hourly Operations,Female,Hispanic or Latino,45,N,2024-05-14,2.63,Full-time,40,Plant 1,N,55180,52360,0,N,N,N,N,N,Y,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0162,Professional/Technical,Female,Black or African American,42,N,2007-04-24,19.69,Full-time,37.5,Plant 1,N,102050,99270,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,9200,7360,1840,0,2000,Y,9360
+E0163,Hourly Operations,Female,White,20,N,2026-08-08,0.4,Full-time,40,Plant 1,N,51680,49970,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,0,Y,16456
+E0164,Supervisor,Female,White,35,N,2025-03-01,1.83,Full-time,40,Plant 2,N,74350,72260,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Child(ren),16560,10764,5796,0,0,Y,10764
+E0165,Hourly Operations,Male,Hispanic or Latino,27,N,2019-02-21,7.86,Full-time,37.5,Plant 1,N,43090,41460,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,2000,N,2000
+E0166,Professional/Technical,Female,Black or African American,18,N,2026-12-13,0.05,Full-time,40,Plant 1,N,124260,119220,0,N,N,N,N,Y,Y,N,N,,,0,0,0,0,0,N,0
+E0167,Hourly Operations,Female,Asian,38,N,2026-06-02,0.58,Full-time,40,Plant 1,N,33280,31870,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee + Spouse,15990,10394,5596,1500,0,Y,11894
+E0168,Hourly Operations,Male,White,39,N,2021-09-08,5.31,Full-time,40,Plant 1,N,34190,32970,0,N,N,N,N,N,N,N,Y,PPO,Employee + Spouse,18860,12259,6601,0,0,Y,12259
+E0169,Hourly Operations,Female,Black or African American,44,N,2024-04-16,2.71,Full-time,37.5,Plant 2,N,46420,44330,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0170,Professional/Technical,Female,Hispanic or Latino,57,N,2025-09-23,1.27,Full-time,40,Plant 1,N,105620,100530,0,N,N,N,N,Y,Y,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0171,Professional/Technical,Male,White,26,N,2025-10-07,1.23,Full-time,40,Plant 1,N,115760,111480,0,N,N,N,N,Y,Y,N,Y,,,0,0,0,0,600,N,600
+E0172,Hourly Operations,Male,White,19,N,2026-08-16,0.38,Full-time,42,Plant 1,N,42040,40800,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0173,Professional/Technical,Female,Hispanic or Latino,40,N,2019-09-29,7.26,Full-time,37.5,Plant 2,N,94710,90060,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Employee + Spouse,15990,10394,5596,1500,0,Y,11894
+E0174,Supervisor,Male,Hispanic or Latino,50,N,2011-05-06,15.66,Full-time,40,Plant 2,N,82290,78780,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee + Spouse,15990,10394,5596,1500,0,Y,11894
+E0175,Executive,Male,White,60,N,2008-06-22,18.52,Full-time,42,Plant 2,N,461870,437950,0,Y,N,Y,Y,Y,N,Y,Y,PPO,Employee + Spouse,18860,12259,6601,0,600,Y,12859
+E0176,Hourly Operations,Female,White,34,N,2023-11-24,3.1,Full-time,40,HQ,N,43660,42710,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0177,Executive,Male,White,55,N,2014-05-11,12.64,Full-time,42,Plant 2,N,379860,368490,0,Y,N,Y,Y,Y,N,Y,Y,HDHP/HSA,Employee + Spouse,15990,10394,5596,1500,2000,Y,13894
+E0178,Hourly Operations,Male,White,33,N,2026-04-02,0.75,Full-time,40,Plant 2,N,33080,32220,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0179,Hourly Operations,Male,White,41,N,2025-10-20,1.2,Full-time,40,HQ,N,40630,39200,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee + Child(ren),14040,9126,4914,1500,0,Y,10626
+E0180,Hourly Operations,Female,Hispanic or Latino,29,N,2025-05-20,1.62,Full-time,37.5,HQ,N,35210,33720,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,9200,7360,1840,0,600,Y,7960
+E0181,Hourly Operations,Male,Hispanic or Latino,46,Y,2020-02-05,6.9,Full-time,42,Plant 2,N,39800,38650,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0182,Administrative,Female,Black or African American,43,N,2019-01-08,7.98,Full-time,40,Plant 2,N,57120,55050,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,1200,N,1200
+E0183,Hourly Operations,Female,Black or African American,34,N,2025-11-11,1.14,Full-time,40,Plant 1,N,46860,44580,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0184,Administrative,Female,White,49,N,2017-03-11,9.81,Full-time,42,Plant 2,N,59600,56950,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0185,Hourly Operations,Female,Hispanic or Latino,37,N,2026-12-13,0.05,Part-time,18,HQ,N,18890,18200,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0186,Supervisor,Female,White,53,N,2009-02-23,17.85,Full-time,37.5,HQ,N,100370,98180,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0187,Senior Management,Female,Black or African American,59,N,2021-03-13,5.8,Full-time,40,HQ,N,218360,211830,0,Y,N,Y,N,Y,N,Y,Y,,,0,0,0,0,3400,N,3400
+E0188,Administrative,Female,Hispanic or Latino,46,N,2025-06-19,1.53,Full-time,37.5,Plant 2,N,52610,50710,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,0,Y,16456
+E0189,Hourly Operations,Female,White,31,N,2025-04-06,1.74,Full-time,40,HQ,N,44870,43620,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0190,Hourly Operations,Female,White,32,N,2024-06-21,2.53,Seasonal,39,Plant 1,N,34490,33120,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0191,Hourly Operations,Female,Black or African American,37,N,2025-05-24,1.6,Full-time,40,Plant 1,N,30260,29380,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee + Spouse,15990,10394,5596,1500,0,Y,11894
+E0192,Professional/Technical,Male,White,30,N,2025-10-13,1.22,Full-time,40,Plant 1,N,105790,102610,0,N,N,N,N,Y,Y,N,Y,PPO,Family,27140,17641,9499,0,600,Y,18241
+E0193,Supervisor,Male,White,44,N,2024-03-24,2.77,Full-time,40,HQ,N,69820,66860,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,9200,7360,1840,0,600,Y,7960
+E0194,Senior Management,Male,White,46,N,2022-01-07,4.98,Full-time,40,Plant 1,N,185260,180120,0,N,N,Y,N,Y,N,Y,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0195,Professional/Technical,Male,Hispanic or Latino,34,N,2026-02-21,0.86,Full-time,40,Plant 1,N,116120,112260,0,N,N,N,N,Y,Y,N,Y,PPO,Employee + Spouse,18860,12259,6601,0,2000,Y,14259
+E0196,Hourly Operations,Female,Black or African American,33,N,2019-02-21,7.86,Full-time,40,HQ,N,37360,36600,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0197,Supervisor,Female,Hispanic or Latino,39,N,2026-12-04,0.07,Full-time,40,Plant 1,N,51480,49250,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0198,Hourly Operations,Female,Black or African American,40,N,2024-12-27,2.01,Full-time,37.5,Plant 2,N,34320,32690,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0199,Administrative,Female,Black or African American,46,N,2019-05-18,7.62,Full-time,37.5,HQ,N,59160,57130,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee + Spouse,15990,10394,5596,1500,0,Y,11894
+E0200,Hourly Operations,Male,White,29,N,2019-09-14,7.3,Full-time,40,HQ,N,39900,37730,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9200,7360,1840,0,600,Y,7960
+E0201,Hourly Operations,Female,White,44,N,2023-07-10,3.48,Full-time,40,HQ,N,44500,42930,0,N,N,N,N,N,N,N,Y,PPO,Family,27140,17641,9499,0,600,Y,18241
+E0202,Administrative,Female,White,50,N,2026-09-10,0.31,Full-time,40,Plant 2,N,51630,48960,0,N,N,N,N,N,Y,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0203,Supervisor,Male,Hispanic or Latino,48,N,2020-11-12,6.13,Full-time,40,Plant 2,N,87820,85320,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0204,Executive,Male,White,47,N,2023-01-08,3.98,Full-time,37.5,Plant 2,N,374380,353440,0,Y,N,Y,Y,Y,N,Y,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0205,Supervisor,Male,White,36,N,2021-08-02,5.41,Full-time,37.5,Plant 1,N,65430,62400,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0206,Hourly Operations,Female,Hispanic or Latino,33,N,2024-02-23,2.85,Full-time,40,Plant 2,N,29450,28330,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Spouse,18860,12259,6601,0,1200,Y,13459
+E0207,Hourly Operations,Female,Black or African American,28,N,2022-01-14,4.96,Part-time,28,Plant 2,N,27820,26910,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0208,Administrative,Female,White,32,N,2026-04-19,0.7,Full-time,37.5,HQ,N,55540,54080,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,0,Y,16456
+E0209,Supervisor,Male,Hispanic or Latino,37,N,2011-01-10,15.97,Full-time,42,Plant 2,N,75150,73490,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0210,Hourly Operations,Male,Black or African American,28,N,2022-07-14,4.47,Full-time,40,Plant 2,N,38960,37510,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0211,Supervisor,Male,Asian,43,N,2012-01-22,14.94,Full-time,40,Plant 1,N,84510,82480,0,N,N,N,N,N,N,N,Y,PPO,Family,27140,17641,9499,0,600,Y,18241
+E0212,Hourly Operations,Male,White,26,N,2021-09-20,5.28,Full-time,37.5,Plant 1,N,39090,38130,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0213,Administrative,Female,White,22,N,2022-12-31,4,Full-time,40,HQ,N,57610,55920,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0214,Hourly Operations,Female,White,49,N,2017-08-25,9.35,Part-time,22,Plant 1,N,20220,19790,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0215,Supervisor,Male,Two or More Races,45,N,2025-07-21,1.45,Full-time,42,Plant 1,N,78880,76690,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0216,Senior Management,Male,White,55,N,2024-10-12,2.22,Full-time,42,Plant 2,N,177130,168050,0,N,N,Y,N,Y,Y,Y,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0217,Hourly Operations,Female,Hispanic or Latino,37,N,2018-08-02,8.41,Full-time,37.5,Plant 1,N,44660,42920,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0218,Professional/Technical,Female,Black or African American,54,N,2026-02-10,0.89,Full-time,40,HQ,N,124230,118550,0,N,N,N,N,Y,Y,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0219,Hourly Operations,Male,Hispanic or Latino,24,N,2025-02-27,1.84,Full-time,40,Plant 1,N,29990,28350,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0220,Professional/Technical,Male,White,37,N,2024-11-21,2.11,Full-time,40,Plant 1,N,110510,107660,0,N,N,N,N,Y,Y,N,Y,PPO,Family,27140,17641,9499,0,2000,Y,19641
+E0221,Supervisor,Male,Other (AIAN/NHPI),22,N,2025-06-29,1.51,Full-time,40,Plant 1,N,66180,63030,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,9200,7360,1840,0,2750,Y,10110
+E0222,Senior Management,Male,Hispanic or Latino,40,N,2018-05-30,8.59,Full-time,40,Plant 2,N,163760,158200,0,N,N,N,N,Y,N,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0223,Hourly Operations,Male,Black or African American,43,Y,2022-12-10,4.06,Full-time,40,Plant 1,N,41930,40440,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0224,Administrative,Female,White,35,N,2025-03-12,1.8,Full-time,37.5,HQ,N,55170,52140,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,0,Y,16456
+E0225,Hourly Operations,Male,Hispanic or Latino,44,N,2023-12-31,3,Full-time,42,Plant 2,N,37600,36320,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,2000,Y,18456
+E0226,Hourly Operations,Female,Asian,38,N,2022-09-06,4.32,Full-time,42,HQ,N,36040,34250,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0227,Professional/Technical,Male,White,20,N,2025-01-23,1.94,Full-time,40,Plant 1,N,107650,104130,0,N,N,N,N,Y,Y,N,Y,PPO,Employee + Spouse,18860,12259,6601,0,0,Y,12259
+E0228,Supervisor,Male,Hispanic or Latino,44,Y,2018-11-28,8.09,Full-time,37.5,Plant 2,N,78950,75590,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,1200,N,1200
+E0229,Supervisor,Male,White,37,N,2023-09-11,3.3,Full-time,40,HQ,N,74490,71070,0,N,N,N,N,N,N,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0230,Hourly Operations,Female,Two or More Races,47,N,2020-09-17,6.29,Full-time,40,Plant 1,N,33260,31460,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,1200,N,1200
+E0231,Hourly Operations,Male,Hispanic or Latino,45,N,2026-07-01,0.5,Full-time,40,HQ,N,39010,37460,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0232,Professional/Technical,Female,White,40,N,2026-05-26,0.6,Full-time,37.5,Plant 2,N,110910,104840,0,N,N,N,N,Y,Y,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0233,Hourly Operations,Male,Two or More Races,43,N,2024-09-10,2.31,Full-time,37.5,Plant 2,N,49960,48360,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,2750,N,2750
+E0234,Administrative,Female,White,49,N,2020-05-05,6.66,Full-time,40,HQ,N,46600,44650,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee + Child(ren),14040,9126,4914,1500,0,Y,10626
+E0235,Hourly Operations,Female,White,29,N,2020-04-30,6.67,Part-time,21,HQ,N,22200,21490,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0236,Supervisor,Male,White,47,N,1997-12-31,29,Full-time,42,HQ,N,74330,70630,0,N,N,N,N,N,N,N,Y,PPO,Employee + Child(ren),16560,10764,5796,0,0,Y,10764
+E0237,Hourly Operations,Female,Hispanic or Latino,44,N,2024-03-12,2.8,Part-time,28,HQ,N,29140,27940,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0238,Hourly Operations,Female,White,33,N,2023-04-13,3.72,Full-time,40,Plant 2,N,29020,27490,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0239,Professional/Technical,Female,Black or African American,42,N,2022-12-17,4.04,Full-time,40,Plant 1,N,148410,140830,0,N,N,N,N,Y,N,N,Y,PPO,Family,27140,17641,9499,0,2000,Y,19641
+E0240,Administrative,Female,White,45,N,2010-03-27,16.76,Full-time,40,HQ,N,63670,61300,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0241,Professional/Technical,Female,White,37,N,2022-02-04,4.9,Full-time,40,Plant 1,N,132880,127310,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0242,Hourly Operations,Male,Hispanic or Latino,33,N,2025-01-28,1.92,Full-time,42,HQ,N,57100,55690,0,N,N,N,N,N,Y,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0243,Hourly Operations,Male,Black or African American,53,N,2025-06-17,1.54,Seasonal,34,Plant 2,N,40100,38620,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0244,Hourly Operations,Female,White,42,N,2025-08-12,1.39,Full-time,37.5,Plant 1,N,49680,47060,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,0,Y,16456
+E0245,Hourly Operations,Female,Hispanic or Latino,26,N,2024-04-13,2.72,Full-time,40,Plant 2,N,33760,32680,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0246,Professional/Technical,Male,White,48,N,2012-02-01,14.91,Full-time,40,HQ,N,99100,95790,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,2000,Y,18456
+E0247,Supervisor,Male,Black or African American,37,N,2014-02-24,12.85,Full-time,40,HQ,N,81930,78050,0,N,N,N,N,N,N,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0248,Administrative,Female,White,70,Y,2025-10-08,1.23,Full-time,40,Plant 1,N,58200,56330,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Child(ren),16560,10764,5796,0,2750,Y,13514
+E0249,Supervisor,Male,White,40,N,2026-07-11,0.47,Full-time,40,Plant 1,N,81960,79950,0,N,N,N,N,N,Y,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0250,Administrative,Female,White,46,N,2018-08-05,8.41,Full-time,40,Plant 1,N,76620,73250,0,N,N,N,N,N,N,N,Y,PPO,Employee + Spouse,18860,12259,6601,0,2750,Y,15009
+E0251,Administrative,Male,White,45,N,2021-05-03,5.66,Full-time,42,Plant 2,N,53670,52160,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0252,Hourly Operations,Female,Black or African American,26,N,2021-12-11,5.05,Part-time,24,Plant 1,N,18840,18100,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0253,Hourly Operations,Male,Hispanic or Latino,46,N,2024-01-21,2.94,Full-time,40,Plant 2,N,31930,30610,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Child(ren),16560,10764,5796,0,0,Y,10764
+E0254,Hourly Operations,Female,White,22,N,2022-12-31,4,Full-time,40,HQ,N,48560,46020,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0255,Hourly Operations,Female,Black or African American,43,N,2024-09-27,2.26,Seasonal,36,HQ,N,36220,34810,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0256,Administrative,Female,White,39,N,2024-01-26,2.93,Full-time,37.5,Plant 2,N,43420,42280,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0257,Hourly Operations,Male,Black or African American,32,N,2026-08-29,0.34,Full-time,40,Plant 1,N,49350,46580,0,N,N,N,N,N,Y,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0258,Hourly Operations,Male,White,43,N,2025-12-03,1.08,Full-time,40,HQ,N,27330,25820,0,N,N,N,N,N,Y,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0259,Hourly Operations,Female,Other (AIAN/NHPI),44,N,2019-02-26,7.84,Full-time,37.5,Plant 1,N,32800,31030,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0260,Supervisor,Female,Black or African American,51,N,1993-12-31,33,Full-time,40,Plant 2,N,80340,77820,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,0,Y,16456
+E0261,Executive,Female,White,49,N,2011-08-05,15.41,Full-time,40,HQ,N,459480,434160,0,Y,N,Y,Y,Y,N,Y,Y,PPO,Family,27140,17641,9499,0,600,Y,18241
+E0262,Hourly Operations,Female,White,29,N,2025-08-21,1.36,Full-time,40,HQ,N,47650,46600,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,600,Y,7590
+E0263,Professional/Technical,Male,Asian,45,N,2016-12-03,10.08,Full-time,40,HQ,N,86740,84610,0,N,N,N,N,N,N,N,Y,PPO,Employee + Child(ren),16560,10764,5796,0,1200,Y,11964
+E0264,Hourly Operations,Male,White,19,N,2025-12-31,1,Full-time,40,Plant 2,N,43930,41740,0,N,N,N,N,N,Y,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0265,Senior Management,Male,Asian,54,N,2023-10-17,3.21,Full-time,40,HQ,N,185590,180790,0,N,N,Y,N,Y,N,Y,Y,PPO,Family,27140,17641,9499,0,3400,Y,21041
+E0266,Administrative,Male,Black or African American,55,N,2025-05-04,1.66,Full-time,42,HQ,N,51010,49180,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Spouse,18860,12259,6601,0,0,Y,12259
+E0267,Hourly Operations,Male,White,61,N,2026-06-03,0.58,Full-time,40,Plant 2,N,41120,39050,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,0,Y,16456
+E0268,Administrative,Male,White,37,N,2008-01-01,19,Full-time,40,Plant 2,N,39060,36920,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0269,Hourly Operations,Female,Hispanic or Latino,21,N,2026-09-18,0.28,Part-time,21,HQ,N,18420,18040,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0270,Hourly Operations,Male,Black or African American,32,N,2024-09-23,2.27,Full-time,37.5,Plant 2,N,53590,52150,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0271,Hourly Operations,Female,White,18,N,2026-12-13,0.05,Full-time,40,Plant 1,N,44440,42410,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0272,Supervisor,Male,Hispanic or Latino,44,N,2014-12-29,12.01,Full-time,42,HQ,N,68330,65740,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0273,Hourly Operations,Male,Black or African American,43,N,2020-09-21,6.28,Full-time,40,Plant 2,N,27870,26870,0,N,N,N,N,N,N,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0274,Senior Management,Male,White,52,N,2021-01-04,5.99,Full-time,40,HQ,N,216790,205310,0,N,N,Y,N,Y,N,Y,Y,PPO,Employee + Spouse,18860,12259,6601,0,3400,Y,15659
+E0275,Supervisor,Male,White,31,N,2020-05-22,6.61,Full-time,40,Plant 1,N,78960,76740,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,1200,Y,17656
+E0276,Administrative,Male,Black or African American,64,N,2023-07-14,3.47,Full-time,40,HQ,N,49420,48260,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,0,Y,16456
+E0277,Administrative,Male,White,56,N,2023-12-28,3.01,Full-time,42,Plant 2,N,58470,57100,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0278,Supervisor,Male,White,44,N,2018-01-19,8.95,Full-time,37.5,Plant 1,N,66470,64130,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,1200,Y,8190
+E0279,Hourly Operations,Male,Black or African American,18,Y,2026-12-13,0.05,Full-time,42,Plant 1,N,55850,54340,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0280,Administrative,Male,Hispanic or Latino,36,N,2023-02-03,3.91,Full-time,37.5,Plant 1,N,47720,46020,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0281,Hourly Operations,Female,White,48,N,2024-08-24,2.35,Full-time,40,Plant 1,N,43100,41630,0,N,N,N,N,N,Y,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0282,Hourly Operations,Male,Hispanic or Latino,53,N,2022-04-08,4.73,Full-time,37.5,Plant 2,N,45820,43920,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0283,Supervisor,Male,White,47,N,2017-11-16,9.12,Full-time,42,HQ,N,80390,76120,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,0,Y,16456
+E0284,Hourly Operations,Male,Black or African American,34,N,2022-05-26,4.6,Full-time,40,HQ,N,45260,44170,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,0,Y,16456
+E0285,Hourly Operations,Male,Hispanic or Latino,56,N,2026-12-13,0.05,Full-time,40,HQ,N,37610,36830,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0286,Senior Management,Male,White,55,N,2018-11-18,8.12,Full-time,40,Plant 2,N,199300,194040,0,N,N,Y,N,Y,N,Y,Y,,,0,0,0,0,2750,N,2750
+E0287,Hourly Operations,Female,Hispanic or Latino,27,Y,2025-07-26,1.43,Full-time,40,HQ,N,30750,29020,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0288,Hourly Operations,Male,Two or More Races,61,N,2026-01-08,0.98,Full-time,40,HQ,N,38230,36290,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0289,Executive,Female,Other (AIAN/NHPI),54,N,2024-03-31,2.75,Full-time,40,Plant 1,N,384940,376080,0,Y,N,Y,Y,Y,Y,Y,Y,PPO,Employee Only,9200,7360,1840,0,2750,Y,10110
+E0290,Hourly Operations,Female,Black or African American,22,N,2024-10-14,2.21,Full-time,40,HQ,N,28030,26980,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0291,Professional/Technical,Female,Two or More Races,58,N,2021-03-05,5.82,Full-time,42,Plant 2,N,104990,99530,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,0,N,0
+E0292,Supervisor,Female,White,55,N,2025-01-27,1.92,Full-time,42,HQ,N,90480,86080,0,N,N,N,N,Y,Y,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0293,Administrative,Female,Hispanic or Latino,53,N,2018-04-09,8.73,Full-time,40,Plant 1,N,61150,59450,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0294,Hourly Operations,Male,White,30,N,2022-03-19,4.79,Full-time,42,Plant 1,N,25970,24550,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0295,Administrative,Female,Hispanic or Latino,47,N,2005-03-24,21.77,Full-time,40,Plant 1,N,55610,54480,0,N,N,N,N,N,N,N,Y,PPO,Family,27140,17641,9499,0,1200,Y,18841
+E0296,Supervisor,Female,White,58,Y,2016-03-12,10.8,Full-time,40,Plant 1,N,86850,82280,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,2000,N,2000
+E0297,Professional/Technical,Male,White,45,N,2023-03-31,3.75,Full-time,40,Plant 1,N,94740,89720,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0298,Senior Management,Male,White,43,N,2024-05-08,2.65,Full-time,42,Plant 1,N,179170,173700,0,N,N,Y,N,Y,Y,Y,Y,,,0,0,0,0,2750,N,2750
+E0299,Hourly Operations,Female,White,30,N,2025-10-08,1.23,Full-time,37.5,Plant 2,N,33380,31590,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,9200,7360,1840,0,2000,Y,9360
+E0300,Professional/Technical,Male,White,53,N,2016-04-13,10.72,Full-time,42,Plant 2,N,100640,98570,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0301,Hourly Operations,Female,White,36,Y,2025-11-21,1.11,Full-time,40,Plant 1,N,49470,47250,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee + Spouse,15990,10394,5596,1500,0,Y,11894
+E0302,Hourly Operations,Female,Black or African American,20,N,2025-08-03,1.41,Full-time,40,Plant 1,N,41060,38820,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0303,Hourly Operations,Female,White,30,N,2026-05-09,0.65,Full-time,40,Plant 1,N,31490,30160,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,0,Y,16456
+E0304,Hourly Operations,Male,Black or African American,43,Y,2026-07-16,0.46,Full-time,42,Plant 1,N,42740,41730,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Spouse,18860,12259,6601,0,0,Y,12259
+E0305,Administrative,Female,Black or African American,36,N,2019-11-02,7.16,Full-time,37.5,HQ,N,46640,44120,0,N,N,N,N,N,N,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0306,Hourly Operations,Female,Hispanic or Latino,37,N,2026-04-05,0.74,Full-time,42,Plant 1,N,36830,35580,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Child(ren),16560,10764,5796,0,0,Y,10764
+E0307,Hourly Operations,Male,White,31,N,2026-01-07,0.98,Full-time,40,HQ,N,46540,44830,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0308,Hourly Operations,Male,Black or African American,45,N,2025-12-21,1.03,Full-time,40,Plant 1,N,36410,35070,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0309,Hourly Operations,Male,White,25,N,2026-03-23,0.77,Full-time,40,Plant 1,N,37100,36240,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0310,Professional/Technical,Male,White,48,N,2024-03-21,2.78,Full-time,40,Plant 2,N,107740,105030,0,N,N,N,N,Y,Y,N,Y,,,0,0,0,0,0,N,0
+E0311,Hourly Operations,Female,Black or African American,44,N,2026-03-15,0.8,Full-time,37.5,Plant 2,N,42430,41100,0,N,N,N,N,N,Y,N,Y,PPO,Family,27140,17641,9499,0,600,Y,18241
+E0312,Supervisor,Male,White,45,N,2026-08-11,0.39,Full-time,40,Plant 2,N,78200,75950,0,N,N,N,N,N,Y,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0313,Hourly Operations,Male,White,25,N,2025-06-27,1.51,Full-time,37.5,HQ,N,28370,27100,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Child(ren),16560,10764,5796,0,0,Y,10764
+E0314,Hourly Operations,Male,Black or African American,27,N,2024-09-21,2.28,Full-time,37.5,HQ,N,36900,35190,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0315,Administrative,Female,Black or African American,58,N,2025-08-07,1.4,Full-time,42,Plant 2,N,67700,64780,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,0,Y,16456
+E0316,Hourly Operations,Female,White,18,N,2026-12-13,0.05,Full-time,40,Plant 1,N,31160,30180,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0317,Professional/Technical,Male,White,43,N,2024-06-24,2.52,Full-time,40,HQ,N,120850,115870,0,N,N,N,N,Y,Y,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0318,Administrative,Female,White,41,N,2022-02-07,4.9,Full-time,42,Plant 2,N,46000,43950,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9200,7360,1840,0,1200,Y,8560
+E0319,Hourly Operations,Male,Asian,40,N,2026-10-29,0.17,Full-time,37.5,Plant 2,N,41780,39660,0,N,N,N,N,N,Y,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0320,Hourly Operations,Male,White,43,N,2026-09-27,0.26,Full-time,40,HQ,N,32070,31140,0,N,N,N,N,N,Y,N,Y,PPO,Family,27140,17641,9499,0,2000,Y,19641
+E0321,Administrative,Female,White,45,N,2023-04-15,3.71,Full-time,37.5,Plant 1,N,54660,53560,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,1200,Y,17656
+E0322,Professional/Technical,Male,White,30,N,2014-12-31,12,Full-time,40,Plant 2,N,88710,86440,0,N,N,N,N,Y,N,N,Y,PPO,Employee + Spouse,18860,12259,6601,0,0,Y,12259
+E0323,Hourly Operations,Female,Hispanic or Latino,48,N,2021-03-11,5.81,Full-time,42,Plant 1,N,45440,43570,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0324,Hourly Operations,Male,Asian,39,N,2024-03-27,2.76,Full-time,42,HQ,N,33690,32590,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Spouse,18860,12259,6601,0,0,Y,12259
+E0325,Hourly Operations,Male,Hispanic or Latino,56,N,2026-11-23,0.1,Full-time,40,Plant 1,N,28400,27790,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0326,Hourly Operations,Female,White,39,N,2020-09-23,6.27,Full-time,37.5,HQ,N,37950,36140,0,N,N,N,N,N,N,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0327,Executive,Male,White,50,N,2016-08-27,10.34,Full-time,40,Plant 2,N,458480,441890,0,Y,N,Y,Y,Y,N,Y,Y,PPO,Family,27140,17641,9499,0,2750,Y,20391
+E0328,Hourly Operations,Male,White,23,N,2021-12-31,5,Full-time,37.5,HQ,N,40450,38770,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0329,Professional/Technical,Male,White,53,N,1998-08-06,28.4,Full-time,42,HQ,N,110810,107480,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,0,N,0
+E0330,Administrative,Female,White,32,N,2019-12-03,7.08,Full-time,40,Plant 2,N,52350,50210,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0331,Professional/Technical,Female,White,37,N,2022-05-12,4.64,Full-time,40,HQ,N,101610,99400,0,N,N,N,N,Y,N,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0332,Administrative,Female,Hispanic or Latino,50,N,2012-05-06,14.65,Full-time,40,Plant 2,N,68130,64830,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0333,Hourly Operations,Female,Black or African American,56,N,2026-10-08,0.23,Seasonal,26,Plant 1,N,16650,15820,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0334,Hourly Operations,Female,White,49,N,2025-02-05,1.9,Full-time,42,HQ,N,35780,34400,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0335,Administrative,Male,White,39,N,2026-03-17,0.79,Full-time,42,HQ,N,63460,60340,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Child(ren),16560,10764,5796,0,0,Y,10764
+E0336,Hourly Operations,Male,Hispanic or Latino,21,N,2026-05-20,0.62,Full-time,37.5,Plant 1,N,41230,39970,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0337,Hourly Operations,Female,White,37,N,2025-10-14,1.21,Full-time,40,Plant 1,N,35440,34100,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0338,Administrative,Female,Black or African American,33,N,2026-07-24,0.44,Full-time,40,Plant 2,N,66080,63350,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee + Spouse,15990,10394,5596,1500,0,Y,11894
+E0339,Hourly Operations,Male,White,39,N,2025-08-30,1.34,Full-time,42,HQ,N,40020,38620,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0340,Supervisor,Male,Hispanic or Latino,28,N,2021-11-23,5.1,Full-time,40,Plant 1,N,54350,52910,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0341,Professional/Technical,Female,White,45,N,2018-06-12,8.55,Full-time,37.5,Plant 2,N,101300,96380,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0342,Hourly Operations,Female,White,44,N,2017-12-10,9.06,Full-time,40,Plant 2,N,31100,29690,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,2000,Y,18456
+E0343,Senior Management,Male,White,51,Y,2007-11-18,19.12,Full-time,37.5,HQ,N,291100,283250,0,N,N,Y,N,Y,N,Y,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0344,Administrative,Male,Hispanic or Latino,49,N,2023-01-24,3.93,Full-time,37.5,HQ,N,51020,48960,0,N,N,N,N,N,N,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0345,Supervisor,Male,Black or African American,64,N,2016-09-15,10.29,Full-time,40,HQ,N,91720,89720,0,N,N,N,N,Y,N,N,Y,PPO,Employee + Spouse,18860,12259,6601,0,0,Y,12259
+E0346,Supervisor,Male,White,35,N,2024-08-15,2.38,Full-time,42,Plant 2,N,97250,93320,0,N,N,N,N,Y,Y,N,Y,,,0,0,0,0,0,N,0
+E0347,Hourly Operations,Male,Hispanic or Latino,18,N,2026-12-13,0.05,Full-time,42,HQ,N,35990,34780,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0348,Supervisor,Female,White,49,N,2020-05-28,6.59,Full-time,40,Plant 1,N,95470,91030,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0349,Hourly Operations,Male,White,54,N,2025-11-06,1.15,Full-time,40,Plant 2,N,38670,36780,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0350,Hourly Operations,Female,Black or African American,40,N,2026-08-01,0.42,Full-time,40,HQ,N,31100,29590,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Child(ren),16560,10764,5796,0,0,Y,10764
+E0351,Hourly Operations,Female,White,43,N,2024-08-19,2.37,Full-time,40,Plant 2,N,31850,30720,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0352,Hourly Operations,Male,Hispanic or Latino,35,N,2026-02-16,0.87,Full-time,40,Plant 2,N,37410,36380,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0353,Professional/Technical,Female,White,22,N,2026-06-22,0.53,Full-time,42,Plant 1,N,145380,140940,0,N,N,N,N,Y,Y,N,Y,,,0,0,0,0,0,N,0
+E0354,Hourly Operations,Female,Hispanic or Latino,33,N,2025-07-03,1.49,Full-time,40,Plant 1,N,44670,42810,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0355,Hourly Operations,Female,Hispanic or Latino,18,N,2026-12-13,0.05,Full-time,42,HQ,N,43360,41340,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0356,Hourly Operations,Female,White,18,N,2026-12-13,0.05,Full-time,42,Plant 1,N,61320,59970,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0357,Senior Management,Male,White,47,N,2020-02-22,6.86,Full-time,42,HQ,N,165040,156140,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0358,Professional/Technical,Female,White,34,N,2022-07-27,4.43,Full-time,42,HQ,N,122120,116630,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0359,Professional/Technical,Male,White,46,N,2004-08-03,22.41,Full-time,42,Plant 1,N,123850,116860,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0360,Professional/Technical,Female,White,62,N,2025-02-03,1.91,Full-time,40,HQ,N,140470,136630,0,N,N,N,N,Y,Y,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0361,Hourly Operations,Male,White,53,N,2026-08-31,0.33,Full-time,42,Plant 1,N,43470,42380,0,N,N,N,N,N,Y,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0362,Professional/Technical,Male,Asian,21,N,2024-01-01,3,Full-time,37.5,Plant 2,N,101030,97260,0,N,N,N,N,Y,Y,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0363,Administrative,Female,White,32,N,2023-10-09,3.23,Full-time,37.5,HQ,N,41060,40140,0,N,N,N,N,N,N,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0364,Hourly Operations,Female,Hispanic or Latino,21,N,2024-03-28,2.76,Part-time,16,Plant 1,N,16630,16030,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0365,Hourly Operations,Female,White,45,N,2024-04-28,2.67,Full-time,40,Plant 1,N,40320,38380,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee + Spouse,15990,10394,5596,1500,0,Y,11894
+E0366,Hourly Operations,Male,Asian,45,N,2021-06-08,5.56,Full-time,40,Plant 1,N,41910,40370,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee + Child(ren),14040,9126,4914,1500,600,Y,11226
+E0367,Administrative,Male,White,32,N,2020-02-15,6.87,Full-time,40,Plant 1,N,71340,69680,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee + Child(ren),14040,9126,4914,1500,2750,Y,13376
+E0368,Hourly Operations,Female,Hispanic or Latino,41,N,2025-06-17,1.54,Full-time,42,HQ,N,29540,28280,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Spouse,18860,12259,6601,0,0,Y,12259
+E0369,Senior Management,Male,Asian,55,N,2022-09-11,4.3,Full-time,40,Plant 2,N,238130,227210,0,N,N,Y,N,Y,N,Y,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0370,Hourly Operations,Male,Hispanic or Latino,59,N,2026-04-09,0.73,Full-time,40,Plant 2,N,33610,32220,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,0,Y,16456
+E0371,Administrative,Female,Asian,43,N,2020-12-19,6.03,Full-time,37.5,HQ,N,64430,63050,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0372,Professional/Technical,Female,White,31,N,2022-11-15,4.13,Full-time,40,HQ,N,102740,96950,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,0,N,0
+E0373,Administrative,Female,White,18,N,2026-12-13,0.05,Full-time,37.5,Plant 1,N,47720,45370,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0374,Professional/Technical,Male,White,24,N,2020-12-31,6,Full-time,37.5,HQ,N,87710,85950,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,0,Y,16456
+E0375,Hourly Operations,Male,Black or African American,42,N,2026-04-27,0.68,Full-time,37.5,HQ,N,31620,30230,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0376,Hourly Operations,Female,White,49,N,2024-08-16,2.37,Part-time,24,Plant 2,N,29210,28100,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0377,Professional/Technical,Male,White,45,N,2025-09-03,1.33,Full-time,40,Plant 1,N,110310,105540,0,N,N,N,N,Y,Y,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0378,Hourly Operations,Female,Hispanic or Latino,39,N,2023-04-06,3.74,Full-time,40,Plant 1,N,37060,35580,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0379,Hourly Operations,Male,White,53,N,2024-03-30,2.75,Full-time,40,Plant 2,N,35530,33780,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0380,Supervisor,Male,Black or African American,59,N,2016-12-02,10.08,Full-time,42,Plant 2,N,88000,83530,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,0,N,0
+E0381,Hourly Operations,Male,Black or African American,30,N,2024-08-03,2.41,Full-time,40,Plant 2,N,29500,28280,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,600,Y,7590
+E0382,Administrative,Female,White,51,N,2022-04-01,4.75,Full-time,40,HQ,N,52260,51230,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee + Spouse,15990,10394,5596,1500,0,Y,11894
+E0383,Hourly Operations,Male,White,29,N,2025-07-17,1.46,Full-time,40,HQ,N,41220,39990,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0384,Professional/Technical,Male,White,40,N,2026-09-06,0.32,Full-time,40,Plant 1,N,128140,125610,0,N,N,N,N,Y,Y,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0385,Hourly Operations,Male,Hispanic or Latino,22,N,2026-12-13,0.05,Part-time,27,Plant 1,N,26780,25500,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0386,Professional/Technical,Female,Black or African American,42,N,2025-04-16,1.71,Full-time,42,HQ,N,129490,124760,0,N,N,N,N,Y,Y,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0387,Hourly Operations,Female,White,39,N,2025-04-16,1.71,Full-time,42,Plant 1,N,41310,40040,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,600,Y,7590
+E0388,Hourly Operations,Female,Hispanic or Latino,43,N,2013-02-04,13.9,Full-time,40,Plant 1,N,39830,38250,0,N,N,N,N,N,N,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0389,Administrative,Female,White,48,N,2021-10-20,5.2,Full-time,40,HQ,N,51430,49230,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,0,Y,16456
+E0390,Hourly Operations,Male,White,47,N,2023-02-23,3.85,Part-time,18,HQ,N,17680,17270,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0391,Administrative,Female,White,46,N,2019-06-12,7.55,Full-time,40,HQ,N,52330,50270,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,0,Y,16456
+E0392,Administrative,Male,White,32,N,2025-07-31,1.42,Full-time,40,Plant 1,N,46440,44570,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0393,Executive,Male,White,56,N,2017-12-17,9.04,Full-time,40,HQ,N,394420,383670,0,Y,N,Y,Y,Y,N,Y,Y,PPO,Employee + Spouse,18860,12259,6601,0,0,Y,12259
+E0394,Supervisor,Female,White,37,N,2020-09-28,6.26,Full-time,42,Plant 1,N,101740,98300,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0395,Hourly Operations,Female,White,63,N,2024-02-12,2.88,Full-time,40,Plant 2,N,33880,32360,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,600,Y,17056
+E0396,Professional/Technical,Male,Hispanic or Latino,47,N,2023-04-23,3.69,Full-time,40,Plant 2,N,80790,78040,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,1200,Y,17656
+E0397,Administrative,Male,White,65,Y,2026-05-04,0.66,Full-time,40,Plant 2,N,62490,59690,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee + Spouse,15990,10394,5596,1500,0,Y,11894
+E0398,Hourly Operations,Female,Black or African American,22,N,2023-09-21,3.28,Full-time,42,HQ,N,39100,37250,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,1200,Y,8190
+E0399,Hourly Operations,Female,Hispanic or Latino,38,N,2022-12-17,4.04,Full-time,40,Plant 1,N,46970,44490,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,0,Y,16456
+E0400,Professional/Technical,Male,White,32,N,2024-09-05,2.32,Full-time,40,Plant 2,N,91750,86810,0,N,N,N,N,Y,Y,N,Y,PPO,Family,27140,17641,9499,0,600,Y,18241
+E0401,Hourly Operations,Female,Hispanic or Latino,49,N,2025-03-22,1.78,Full-time,42,Plant 1,N,32750,31560,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,0,Y,16456
+E0402,Hourly Operations,Male,Hispanic or Latino,36,N,2026-12-13,0.05,Full-time,37.5,HQ,N,52000,50370,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0403,Professional/Technical,Female,Hispanic or Latino,43,N,2004-12-01,22.08,Full-time,42,Plant 2,N,121290,117590,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,0,Y,16456
+E0404,Supervisor,Male,Black or African American,35,N,2026-02-14,0.88,Full-time,40,Plant 1,N,97460,92910,0,N,N,N,N,Y,Y,N,Y,,,0,0,0,0,0,N,0
+E0405,Hourly Operations,Female,Hispanic or Latino,25,N,2023-06-07,3.57,Full-time,37.5,Plant 1,N,39380,38490,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0406,Professional/Technical,Female,White,40,N,2025-09-14,1.3,Full-time,40,Plant 2,N,95830,92610,0,N,N,N,N,Y,Y,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,600,Y,7590
+E0407,Hourly Operations,Male,White,31,N,2025-10-06,1.23,Full-time,40,HQ,N,53100,50120,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0408,Supervisor,Male,Black or African American,32,N,2019-03-16,7.79,Full-time,37.5,Plant 1,N,51670,50390,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0409,Senior Management,Male,White,53,N,2009-07-03,17.49,Full-time,37.5,HQ,N,193230,188250,0,N,N,Y,N,Y,N,Y,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0410,Hourly Operations,Male,Black or African American,38,N,2025-07-20,1.45,Full-time,40,HQ,N,53700,51020,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Spouse,18860,12259,6601,0,0,Y,12259
+E0411,Hourly Operations,Female,Black or African American,35,N,2022-01-24,4.93,Full-time,37.5,Plant 1,N,31240,29710,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,2750,N,2750
+E0412,Hourly Operations,Male,Black or African American,27,N,2026-12-13,0.05,Full-time,37.5,Plant 1,N,41590,40320,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0413,Hourly Operations,Female,White,47,N,2024-12-11,2.05,Part-time,17,Plant 1,N,21560,20390,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0414,Hourly Operations,Male,White,44,N,2015-07-29,11.43,Full-time,42,Plant 1,N,50840,48070,0,N,N,N,N,N,N,N,Y,PPO,Employee + Child(ren),16560,10764,5796,0,600,Y,11364
+E0415,Hourly Operations,Female,Black or African American,23,N,2025-02-15,1.87,Full-time,37.5,HQ,N,50940,48350,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,2750,N,2750
+E0416,Professional/Technical,Female,White,43,N,2024-02-01,2.91,Full-time,40,Plant 2,N,93380,89960,0,N,N,N,N,Y,Y,N,Y,,,0,0,0,0,0,N,0
+E0417,Administrative,Female,Black or African American,34,N,2025-06-16,1.54,Full-time,37.5,HQ,N,46990,46020,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0418,Hourly Operations,Male,White,36,N,2026-08-22,0.36,Full-time,37.5,Plant 1,N,33370,32140,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,2750,Y,19206
+E0419,Senior Management,Male,White,54,N,2025-09-19,1.28,Full-time,42,Plant 1,N,165840,156950,0,N,N,N,N,Y,Y,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,2000,Y,18456
+E0420,Hourly Operations,Male,Hispanic or Latino,31,N,2026-11-13,0.13,Full-time,40,Plant 1,N,40090,38820,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0421,Hourly Operations,Female,White,18,N,2026-12-13,0.05,Full-time,37.5,Plant 2,N,40030,39140,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0422,Senior Management,Male,Hispanic or Latino,49,Y,2026-09-03,0.33,Full-time,40,HQ,N,184040,177120,0,N,N,Y,N,Y,Y,Y,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0423,Administrative,Male,White,18,N,2026-12-13,0.05,Full-time,40,HQ,N,62100,59620,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0424,Supervisor,Female,White,65,N,2024-03-05,2.82,Full-time,37.5,Plant 1,N,52430,50350,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0425,Supervisor,Male,White,37,N,2015-09-07,11.32,Full-time,37.5,HQ,N,82610,80530,0,N,N,N,N,N,N,N,Y,PPO,Employee + Child(ren),16560,10764,5796,0,0,Y,10764
+E0426,Professional/Technical,Male,White,33,N,2022-01-08,4.98,Full-time,40,Plant 1,N,119930,115570,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,2750,N,2750
+E0427,Hourly Operations,Female,White,32,N,2026-03-19,0.79,Full-time,40,Plant 1,N,45940,44140,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,2000,Y,8990
+E0428,Hourly Operations,Male,Black or African American,27,N,2024-12-19,2.03,Full-time,40,Plant 1,N,35810,35010,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0429,Administrative,Female,White,57,N,2022-11-18,4.12,Full-time,40,Plant 1,N,70320,67260,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee + Child(ren),14040,9126,4914,1500,0,Y,10626
+E0430,Professional/Technical,Female,Hispanic or Latino,34,N,2012-01-16,14.96,Full-time,40,Plant 2,N,114540,111360,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0431,Hourly Operations,Male,White,42,N,2024-05-31,2.58,Full-time,40,Plant 2,N,42430,40640,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Spouse,18860,12259,6601,0,0,Y,12259
+E0432,Hourly Operations,Male,Hispanic or Latino,40,N,2022-05-21,4.61,Full-time,37.5,Plant 2,N,38270,37420,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0433,Hourly Operations,Male,White,31,N,2024-09-05,2.32,Part-time,28,Plant 2,N,30160,29520,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0434,Hourly Operations,Female,Hispanic or Latino,30,N,2024-09-06,2.32,Full-time,37.5,Plant 1,N,40550,39410,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee + Spouse,15990,10394,5596,1500,0,Y,11894
+E0435,Hourly Operations,Male,Hispanic or Latino,18,N,2026-12-13,0.05,Full-time,40,Plant 1,N,34240,33200,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0436,Senior Management,Male,White,45,Y,2011-11-28,15.09,Full-time,40,Plant 2,N,180610,170440,0,N,N,Y,N,Y,N,Y,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,2000,Y,8990
+E0437,Supervisor,Male,Black or African American,55,N,2008-03-20,18.78,Full-time,37.5,HQ,N,97190,92150,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Employee + Spouse,15990,10394,5596,1500,0,Y,11894
+E0438,Hourly Operations,Female,White,36,N,2024-07-29,2.42,Full-time,40,HQ,N,45040,43520,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,0,Y,16456
+E0439,Executive,Male,Two or More Races,43,N,2026-04-10,0.73,Full-time,42,Plant 1,N,376450,361420,0,Y,N,Y,Y,Y,Y,Y,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0440,Hourly Operations,Male,White,41,Y,2023-05-08,3.65,Part-time,24,Plant 1,N,23370,22610,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0441,Hourly Operations,Female,White,50,N,2025-06-14,1.55,Full-time,42,Plant 1,N,37100,35710,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,0,Y,16456
+E0442,Professional/Technical,Male,White,31,N,2021-11-30,5.08,Full-time,40,HQ,N,82720,80590,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0443,Administrative,Female,Two or More Races,25,N,2025-07-23,1.44,Full-time,40,HQ,N,65630,64220,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee + Child(ren),14040,9126,4914,1500,0,Y,10626
+E0444,Administrative,Male,White,27,Y,2026-07-23,0.44,Full-time,40,HQ,N,65230,61670,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0445,Hourly Operations,Female,Hispanic or Latino,44,N,2026-02-07,0.9,Full-time,37.5,Plant 1,N,50690,48920,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0446,Supervisor,Female,Hispanic or Latino,34,N,2026-10-12,0.22,Full-time,42,Plant 1,N,66030,64300,0,N,N,N,N,N,Y,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0447,Hourly Operations,Female,Hispanic or Latino,47,N,2026-05-22,0.61,Seasonal,25,Plant 2,N,25030,23900,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0448,Supervisor,Female,Black or African American,44,N,2020-01-05,6.99,Full-time,37.5,Plant 2,N,91460,89570,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,600,N,600
+E0449,Administrative,Female,Black or African American,24,N,2021-04-24,5.69,Full-time,37.5,Plant 1,N,60360,58220,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0450,Hourly Operations,Female,White,57,N,2025-09-17,1.29,Full-time,37.5,HQ,N,46270,43880,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0451,Professional/Technical,Male,White,46,N,2017-11-22,9.11,Full-time,40,Plant 2,N,99870,95540,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0452,Professional/Technical,Male,White,44,N,2023-09-17,3.29,Full-time,40,HQ,N,101690,96750,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0453,Hourly Operations,Male,Black or African American,40,N,2023-11-19,3.12,Part-time,18,HQ,N,22730,22140,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0454,Hourly Operations,Female,Hispanic or Latino,41,N,2016-11-10,10.14,Full-time,42,HQ,N,38280,37330,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,0,Y,16456
+E0455,Hourly Operations,Female,Black or African American,33,N,2026-04-22,0.69,Part-time,22,HQ,N,22590,21600,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0456,Hourly Operations,Male,White,21,N,2024-01-01,3,Part-time,17,Plant 2,N,18450,18000,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0457,Senior Management,Male,Two or More Races,52,N,1992-12-31,34,Full-time,37.5,HQ,N,221390,212930,0,N,N,Y,N,Y,N,Y,Y,HDHP/HSA,Family,23010,14956,8054,1500,3400,Y,19856
+E0458,Supervisor,Male,White,27,N,2017-12-31,9,Full-time,40,Plant 2,N,61910,58510,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0459,Professional/Technical,Male,White,58,N,2026-07-24,0.44,Full-time,42,Plant 1,N,128020,122770,0,N,N,N,N,Y,Y,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0460,Senior Management,Male,White,59,N,2024-11-06,2.15,Full-time,40,Plant 1,N,273720,260970,0,N,N,Y,N,Y,Y,Y,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0461,Professional/Technical,Male,White,25,N,2020-01-01,7,Full-time,37.5,Plant 1,N,102830,100150,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,0,N,0
+E0462,Administrative,Female,White,18,N,2026-12-13,0.05,Full-time,42,Plant 2,N,58550,57190,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0463,Administrative,Female,White,55,N,2023-04-07,3.73,Full-time,37.5,Plant 1,N,62010,58810,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0464,Hourly Operations,Female,White,44,N,2017-06-28,9.51,Full-time,40,HQ,N,40330,38570,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0465,Hourly Operations,Male,Two or More Races,60,N,2026-02-15,0.87,Full-time,37.5,Plant 2,N,39700,38560,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee + Spouse,15990,10394,5596,1500,0,Y,11894
+E0466,Administrative,Female,Asian,52,N,2022-06-19,4.53,Full-time,37.5,HQ,N,77720,75490,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0467,Hourly Operations,Male,White,57,N,2025-05-30,1.59,Full-time,40,HQ,N,59900,57960,0,N,N,N,N,N,Y,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0468,Hourly Operations,Female,White,31,Y,2026-01-30,0.92,Full-time,40,Plant 2,N,60280,57820,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0469,Professional/Technical,Male,Asian,45,N,2018-01-07,8.98,Full-time,40,HQ,N,93920,91910,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,0,N,0
+E0470,Senior Management,Male,White,45,N,2016-05-03,10.66,Full-time,42,Plant 1,N,235300,225510,0,N,N,Y,N,Y,N,Y,Y,PPO,Employee Only,9200,7360,1840,0,3400,Y,10760
+E0471,Administrative,Female,Hispanic or Latino,36,N,2026-03-10,0.81,Full-time,37.5,Plant 2,N,47760,45140,0,N,N,N,N,N,Y,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0472,Hourly Operations,Female,Black or African American,42,N,2019-10-20,7.2,Full-time,40,HQ,N,33990,32680,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0473,Supervisor,Male,Hispanic or Latino,36,Y,2008-12-31,18,Full-time,40,Plant 1,N,107150,102890,0,N,N,N,N,Y,N,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0474,Administrative,Female,White,38,N,2015-06-17,11.54,Full-time,42,HQ,N,53950,52330,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0475,Hourly Operations,Male,Black or African American,51,N,2014-12-18,12.04,Full-time,37.5,Plant 2,N,52230,50690,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,0,Y,16456
+E0476,Hourly Operations,Female,Hispanic or Latino,29,N,2025-02-13,1.88,Part-time,19,Plant 2,N,18770,17880,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0477,Hourly Operations,Male,White,34,Y,2014-10-29,12.17,Full-time,37.5,Plant 1,N,38200,36310,0,N,N,N,N,N,N,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0478,Hourly Operations,Male,Hispanic or Latino,53,N,2019-09-25,7.27,Full-time,37.5,HQ,N,43840,41390,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,2000,N,2000
+E0479,Hourly Operations,Female,Hispanic or Latino,54,N,2022-10-04,4.24,Full-time,40,Plant 1,N,48830,47710,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee + Spouse,15990,10394,5596,1500,0,Y,11894
+E0480,Hourly Operations,Female,Black or African American,31,N,2024-03-21,2.78,Part-time,22,Plant 2,N,26190,25610,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0481,Administrative,Male,Hispanic or Latino,47,N,2017-10-09,9.23,Full-time,42,Plant 2,N,38690,36950,0,N,N,N,N,N,N,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0482,Professional/Technical,Male,White,34,N,2014-02-25,12.85,Full-time,40,Plant 1,N,95510,90780,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,600,N,600
+E0483,Professional/Technical,Male,White,38,N,2023-08-02,3.41,Full-time,40,Plant 1,N,90070,87340,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,0,Y,16456
+E0484,Professional/Technical,Male,Black or African American,48,N,2013-08-21,13.36,Full-time,37.5,Plant 1,N,79440,74990,0,N,N,N,N,N,N,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0485,Supervisor,Male,White,35,N,2025-11-19,1.11,Full-time,40,Plant 1,N,77130,73330,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0486,Professional/Technical,Female,White,28,N,2026-12-13,0.05,Full-time,40,Plant 2,N,134230,126950,0,N,N,N,N,Y,Y,N,N,,,0,0,0,0,0,N,0
+E0487,Administrative,Female,Hispanic or Latino,49,Y,2016-09-07,10.31,Full-time,42,Plant 2,N,56830,54300,0,N,N,N,N,N,N,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0488,Professional/Technical,Female,White,49,N,2023-02-06,3.9,Full-time,40,Plant 2,N,105980,100040,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,0,N,0
+E0489,Hourly Operations,Male,Asian,39,N,2025-05-06,1.65,Full-time,40,HQ,N,47810,46550,0,N,N,N,N,N,Y,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0490,Administrative,Male,White,42,N,2022-09-22,4.27,Full-time,37.5,Plant 1,N,64060,61990,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0491,Administrative,Female,White,30,N,2026-06-22,0.53,Full-time,40,HQ,N,47000,45680,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0492,Administrative,Female,Asian,41,Y,2026-08-13,0.38,Full-time,42,HQ,N,46170,45250,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0493,Administrative,Male,White,33,N,2026-11-10,0.14,Full-time,40,HQ,N,65780,63750,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0494,Hourly Operations,Female,White,29,N,2026-04-02,0.75,Full-time,37.5,Plant 1,N,42530,41000,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0495,Supervisor,Female,White,35,N,2025-06-28,1.51,Full-time,40,HQ,N,64810,62850,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Spouse,18860,12259,6601,0,0,Y,12259
+E0496,Supervisor,Female,Asian,55,N,2017-08-03,9.41,Full-time,42,Plant 1,N,81600,79590,0,N,N,N,N,N,N,N,Y,PPO,Employee + Spouse,18860,12259,6601,0,0,Y,12259
+E0497,Hourly Operations,Female,White,44,N,2023-02-15,3.87,Full-time,40,Plant 1,N,34690,33160,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee + Spouse,15990,10394,5596,1500,0,Y,11894
+E0498,Hourly Operations,Male,Black or African American,18,N,2026-12-13,0.05,Full-time,40,Plant 1,N,28650,27570,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0499,Hourly Operations,Male,White,32,N,2024-06-02,2.58,Full-time,40,Plant 1,N,36390,35510,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0500,Hourly Operations,Female,Other (AIAN/NHPI),33,N,2024-12-06,2.07,Full-time,40,Plant 2,N,45120,43590,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360

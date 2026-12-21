@@ -1,0 +1,501 @@
+Employee_ID,Job_Class,Gender,Race_Ethnicity,Age,Disability_Self_ID,Hire_Date,Years_of_Service,Employment_Status,Hours_Per_Week,Location,Union_CBA,Compensation_2026,Compensation_2025,Ownership_Pct,Officer,Family_of_5pct_Owner,HCE,Key_Employee,HCI_105h,Plan_Comp_401a17,Excludable_410b,Eligible,Participating,Deferral_Pct_Elected,Elective_Deferral_$,Catch_Up_$,Employer_Match_$,After_Tax_$,SH_Nonelective_$,PS_Allocation_Group,Profit_Sharing_$,Account_Balance_12_31_2025
+E0001,Administrative,Female,White,41,N,2018-03-08,8.82,Full-time,40,Atlanta,N,64320,61500,0,N,Y,Y,N,N,64320,N,Y,Y,38.09,24500,0,0,0,1930,A,7718,39686
+E0002,Administrative,Female,Black or African American,41,N,2025-09-01,1.33,Full-time,42,New York,N,91900,89170,0,N,N,N,N,N,91900,N,Y,Y,8,7352,0,0,0,2757,C,0,26051
+E0003,Administrative,Female,Black or African American,38,N,2026-12-10,0.06,Full-time,42,Atlanta,N,67400,65590,0,N,N,N,N,N,67400,Y,N,N,0,0,0,0,0,0,,0,0
+E0004,Professional/Technical,Male,Asian,51,N,2025-05-12,1.64,Full-time,40,Chicago HQ,N,161690,155710,0,N,N,N,N,N,161690,N,Y,Y,4,6468,0,0,0,4851,B,8084,70036
+E0005,Professional/Technical,Male,White,44,N,2012-04-18,14.7,Full-time,37.5,Chicago HQ,N,137520,132460,0,N,N,N,N,N,137520,N,Y,Y,10,13752,0,0,0,4126,B,6876,212521
+E0006,Professional/Technical,Female,White,26,N,2021-06-08,5.56,Full-time,40,Atlanta,N,142990,134990,0,N,N,N,N,N,142990,N,Y,N,0,0,0,0,0,4290,B,7150,10445
+E0007,Professional/Technical,Male,Black or African American,34,N,2023-10-06,3.24,Full-time,37.5,New York,N,124580,118760,0,N,N,N,N,N,124580,N,Y,Y,6,7475,0,0,0,3737,B,6229,57237
+E0008,Administrative,Female,White,36,N,2023-08-29,3.34,Full-time,42,Atlanta,N,76230,73890,0,N,N,N,N,N,76230,N,Y,Y,6,4574,0,0,0,2287,C,0,54862
+E0009,Professional/Technical,Female,Hispanic or Latino,36,N,2024-06-05,2.57,Full-time,42,New York,N,160730,154190,0,N,N,N,N,N,160730,N,Y,Y,10,16073,0,0,0,4822,B,8036,80409
+E0010,Hourly Operations,Male,Black or African American,25,N,2026-11-22,0.11,Full-time,40,New York,N,42040,40570,0,N,N,N,N,N,42040,Y,N,N,0,0,0,0,0,0,,0,0
+E0011,Professional/Technical,Female,White,42,N,2023-01-08,3.98,Full-time,40,New York,N,158260,150000,0,N,N,N,N,N,158260,N,Y,Y,6,9496,0,0,0,4748,B,7913,101776
+E0012,Professional/Technical,Female,White,46,N,2011-05-31,15.59,Full-time,40,Chicago HQ,N,134260,130480,0,N,N,N,N,N,134260,N,Y,N,0,0,0,0,0,4028,B,6713,0
+E0013,Administrative,Female,Two or More Races,21,N,2024-01-01,3,Full-time,40,Atlanta,N,89060,86990,0,N,N,N,N,N,89060,N,Y,Y,4,3562,0,0,0,2672,C,0,22468
+E0014,Professional/Technical,Male,Black or African American,35,N,2021-08-26,5.35,Full-time,42,Atlanta,N,160290,156960,0,N,N,N,N,N,160290,N,Y,Y,8,12823,0,0,0,4809,B,8014,75591
+E0015,Senior Management,Male,White,52,N,2019-10-27,7.18,Full-time,40,New York,N,305670,293730,1.5,Y,N,Y,Y,Y,305670,N,Y,Y,8.02,24500,8000,0,0,9170,A,36680,304191
+E0016,Executive,Male,Black or African American,58,N,2021-02-10,5.89,Full-time,37.5,New York,N,531200,504180,22,Y,N,Y,Y,Y,360000,N,Y,Y,6.81,24500,8000,0,0,10800,A,36700,218694
+E0017,Professional/Technical,Male,Two or More Races,32,N,2025-02-14,1.88,Full-time,42,Chicago HQ,N,134980,129990,0,N,N,N,N,N,134980,N,Y,Y,8,10798,0,0,0,4049,B,6749,43304
+E0018,Professional/Technical,Female,Asian,32,N,2013-04-30,13.67,Full-time,40,New York,N,135880,128460,0,N,N,N,N,N,135880,N,Y,Y,6,8153,0,0,0,4076,B,6794,194726
+E0019,Executive,Female,White,63,N,2012-10-19,14.2,Full-time,40,Chicago HQ,N,469270,459270,12,Y,N,Y,Y,Y,360000,N,Y,Y,6.81,24500,11250,0,0,10800,A,36700,466976
+E0020,Professional/Technical,Female,Black or African American,26,N,2018-12-31,8,Full-time,37.5,Atlanta,N,122990,118040,0,N,N,N,N,N,122990,N,Y,Y,4,4920,0,0,0,3690,B,6150,53138
+E0021,Professional/Technical,Male,White,52,N,2023-01-15,3.96,Full-time,40,Chicago HQ,N,117550,114970,0,N,N,N,N,N,117550,N,Y,Y,6,7053,0,0,0,3526,B,5878,64444
+E0022,Professional/Technical,Male,Hispanic or Latino,42,N,2024-03-11,2.81,Full-time,42,New York,N,142260,134550,0,N,N,N,N,N,142260,N,Y,Y,4,5690,0,0,0,4268,B,7113,34894
+E0023,Professional/Technical,Female,White,60,N,2022-05-07,4.65,Full-time,40,New York,N,132450,128650,0,N,N,N,N,N,132450,N,Y,Y,4,5298,0,0,0,3974,B,6622,42669
+E0024,Hourly Operations,Male,Hispanic or Latino,61,N,2026-04-03,0.74,Full-time,40,Atlanta,N,43760,42650,0,N,N,N,N,N,43760,Y,N,N,0,0,0,0,0,0,,0,0
+E0025,Professional/Technical,Male,Black or African American,36,N,2025-03-16,1.79,Full-time,42,Chicago HQ,N,215480,208070,0,N,N,Y,N,Y,215480,N,Y,Y,10,21548,0,0,0,6464,A,25858,37601
+E0026,Professional/Technical,Female,White,43,N,2024-04-03,2.74,Full-time,40,Atlanta,N,152800,144900,0,N,N,N,N,N,152800,N,Y,Y,10,15280,0,0,0,4584,B,7640,40692
+E0027,Professional/Technical,Male,White,52,N,2022-03-31,4.75,Full-time,37.5,New York,N,175020,166960,0,N,N,Y,N,Y,175020,N,Y,Y,14,24500,8000,0,0,5251,A,21002,247030
+E0028,Professional/Technical,Male,White,46,N,2014-07-03,12.5,Full-time,40,New York,N,124340,117420,0,N,N,N,N,N,124340,N,Y,Y,8,9947,0,0,0,3730,B,6217,115277
+E0029,Executive,Female,White,55,N,2007-08-12,19.39,Full-time,40,Atlanta,N,476900,466180,6.5,Y,N,Y,Y,Y,360000,N,Y,Y,6.81,24500,8000,0,0,10800,A,36700,1621666
+E0030,Professional/Technical,Male,White,48,N,2023-02-02,3.91,Full-time,40,Atlanta,N,80740,78560,0,N,N,N,N,N,80740,N,Y,Y,8,6459,0,0,0,2422,B,4037,43130
+E0031,Hourly Operations,Female,Asian,35,N,2025-11-13,1.13,Full-time,37.5,New York,N,44290,42900,0,N,N,N,N,N,44290,N,Y,Y,8,3543,0,0,0,1329,C,0,7317
+E0032,Professional/Technical,Male,White,27,N,2022-08-31,4.33,Full-time,42,Atlanta,N,153760,146930,0,N,N,N,N,N,153760,N,Y,Y,8,12301,0,0,0,4613,B,7688,70561
+E0033,Professional/Technical,Female,White,38,N,2018-11-03,8.16,Full-time,42,Atlanta,N,143370,137910,0,N,N,N,N,N,143370,N,Y,Y,6,8602,0,0,0,4301,B,7168,135081
+E0034,Professional/Technical,Male,White,34,N,2019-12-31,7,Full-time,40,Atlanta,N,148610,142490,0,N,N,N,N,N,148610,N,Y,Y,8,11889,0,0,0,4458,B,7430,106997
+E0035,Professional/Technical,Male,White,37,N,2020-03-12,6.8,Full-time,37.5,New York,N,144950,137600,0,N,N,N,N,N,144950,N,Y,N,0,0,0,0,0,4348,B,7248,7738
+E0036,Professional/Technical,Female,White,33,N,2025-11-23,1.1,Full-time,37.5,New York,N,131020,123750,0,N,N,N,N,N,131020,N,Y,Y,6,7861,0,0,0,3931,B,6551,20205
+E0037,Professional/Technical,Female,White,46,N,2011-03-08,15.82,Full-time,37.5,Chicago HQ,N,117070,112070,0,N,N,N,N,N,117070,N,Y,Y,10,11707,0,0,0,3512,B,5854,707612
+E0038,Senior Management,Female,White,57,N,2002-01-07,24.98,Full-time,37.5,Chicago HQ,N,178980,174920,1.5,Y,N,Y,Y,Y,178980,N,Y,Y,13.69,24500,8000,0,0,5369,A,21478,152256
+E0039,Professional/Technical,Female,White,32,N,2025-09-21,1.28,Full-time,37.5,Chicago HQ,N,170890,162120,0,N,N,Y,N,Y,170890,N,Y,Y,14.34,24500,0,0,0,5127,A,20507,9532
+E0040,Administrative,Female,Hispanic or Latino,52,N,2007-03-06,19.82,Full-time,40,Atlanta,N,67750,65790,0,N,N,N,N,N,67750,N,Y,Y,4,2710,0,0,0,2032,C,0,215949
+E0041,Professional/Technical,Female,White,32,N,2018-03-01,8.84,Full-time,37.5,New York,N,105550,103090,0,N,N,N,N,N,105550,N,Y,Y,6,6333,0,0,0,3166,B,5278,89475
+E0042,Administrative,Female,White,50,N,2018-10-22,8.19,Full-time,40,New York,N,58810,55660,0,N,N,N,N,N,58810,N,Y,Y,4,2352,0,0,0,1764,C,0,33084
+E0043,Senior Management,Female,White,41,N,2011-10-13,15.22,Full-time,40,Chicago HQ,N,275610,268350,0,Y,N,Y,Y,Y,275610,N,Y,Y,8.89,24500,0,0,0,8268,A,33073,729982
+E0044,Professional/Technical,Female,White,31,N,2026-04-15,0.71,Full-time,40,New York,N,115660,111540,0,N,N,N,N,N,115660,Y,N,N,0,0,0,0,0,0,,0,0
+E0045,Professional/Technical,Male,White,59,N,2020-06-18,6.54,Full-time,40,New York,N,165170,158810,0,N,N,N,N,Y,165170,N,Y,N,0,0,0,0,0,4955,B,8258,7748
+E0046,Supervisor,Female,White,34,N,2010-12-31,16,Full-time,40,Atlanta,N,129310,124310,0,N,N,N,N,N,129310,N,Y,N,0,0,0,0,0,3879,B,6466,0
+E0047,Professional/Technical,Male,White,32,N,2014-03-18,12.79,Full-time,40,Chicago HQ,N,146830,140310,0,N,N,N,N,N,146830,N,Y,N,0,0,0,0,0,4405,B,7342,0
+E0048,Administrative,Male,Hispanic or Latino,44,N,2020-06-06,6.57,Full-time,37.5,New York,N,68160,64420,0,N,N,N,N,N,68160,N,Y,Y,4,2726,0,0,0,2045,C,0,63096
+E0049,Senior Management,Male,Hispanic or Latino,54,N,2021-03-15,5.8,Full-time,40,Chicago HQ,N,281260,274190,0,Y,N,Y,Y,Y,281260,N,Y,Y,8.71,24500,8000,0,0,8438,A,33751,171711
+E0050,Administrative,Female,White,45,N,2021-01-19,5.95,Full-time,37.5,New York,N,60150,58960,0,N,N,N,N,N,60150,N,Y,N,0,0,0,0,0,1804,C,0,3935
+E0051,Professional/Technical,Male,Black or African American,31,N,2025-09-16,1.29,Full-time,37.5,Chicago HQ,N,193530,188080,0,N,N,Y,N,Y,193530,N,Y,Y,12.66,24500,0,0,0,5806,A,23224,18805
+E0052,Professional/Technical,Male,Asian,39,N,2022-05-16,4.63,Full-time,42,New York,N,158880,151410,0,N,N,N,N,N,158880,N,Y,N,0,0,0,0,0,4766,B,7944,0
+E0053,Administrative,Female,Asian,55,N,2019-01-27,7.93,Full-time,40,Chicago HQ,N,56500,53980,0,N,N,N,N,N,56500,N,Y,Y,4,2260,0,0,0,1695,C,0,48845
+E0054,Professional/Technical,Male,White,28,N,2025-06-21,1.53,Full-time,37.5,New York,N,148490,140480,0,N,N,N,N,N,148490,N,Y,N,0,0,0,0,0,4455,B,7424,0
+E0055,Hourly Operations,Male,Asian,53,N,2025-06-19,1.53,Full-time,40,Atlanta,N,47100,44580,0,N,N,N,N,N,47100,N,Y,Y,6,2826,0,0,0,1413,C,0,7000
+E0056,Administrative,Male,White,35,N,2026-09-19,0.28,Full-time,42,Atlanta,N,79300,76900,0,N,N,N,N,N,79300,Y,N,N,0,0,0,0,0,0,,0,0
+E0057,Administrative,Female,Hispanic or Latino,19,N,2025-12-31,1,Full-time,40,Chicago HQ,N,71770,67950,0,N,N,N,N,N,71770,Y,N,N,0,0,0,0,0,0,,0,0
+E0058,Administrative,Male,White,39,N,2018-10-04,8.24,Full-time,40,New York,N,92560,89850,0,N,N,N,N,N,92560,N,Y,Y,4,3702,0,0,0,2777,C,0,46978
+E0059,Supervisor,Male,White,44,N,2013-02-10,13.89,Full-time,42,New York,N,117910,112720,0,N,N,N,N,N,117910,N,Y,Y,4,4716,0,0,0,3537,B,5896,119388
+E0060,Administrative,Male,White,45,N,2020-05-24,6.6,Full-time,40,Chicago HQ,N,85530,82480,0,N,N,N,N,N,85530,N,Y,Y,4,3421,0,0,0,2566,C,0,152696
+E0061,Professional/Technical,Male,White,30,N,2015-08-21,11.36,Full-time,40,Chicago HQ,N,209360,200130,0,N,N,Y,N,Y,209360,N,Y,Y,11.7,24500,0,0,0,6281,A,25123,296570
+E0062,Administrative,Female,White,33,N,2023-08-03,3.41,Full-time,42,New York,N,72430,70420,0,N,N,N,N,N,72430,N,Y,Y,8,5794,0,0,0,2173,C,0,29433
+E0063,Professional/Technical,Male,White,60,N,2024-06-05,2.57,Full-time,40,New York,N,80310,78570,0,N,N,N,N,N,80310,N,Y,Y,6,4819,0,0,0,2409,B,4016,16586
+E0064,Professional/Technical,Male,Black or African American,35,N,2026-03-11,0.81,Full-time,42,New York,N,151340,144280,0,N,N,N,N,N,151340,Y,N,N,0,0,0,0,0,0,,0,0
+E0065,Administrative,Female,Hispanic or Latino,46,N,2025-05-03,1.66,Full-time,42,New York,N,58300,56410,0,N,N,N,N,N,58300,N,Y,N,0,0,0,0,0,1749,C,0,0
+E0066,Supervisor,Female,Black or African American,38,N,2025-03-25,1.77,Full-time,40,New York,N,97090,94540,0,N,N,N,N,N,97090,N,Y,Y,8,7767,0,0,0,2913,B,4854,14473
+E0067,Professional/Technical,Female,White,32,N,2017-05-22,9.61,Full-time,42,Atlanta,N,145310,141590,0,N,N,N,N,N,145310,N,Y,Y,8,11625,0,0,0,4359,B,7266,76647
+E0068,Professional/Technical,Female,Asian,38,N,2008-01-27,18.93,Full-time,40,Atlanta,N,120700,114540,0,N,N,N,N,N,120700,N,Y,Y,4,4828,0,0,0,3621,B,6035,266877
+E0069,Professional/Technical,Male,White,55,N,2025-08-01,1.42,Full-time,42,New York,N,103280,100350,0,N,N,N,N,N,103280,N,Y,Y,4,4131,0,0,0,3098,B,5164,32410
+E0070,Supervisor,Male,Hispanic or Latino,48,N,1999-06-22,27.53,Full-time,40,New York,N,72830,71160,0,N,N,N,N,N,72830,N,Y,Y,8,5826,0,0,0,2185,B,3642,222465
+E0071,Professional/Technical,Male,White,41,N,2025-06-04,1.57,Full-time,37.5,New York,N,110700,106200,0,N,N,N,N,N,110700,N,Y,N,0,0,0,0,0,3321,B,5535,0
+E0072,Executive,Male,White,62,N,2026-06-06,0.57,Full-time,42,Atlanta,N,352190,341400,0,Y,N,Y,Y,Y,352190,Y,N,N,0,0,0,0,0,0,,0,0
+E0073,Professional/Technical,Male,White,36,N,2021-11-28,5.09,Full-time,40,Chicago HQ,N,117620,115240,0,N,N,N,N,N,117620,N,Y,Y,6,7057,0,0,0,3529,B,5881,75172
+E0074,Administrative,Female,White,37,N,2017-10-01,9.25,Full-time,40,New York,N,72220,68360,0,N,N,N,N,N,72220,N,Y,N,0,0,0,0,0,2167,C,0,10982
+E0075,Administrative,Female,Hispanic or Latino,45,N,2018-10-22,8.19,Full-time,40,New York,N,55110,53730,0,N,N,N,N,N,55110,N,Y,N,0,0,0,0,0,1653,C,0,7679
+E0076,Professional/Technical,Female,White,31,N,2023-06-18,3.54,Full-time,40,Chicago HQ,N,209740,204040,0,N,N,Y,N,Y,209740,N,Y,Y,11.68,24500,0,0,0,6292,A,25169,45437
+E0077,Supervisor,Male,Hispanic or Latino,42,N,2026-11-24,0.1,Full-time,37.5,Chicago HQ,N,86760,83730,0,N,N,N,N,N,86760,Y,N,N,0,0,0,0,0,0,,0,0
+E0078,Supervisor,Male,White,40,N,2025-08-26,1.35,Full-time,40,Chicago HQ,N,101060,96340,0,N,N,N,N,N,101060,N,Y,Y,8,8085,0,0,0,3032,B,5053,13825
+E0079,Senior Management,Male,White,56,N,2025-02-09,1.89,Full-time,40,New York,N,265720,254460,0,Y,N,Y,Y,Y,265720,N,Y,Y,9.22,24500,8000,0,0,7972,A,31886,58658
+E0080,Executive,Male,White,63,N,2025-05-21,1.61,Full-time,42,Atlanta,N,467000,447920,0,Y,N,Y,Y,Y,360000,N,Y,Y,6.81,24500,11250,0,0,10800,A,36700,86331
+E0081,Senior Management,Female,White,55,N,2017-10-01,9.25,Full-time,40,Atlanta,N,249540,240230,0,Y,N,Y,Y,Y,249540,N,Y,Y,9.82,24500,8000,0,0,7486,A,29945,347823
+E0082,Hourly Operations,Female,Black or African American,37,N,2019-03-11,7.81,Full-time,40,New York,N,39300,38490,0,N,N,N,N,N,39300,N,Y,Y,4,1572,0,0,0,1179,C,0,37424
+E0083,Professional/Technical,Female,Black or African American,29,N,2023-09-10,3.31,Full-time,40,Chicago HQ,N,130180,125800,0,N,N,N,N,N,130180,N,Y,Y,6,7811,0,0,0,3905,B,6509,35423
+E0084,Professional/Technical,Male,White,61,N,2026-03-17,0.79,Full-time,40,Atlanta,N,147760,140160,0,N,N,N,N,N,147760,Y,N,N,0,0,0,0,0,0,,0,0
+E0085,Hourly Operations,Male,White,36,N,2026-10-29,0.17,Part-time,26,Chicago HQ,N,24040,22980,0,N,N,N,N,N,24040,Y,N,N,0,0,0,0,0,0,,0,0
+E0086,Senior Management,Male,White,43,N,2021-04-09,5.73,Full-time,42,New York,N,295600,280800,0,Y,N,Y,Y,Y,295600,N,Y,Y,8.29,24500,0,0,0,8868,A,35472,85681
+E0087,Professional/Technical,Male,White,33,N,2012-01-01,15,Full-time,42,New York,N,181380,177100,0,N,N,Y,N,Y,181380,N,Y,Y,13.51,24500,0,0,0,5441,A,21766,190686
+E0088,Administrative,Female,White,45,N,2021-02-09,5.89,Full-time,40,Atlanta,N,61690,58810,0,N,N,N,N,N,61690,N,Y,Y,4,2468,0,0,0,1851,C,0,28384
+E0089,Hourly Operations,Female,Hispanic or Latino,29,N,2017-01-02,9.99,Full-time,40,Atlanta,N,56850,53810,0,N,N,N,N,N,56850,N,Y,Y,10,5685,0,0,0,1706,C,0,49854
+E0090,Administrative,Female,White,41,N,2025-11-24,1.1,Full-time,40,Chicago HQ,N,55310,52650,0,N,N,N,N,N,55310,N,Y,N,0,0,0,0,0,1659,C,0,0
+E0091,Administrative,Female,White,45,N,2022-12-21,4.03,Full-time,40,Atlanta,N,72340,70330,0,N,N,N,N,N,72340,N,Y,Y,8,5787,0,0,0,2170,C,0,28941
+E0092,Professional/Technical,Female,White,47,N,2018-07-24,8.44,Full-time,40,Atlanta,N,132220,127520,0,N,N,N,N,N,132220,N,Y,N,0,0,0,0,0,3967,B,6611,19494
+E0093,Administrative,Female,Black or African American,39,N,2017-06-30,9.5,Full-time,40,New York,N,56990,54870,0,N,N,N,N,N,56990,N,Y,Y,6,3419,0,0,0,1710,C,0,66779
+E0094,Hourly Operations,Male,Hispanic or Latino,32,N,2023-02-03,3.91,Full-time,37.5,New York,N,54530,52400,0,N,N,N,N,N,54530,N,Y,Y,4,2181,0,0,0,1636,C,0,15463
+E0095,Professional/Technical,Male,White,40,N,2023-04-01,3.75,Full-time,42,Chicago HQ,N,142350,137200,0,N,N,N,N,N,142350,N,Y,Y,10,14235,0,0,0,4270,B,7118,74301
+E0096,Administrative,Female,Black or African American,59,N,2016-01-31,10.92,Full-time,40,Chicago HQ,N,49370,46960,0,N,N,N,N,N,49370,N,Y,Y,6,2962,0,0,0,1481,C,0,26906
+E0097,Professional/Technical,Female,White,44,N,2024-06-05,2.57,Full-time,42,New York,N,135460,131170,0,N,N,N,N,N,135460,N,Y,Y,6,8128,0,0,0,4064,B,6773,37746
+E0098,Administrative,Female,Hispanic or Latino,58,N,2021-08-02,5.41,Full-time,40,Atlanta,N,85660,81730,0,N,N,N,N,N,85660,N,Y,Y,6,5140,0,0,0,2570,C,0,106042
+E0099,Professional/Technical,Male,White,47,N,2025-06-22,1.52,Full-time,40,New York,N,163080,155000,0,N,N,N,N,Y,163080,N,Y,Y,10,16308,0,0,0,4892,B,8154,44833
+E0100,Administrative,Male,Hispanic or Latino,18,N,2026-12-13,0.05,Full-time,37.5,New York,N,68490,66800,0,N,N,N,N,N,68490,Y,N,N,0,0,0,0,0,0,,0,0
+E0101,Professional/Technical,Female,Hispanic or Latino,47,N,2025-01-25,1.93,Full-time,42,Atlanta,N,153890,150810,0,N,N,N,N,N,153890,N,Y,Y,6,9233,0,0,0,4617,B,7694,43878
+E0102,Professional/Technical,Male,White,22,N,2022-12-31,4,Full-time,40,Atlanta,N,123440,120010,0,N,N,N,N,N,123440,N,Y,Y,4,4938,0,0,0,3703,B,6172,71698
+E0103,Professional/Technical,Female,Hispanic or Latino,38,N,2020-10-17,6.2,Full-time,40,Atlanta,N,117090,111980,0,N,N,N,N,N,117090,N,Y,Y,6,7025,0,0,0,3513,B,5854,82251
+E0104,Hourly Operations,Female,Black or African American,44,N,2019-05-28,7.59,Full-time,42,Atlanta,N,34370,32610,0,N,N,N,N,N,34370,N,Y,Y,6,2062,0,0,0,1031,C,0,30447
+E0105,Professional/Technical,Female,White,46,N,2026-07-21,0.45,Full-time,37.5,Atlanta,N,164980,160120,0,N,N,Y,N,Y,164980,Y,N,N,0,0,0,0,0,0,,0,0
+E0106,Professional/Technical,Female,Asian,34,N,2020-10-03,6.24,Full-time,40,Atlanta,N,138840,135240,0,N,N,N,N,N,138840,N,Y,Y,6,8330,0,0,0,4165,B,6942,76185
+E0107,Professional/Technical,Male,Asian,45,Y,2026-08-28,0.34,Full-time,40,Chicago HQ,N,155460,150540,0,N,N,N,N,N,155460,Y,N,N,0,0,0,0,0,0,,0,0
+E0108,Professional/Technical,Female,White,46,N,2026-08-08,0.4,Full-time,42,Chicago HQ,N,128810,123400,0,N,N,N,N,N,128810,Y,N,N,0,0,0,0,0,0,,0,0
+E0109,Administrative,Male,White,52,N,2022-08-14,4.38,Full-time,40,New York,N,60240,57410,0,N,N,N,N,N,60240,N,Y,Y,6,3614,0,0,0,1807,C,0,22577
+E0110,Professional/Technical,Female,White,40,N,2026-07-20,0.45,Full-time,40,New York,N,131430,125560,0,N,N,N,N,N,131430,Y,N,N,0,0,0,0,0,0,,0,0
+E0111,Administrative,Male,Black or African American,42,N,2025-09-07,1.31,Full-time,42,Chicago HQ,N,48130,45580,0,N,N,N,N,N,48130,N,Y,Y,4,1925,0,0,0,1444,C,0,16109
+E0112,Professional/Technical,Female,White,35,N,2026-11-01,0.16,Full-time,37.5,New York,N,132900,127910,0,N,N,N,N,N,132900,Y,N,N,0,0,0,0,0,0,,0,0
+E0113,Professional/Technical,Male,White,33,N,2026-10-15,0.21,Full-time,37.5,Chicago HQ,N,168100,163310,0,N,N,Y,N,Y,168100,Y,N,N,0,0,0,0,0,0,,0,0
+E0114,Supervisor,Male,White,47,N,2025-01-29,1.92,Full-time,40,New York,N,88300,84110,0,N,N,N,N,N,88300,N,Y,Y,4,3532,0,0,0,2649,B,4415,6852
+E0115,Administrative,Female,White,26,N,2019-06-01,7.58,Full-time,42,Chicago HQ,N,79460,75170,0,N,N,N,N,N,79460,N,Y,Y,4,3178,0,0,0,2384,C,0,68692
+E0116,Executive,Male,White,57,N,2024-11-04,2.15,Full-time,40,New York,N,491310,477610,0,Y,N,Y,Y,Y,360000,N,Y,Y,6.81,24500,8000,0,0,10800,A,36700,164967
+E0117,Professional/Technical,Male,Hispanic or Latino,70,N,2023-02-11,3.89,Full-time,40,Atlanta,N,106030,100270,0,N,N,N,N,N,106030,N,Y,N,0,0,0,0,0,3181,B,5302,0
+E0118,Professional/Technical,Male,Asian,43,N,2026-09-20,0.28,Full-time,40,New York,N,149370,142850,0,N,N,N,N,N,149370,Y,N,N,0,0,0,0,0,0,,0,0
+E0119,Professional/Technical,Male,Hispanic or Latino,37,N,2026-12-09,0.06,Full-time,37.5,New York,N,143100,135180,0,N,N,N,N,N,143100,Y,N,N,0,0,0,0,0,0,,0,0
+E0120,Professional/Technical,Female,Asian,38,N,2015-10-27,11.18,Full-time,40,New York,N,157380,151710,0,N,N,N,N,N,157380,N,Y,N,0,0,0,0,0,4721,B,7869,19806
+E0121,Supervisor,Male,White,45,N,2025-05-23,1.61,Full-time,40,Chicago HQ,N,109990,104370,0,N,N,N,N,N,109990,N,Y,Y,6,6599,0,0,0,3300,B,5500,17271
+E0122,Professional/Technical,Male,White,31,N,2025-10-03,1.24,Full-time,42,Atlanta,N,170310,162990,0,N,N,Y,N,Y,170310,N,Y,Y,14.39,24500,0,0,0,5109,A,20437,14328
+E0123,Professional/Technical,Male,White,42,N,2025-07-26,1.43,Full-time,37.5,Atlanta,N,127990,124520,0,N,N,N,N,N,127990,N,Y,N,0,0,0,0,0,3840,B,6400,4203
+E0124,Executive,Male,White,42,N,2015-05-02,11.67,Full-time,42,New York,N,510630,488520,0,Y,N,Y,Y,Y,360000,N,Y,Y,6.81,24500,0,0,0,10800,A,36700,705364
+E0125,Administrative,Male,Hispanic or Latino,42,Y,2017-09-05,9.32,Full-time,42,New York,N,71030,68920,0,N,N,N,N,N,71030,N,Y,N,0,0,0,0,0,2131,C,0,0
+E0126,Professional/Technical,Male,White,38,N,2006-12-31,20,Full-time,42,Atlanta,N,183710,179160,0,N,N,Y,N,Y,183710,N,Y,Y,13.34,24500,0,0,0,5511,A,22045,682609
+E0127,Professional/Technical,Male,White,59,N,2020-09-16,6.29,Full-time,40,New York,N,134980,130910,0,N,N,N,N,N,134980,N,Y,Y,6,8099,0,0,0,4049,B,6749,50285
+E0128,Professional/Technical,Male,White,44,N,2013-05-28,13.59,Full-time,37.5,New York,N,169800,164150,0,N,N,Y,N,Y,169800,N,Y,Y,14.43,24500,0,0,0,5094,A,20376,117590
+E0129,Administrative,Female,White,44,N,2026-02-25,0.85,Full-time,37.5,Chicago HQ,N,54650,52560,0,N,N,N,N,N,54650,Y,N,N,0,0,0,0,0,0,,0,0
+E0130,Administrative,Male,White,29,N,2025-05-30,1.59,Full-time,40,Chicago HQ,N,67220,64420,0,N,N,N,N,N,67220,N,Y,Y,4,2689,0,0,0,2017,C,0,7414
+E0131,Executive,Male,Hispanic or Latino,56,Y,2014-03-17,12.79,Full-time,40,New York,N,463770,438360,0,Y,N,Y,Y,Y,360000,N,Y,Y,6.81,24500,8000,0,0,10800,A,36700,990034
+E0132,Professional/Technical,Female,White,40,N,2023-04-06,3.74,Full-time,37.5,Chicago HQ,N,166150,162430,0,N,N,Y,N,Y,166150,N,Y,Y,14.75,24500,0,0,0,4984,A,19938,33202
+E0133,Senior Management,Male,Hispanic or Latino,62,N,2014-04-10,12.73,Full-time,42,Chicago HQ,N,401010,387480,0,Y,N,Y,Y,Y,360000,N,Y,Y,6.81,24500,11250,0,0,10800,A,36700,328774
+E0134,Professional/Technical,Male,Asian,37,Y,2021-06-27,5.51,Full-time,40,New York,N,122930,116170,0,N,N,N,N,N,122930,N,Y,Y,8,9834,0,0,0,3688,B,6146,57783
+E0135,Administrative,Male,Black or African American,49,N,2023-06-14,3.55,Full-time,40,New York,N,58990,56830,0,N,N,N,N,N,58990,N,Y,Y,4,2360,0,0,0,1770,C,0,19839
+E0136,Professional/Technical,Male,Asian,30,N,2014-12-31,12,Full-time,37.5,New York,N,126320,123450,0,N,N,N,N,N,126320,N,Y,N,0,0,0,0,0,3790,B,6316,23688
+E0137,Administrative,Female,Hispanic or Latino,44,Y,2023-10-26,3.18,Full-time,40,Chicago HQ,N,51570,48680,0,N,N,N,N,N,51570,N,Y,Y,4,2063,0,0,0,1547,C,0,5350
+E0138,Professional/Technical,Male,White,44,N,2026-11-15,0.13,Full-time,40,Chicago HQ,N,111770,106980,0,N,N,N,N,N,111770,Y,N,N,0,0,0,0,0,0,,0,0
+E0139,Professional/Technical,Male,White,35,N,2024-01-13,2.97,Full-time,37.5,Chicago HQ,N,122770,118680,0,N,N,N,N,N,122770,N,Y,Y,8,9822,0,0,0,3683,B,6138,58082
+E0140,Administrative,Male,Hispanic or Latino,35,N,2020-10-14,6.21,Full-time,40,Chicago HQ,N,65330,63980,0,N,N,N,N,N,65330,N,Y,N,0,0,0,0,0,1960,C,0,0
+E0141,Supervisor,Female,Hispanic or Latino,43,N,2024-11-15,2.12,Full-time,37.5,New York,N,98780,94460,0,N,N,N,N,N,98780,N,Y,N,0,0,0,0,0,2963,B,4939,3463
+E0142,Senior Management,Male,White,48,N,1996-12-31,30,Full-time,40,New York,N,275620,267600,0,Y,N,Y,Y,Y,275620,N,Y,Y,8.89,24500,0,0,0,8269,A,33074,2064691
+E0143,Supervisor,Male,White,55,N,2013-02-01,13.91,Full-time,42,New York,N,112200,105870,0,N,N,N,N,N,112200,N,Y,Y,6,6732,0,0,0,3366,B,5610,155996
+E0144,Executive,Female,White,60,N,2015-03-22,11.78,Full-time,42,Chicago HQ,N,357210,342440,0,Y,N,Y,Y,Y,357210,N,Y,Y,6.86,24500,11250,0,0,10716,A,36784,815912
+E0145,Professional/Technical,Male,White,44,N,2009-11-12,17.13,Full-time,40,New York,N,161770,158190,0,N,N,N,N,N,161770,N,Y,Y,8,12942,0,0,0,4853,B,8088,491012
+E0146,Professional/Technical,Male,White,38,N,2014-03-20,12.78,Full-time,40,New York,N,132830,128680,0,N,N,N,N,N,132830,N,Y,Y,8,10626,0,0,0,3985,B,6642,205372
+E0147,Administrative,Male,White,21,N,2024-01-01,3,Full-time,40,Chicago HQ,N,64150,60940,0,N,N,N,N,N,64150,N,Y,Y,4,2566,0,0,0,1924,C,0,25132
+E0148,Administrative,Female,Asian,48,N,2022-06-12,4.55,Full-time,40,Chicago HQ,N,68510,64870,0,N,N,N,N,N,68510,N,Y,Y,6,4111,0,0,0,2055,C,0,30091
+E0149,Executive,Male,White,53,N,2017-04-22,9.69,Full-time,37.5,Atlanta,N,521310,502490,0,Y,N,Y,Y,Y,360000,N,Y,Y,6.81,24500,8000,0,0,10800,A,36700,625998
+E0150,Professional/Technical,Female,Asian,46,N,2025-03-04,1.83,Full-time,42,Atlanta,N,168960,165210,0,N,N,Y,N,Y,168960,N,Y,N,0,0,0,0,0,5069,A,20275,1318
+E0151,Professional/Technical,Male,Hispanic or Latino,61,N,2018-08-22,8.36,Full-time,40,Atlanta,N,159550,153260,0,N,N,N,N,N,159550,N,Y,Y,6,9573,0,0,0,4786,B,7978,48818
+E0152,Senior Management,Male,White,48,N,2018-05-30,8.59,Full-time,40,Chicago HQ,N,274250,266050,0,Y,N,Y,Y,Y,274250,N,Y,Y,8.93,24500,0,0,0,8228,A,32910,599389
+E0153,Executive,Male,White,43,N,2021-08-22,5.36,Full-time,40,Chicago HQ,N,551440,529800,0,Y,N,Y,Y,Y,360000,N,Y,Y,6.81,24500,0,0,0,10800,A,36700,340896
+E0154,Administrative,Female,White,28,N,2024-03-19,2.78,Full-time,42,Chicago HQ,N,70310,67160,0,N,N,N,N,N,70310,N,Y,Y,6,4219,0,0,0,2109,C,0,10523
+E0155,Administrative,Male,Hispanic or Latino,42,N,2025-12-08,1.06,Full-time,40,New York,N,72180,69880,0,N,N,N,N,N,72180,N,Y,N,0,0,0,0,0,2165,C,0,0
+E0156,Professional/Technical,Female,White,43,N,2023-05-31,3.59,Full-time,42,New York,N,161470,155030,0,N,N,N,N,N,161470,N,Y,Y,4,6459,0,0,0,4844,B,8074,43146
+E0157,Professional/Technical,Female,White,42,N,2019-02-08,7.89,Full-time,37.5,Chicago HQ,N,120230,115200,0,N,N,N,N,N,120230,N,Y,N,0,0,0,0,0,3607,B,6012,0
+E0158,Professional/Technical,Male,White,34,N,2025-11-12,1.13,Full-time,40,New York,N,171970,168560,0,N,N,Y,N,Y,171970,N,Y,Y,14.25,24500,0,0,0,5159,A,20636,29780
+E0159,Professional/Technical,Female,Asian,44,N,2021-12-12,5.05,Full-time,40,Chicago HQ,N,142780,136680,0,N,N,N,N,N,142780,N,Y,Y,8,11422,0,0,0,4283,B,7139,28204
+E0160,Professional/Technical,Male,White,42,N,2025-03-17,1.79,Full-time,40,Atlanta,N,113290,107780,0,N,N,N,N,N,113290,N,Y,N,0,0,0,0,0,3399,B,5664,6492
+E0161,Hourly Operations,Female,Hispanic or Latino,18,N,2026-12-13,0.05,Full-time,40,New York,N,54190,52470,0,N,N,N,N,N,54190,Y,N,N,0,0,0,0,0,0,,0,0
+E0162,Professional/Technical,Male,Asian,37,N,2025-05-31,1.59,Full-time,40,Atlanta,N,119500,115320,0,N,N,N,N,N,119500,N,Y,Y,10,11950,0,0,0,3585,B,5975,25125
+E0163,Professional/Technical,Male,White,38,N,2020-03-26,6.77,Full-time,40,Chicago HQ,N,99200,96490,0,N,N,N,N,N,99200,N,Y,Y,8,7936,0,0,0,2976,B,4960,145018
+E0164,Professional/Technical,Male,White,44,N,2015-10-21,11.2,Full-time,37.5,New York,N,102180,96900,0,N,N,N,N,N,102180,N,Y,Y,6,6131,0,0,0,3065,B,5109,78604
+E0165,Professional/Technical,Male,Hispanic or Latino,52,N,2024-03-11,2.81,Full-time,37.5,Atlanta,N,172390,163250,0,N,N,Y,N,Y,172390,N,Y,Y,14.21,24500,8000,0,0,5172,A,20687,48085
+E0166,Professional/Technical,Female,Asian,59,N,2014-05-06,12.65,Full-time,40,Chicago HQ,N,97180,93020,0,N,N,N,N,N,97180,N,Y,Y,6,5831,0,0,0,2915,B,4859,83140
+E0167,Professional/Technical,Male,White,29,N,2023-02-19,3.86,Full-time,42,Chicago HQ,N,130600,126690,0,N,N,N,N,N,130600,N,Y,Y,8,10448,0,0,0,3918,B,6530,31452
+E0168,Professional/Technical,Female,White,26,N,2018-12-31,8,Full-time,37.5,Chicago HQ,N,192070,181260,0,N,N,Y,N,Y,192070,N,Y,Y,12.76,24500,0,0,0,5762,A,23048,65226
+E0169,Professional/Technical,Male,Hispanic or Latino,53,N,2026-06-26,0.51,Full-time,40,Chicago HQ,N,168240,159770,0,N,N,N,N,Y,168240,Y,N,N,0,0,0,0,0,0,,0,0
+E0170,Professional/Technical,Male,White,19,N,2026-12-04,0.07,Full-time,37.5,Atlanta,N,158840,152350,0,N,N,N,N,N,158840,Y,N,N,0,0,0,0,0,0,,0,0
+E0171,Professional/Technical,Female,White,44,N,2017-05-10,9.64,Full-time,42,New York,N,201670,194190,0,N,N,Y,N,Y,201670,N,Y,N,0,0,0,0,0,6050,A,24200,0
+E0172,Administrative,Female,Hispanic or Latino,52,N,2024-03-03,2.83,Full-time,40,Chicago HQ,N,58040,54850,0,N,N,N,N,N,58040,N,Y,Y,8,4643,0,0,0,1741,C,0,17614
+E0173,Supervisor,Female,White,40,N,2018-08-23,8.36,Full-time,37.5,Atlanta,N,117340,113890,0,N,N,N,N,N,117340,N,Y,Y,6,7040,0,0,0,3520,B,5867,126881
+E0174,Professional/Technical,Female,Asian,49,N,2024-03-16,2.79,Full-time,40,Atlanta,N,142620,137890,0,N,N,N,N,N,142620,N,Y,N,0,0,0,0,0,4279,B,7131,8068
+E0175,Professional/Technical,Female,White,22,N,2024-01-02,3,Full-time,40,Chicago HQ,N,136230,132630,0,N,N,N,N,N,136230,N,Y,N,0,0,0,0,0,4087,B,6812,7408
+E0176,Professional/Technical,Female,Asian,39,N,2022-07-21,4.45,Full-time,40,New York,N,162720,159480,0,N,N,N,N,N,162720,N,Y,Y,10,16272,0,0,0,4882,B,8136,40044
+E0177,Professional/Technical,Female,Asian,38,N,2026-07-19,0.45,Full-time,40,Chicago HQ,N,127960,122010,0,N,N,N,N,N,127960,Y,N,N,0,0,0,0,0,0,,0,0
+E0178,Administrative,Female,White,47,N,2015-01-14,11.96,Full-time,37.5,New York,N,82280,78910,0,N,N,N,N,N,82280,N,Y,Y,4,3291,0,0,0,2468,C,0,105900
+E0179,Professional/Technical,Female,White,29,N,2018-01-12,8.97,Full-time,40,New York,N,164760,161130,0,N,N,Y,N,Y,164760,N,Y,Y,14.87,24500,0,0,0,4943,A,19771,94972
+E0180,Professional/Technical,Male,Asian,28,N,2016-12-31,10,Full-time,40,New York,N,137490,129760,0,N,N,N,N,N,137490,N,Y,N,0,0,0,0,0,4125,B,6874,0
+E0181,Professional/Technical,Male,White,43,Y,2024-12-06,2.07,Full-time,40,Chicago HQ,N,168180,164080,0,N,N,Y,N,Y,168180,N,Y,Y,14.57,24500,0,0,0,5045,A,20182,44904
+E0182,Professional/Technical,Female,White,47,N,2023-10-25,3.18,Full-time,42,Atlanta,N,126430,122810,0,N,N,N,N,N,126430,N,Y,Y,4,5057,0,0,0,3793,B,6322,45041
+E0183,Professional/Technical,Female,White,47,Y,2025-03-19,1.79,Full-time,40,New York,N,124430,120970,0,N,N,N,N,N,124430,N,Y,Y,4,4977,0,0,0,3733,B,6222,16843
+E0184,Administrative,Male,Asian,54,Y,2021-09-08,5.31,Full-time,40,Chicago HQ,N,60980,59480,0,N,N,N,N,N,60980,N,Y,Y,6,3659,0,0,0,1829,C,0,40333
+E0185,Professional/Technical,Female,White,28,N,2025-02-14,1.88,Full-time,37.5,Atlanta,N,217480,209770,0,N,N,Y,N,Y,217480,N,Y,Y,11.27,24500,0,0,0,6524,A,26098,52202
+E0186,Professional/Technical,Male,White,36,N,2024-07-24,2.44,Full-time,40,Chicago HQ,N,188540,183110,0,N,N,Y,N,Y,188540,N,Y,Y,10,18854,0,0,0,5656,A,22625,30180
+E0187,Professional/Technical,Female,White,31,N,2026-05-10,0.64,Full-time,40,Chicago HQ,N,162390,157500,0,N,N,N,N,N,162390,Y,N,N,0,0,0,0,0,0,,0,0
+E0188,Professional/Technical,Female,White,49,Y,1996-01-01,31,Full-time,40,New York,N,137390,131970,0,N,N,N,N,N,137390,N,Y,Y,8,10991,0,0,0,4122,B,6870,290657
+E0189,Administrative,Female,White,46,N,2024-11-08,2.14,Full-time,42,New York,N,71300,68150,0,N,N,N,N,N,71300,N,Y,Y,8,5704,0,0,0,2139,C,0,45815
+E0190,Supervisor,Male,Asian,57,N,2022-12-23,4.02,Full-time,40,Chicago HQ,N,101150,95940,0,N,N,N,N,N,101150,N,Y,Y,6,6069,0,0,0,3034,B,5058,32475
+E0191,Professional/Technical,Female,White,31,N,2026-09-12,0.3,Full-time,37.5,Atlanta,N,128360,123480,0,N,N,N,N,N,128360,Y,N,N,0,0,0,0,0,0,,0,0
+E0192,Executive,Female,White,45,N,2009-01-27,17.92,Full-time,40,Atlanta,N,520120,506920,0,Y,N,Y,Y,Y,360000,N,Y,Y,6.81,24500,0,0,0,10800,A,36700,965439
+E0193,Professional/Technical,Male,White,48,N,2026-02-26,0.84,Full-time,40,Chicago HQ,N,100560,96660,0,N,N,N,N,N,100560,Y,N,N,0,0,0,0,0,0,,0,0
+E0194,Hourly Operations,Female,Hispanic or Latino,18,N,2026-12-13,0.05,Full-time,40,Atlanta,N,44380,42820,0,N,N,N,N,N,44380,Y,N,N,0,0,0,0,0,0,,0,0
+E0195,Professional/Technical,Male,Hispanic or Latino,43,N,2022-04-25,4.68,Full-time,40,Atlanta,N,139370,133090,0,N,N,N,N,N,139370,N,Y,Y,6,8362,0,0,0,4181,B,6968,115599
+E0196,Administrative,Male,Asian,46,Y,2018-10-11,8.22,Full-time,42,Atlanta,N,57780,56130,0,N,N,N,N,N,57780,N,Y,Y,8,4622,0,0,0,1733,C,0,75821
+E0197,Professional/Technical,Male,White,47,N,2023-03-30,3.76,Full-time,40,Atlanta,N,169260,161620,0,N,N,Y,N,Y,169260,N,Y,Y,14.47,24500,0,0,0,5078,A,20311,24232
+E0198,Supervisor,Male,Black or African American,44,N,2022-09-02,4.33,Full-time,42,Chicago HQ,N,99680,94340,0,N,N,N,N,N,99680,N,Y,Y,6,5981,0,0,0,2990,B,4984,169832
+E0199,Professional/Technical,Male,White,39,N,2013-04-19,13.7,Full-time,40,New York,N,144700,141060,0,N,N,N,N,N,144700,N,Y,N,0,0,0,0,0,4341,B,7235,0
+E0200,Administrative,Female,White,37,N,2021-09-27,5.26,Full-time,40,New York,N,65140,62580,0,N,N,N,N,N,65140,N,Y,Y,4,2606,0,0,0,1954,C,0,23663
+E0201,Professional/Technical,Male,White,44,N,2005-09-23,21.27,Full-time,37.5,Chicago HQ,N,133210,126810,0,N,N,N,N,N,133210,N,Y,N,0,0,0,0,0,3996,B,6660,0
+E0202,Administrative,Female,Hispanic or Latino,35,N,2009-12-31,17,Full-time,42,New York,N,60880,58290,0,N,N,N,N,N,60880,N,Y,N,0,0,0,0,0,1826,C,0,20130
+E0203,Administrative,Male,Black or African American,23,N,2026-07-06,0.49,Full-time,37.5,Chicago HQ,N,70090,66530,0,N,N,N,N,N,70090,Y,N,N,0,0,0,0,0,0,,0,0
+E0204,Professional/Technical,Male,White,43,N,2026-09-07,0.31,Full-time,40,New York,N,109580,104220,0,N,N,N,N,N,109580,Y,N,N,0,0,0,0,0,0,,0,0
+E0205,Professional/Technical,Male,White,52,N,2022-07-15,4.46,Full-time,37.5,Atlanta,N,189240,179400,0,N,N,Y,N,Y,189240,N,Y,Y,12.95,24500,8000,0,0,5677,A,22709,213141
+E0206,Hourly Operations,Male,Hispanic or Latino,30,N,2026-09-07,0.31,Full-time,40,New York,N,70110,67560,0,N,N,N,N,N,70110,Y,N,N,0,0,0,0,0,0,,0,0
+E0207,Professional/Technical,Female,White,29,Y,2019-08-02,7.41,Full-time,37.5,Atlanta,N,143380,136720,0,N,N,N,N,N,143380,N,Y,N,0,0,0,0,0,4301,B,7169,37022
+E0208,Senior Management,Male,Asian,58,N,2026-09-11,0.3,Full-time,40,Chicago HQ,N,233430,227000,0,Y,N,Y,N,Y,233430,Y,N,N,0,0,0,0,0,0,,0,0
+E0209,Administrative,Female,Black or African American,47,N,2004-05-04,22.66,Full-time,40,Atlanta,N,71800,69710,0,N,N,N,N,N,71800,N,Y,N,0,0,0,0,0,2154,C,0,0
+E0210,Professional/Technical,Male,White,39,N,2026-10-08,0.23,Full-time,40,Chicago HQ,N,126980,120830,0,N,N,N,N,N,126980,Y,N,N,0,0,0,0,0,0,,0,0
+E0211,Professional/Technical,Male,Asian,45,N,2017-03-04,9.83,Full-time,42,New York,N,127330,124000,0,N,N,N,N,N,127330,N,Y,N,0,0,0,0,0,3820,B,6366,25003
+E0212,Professional/Technical,Male,White,60,N,2019-02-05,7.9,Full-time,40,Atlanta,N,126670,123540,0,N,N,N,N,N,126670,N,Y,Y,4,5067,0,0,0,3800,B,6334,95302
+E0213,Professional/Technical,Female,Two or More Races,33,N,2020-10-25,6.18,Full-time,40,Atlanta,N,145640,140930,0,N,N,N,N,N,145640,N,Y,Y,8,11651,0,0,0,4369,B,7282,65923
+E0214,Professional/Technical,Female,White,31,N,2025-07-07,1.48,Full-time,40,Chicago HQ,N,142700,135350,0,N,N,N,N,N,142700,N,Y,N,0,0,0,0,0,4281,B,7135,2647
+E0215,Administrative,Female,White,44,N,2024-03-11,2.81,Full-time,42,New York,N,80020,75950,0,N,N,N,N,N,80020,N,Y,Y,8,6402,0,0,0,2401,C,0,77936
+E0216,Professional/Technical,Male,White,50,N,2025-06-05,1.57,Full-time,40,Chicago HQ,N,168070,159070,0,N,N,N,N,Y,168070,N,Y,N,0,0,0,0,0,5042,B,8404,0
+E0217,Supervisor,Female,White,44,N,2016-01-13,10.97,Full-time,42,Atlanta,N,81490,79270,0,N,N,N,N,N,81490,N,Y,Y,10,8149,0,0,0,2445,B,4074,105441
+E0218,Professional/Technical,Male,Hispanic or Latino,35,N,2025-08-20,1.36,Full-time,40,Chicago HQ,N,106950,103770,0,N,N,N,N,N,106950,N,Y,Y,8,8556,0,0,0,3208,B,5348,19682
+E0219,Professional/Technical,Male,Asian,36,N,2024-12-17,2.04,Full-time,40,Chicago HQ,N,139850,134030,0,N,N,N,N,N,139850,N,Y,N,0,0,0,0,0,4196,B,6992,2992
+E0220,Professional/Technical,Female,White,49,N,2012-03-08,14.81,Full-time,40,Atlanta,N,169470,160560,0,N,N,Y,N,Y,169470,N,Y,Y,10,16947,0,0,0,5084,A,20336,275986
+E0221,Professional/Technical,Male,White,55,N,1996-05-01,30.67,Full-time,40,Chicago HQ,N,137850,134230,0,N,N,N,N,N,137850,N,Y,Y,4,5514,0,0,0,4136,B,6892,258993
+E0222,Professional/Technical,Male,White,40,N,2025-10-27,1.18,Full-time,37.5,New York,N,145030,139470,0,N,N,N,N,N,145030,N,Y,N,0,0,0,0,0,4351,B,7252,0
+E0223,Hourly Operations,Male,Two or More Races,52,N,2026-10-01,0.25,Full-time,40,Chicago HQ,N,53380,50840,0,N,N,N,N,N,53380,Y,N,N,0,0,0,0,0,0,,0,0
+E0224,Administrative,Female,Black or African American,56,N,2026-01-22,0.94,Full-time,42,Atlanta,N,84350,79590,0,N,N,N,N,N,84350,Y,N,N,0,0,0,0,0,0,,0,0
+E0225,Administrative,Female,Black or African American,36,N,2011-03-21,15.78,Full-time,40,Chicago HQ,N,57390,54850,0,N,N,N,N,N,57390,N,Y,Y,6,3443,0,0,0,1722,C,0,235173
+E0226,Hourly Operations,Female,Hispanic or Latino,39,N,2024-06-15,2.54,Full-time,37.5,New York,N,58460,55200,0,N,N,N,N,N,58460,N,Y,Y,8,4677,0,0,0,1754,C,0,15294
+E0227,Professional/Technical,Male,White,34,N,2016-03-17,10.79,Full-time,40,Atlanta,N,121550,118150,0,N,N,N,N,N,121550,N,Y,Y,10,12155,0,0,0,3646,B,6078,119256
+E0228,Professional/Technical,Female,White,31,N,2026-08-23,0.36,Full-time,37.5,Atlanta,N,158770,152620,0,N,N,N,N,N,158770,Y,N,N,0,0,0,0,0,0,,0,0
+E0229,Professional/Technical,Male,Asian,53,N,2026-02-09,0.89,Full-time,40,Chicago HQ,N,150330,141890,0,N,N,N,N,N,150330,Y,N,N,0,0,0,0,0,0,,0,0
+E0230,Professional/Technical,Male,White,30,N,2023-03-28,3.76,Full-time,42,Chicago HQ,N,164610,158270,0,N,N,N,N,Y,164610,N,Y,Y,8,13169,0,0,0,4938,B,8230,49388
+E0231,Senior Management,Male,White,54,Y,2014-07-19,12.45,Full-time,40,New York,N,205060,195640,0,Y,N,Y,N,Y,205060,N,Y,Y,11.95,24500,8000,0,0,6152,A,24607,231225
+E0232,Professional/Technical,Female,White,40,N,2025-02-23,1.85,Full-time,42,New York,N,101210,95580,0,N,N,N,N,N,101210,N,Y,Y,4,4048,0,0,0,3036,B,5060,23549
+E0233,Senior Management,Male,Asian,55,N,2025-11-22,1.11,Full-time,40,Chicago HQ,N,200130,193710,0,N,N,Y,N,Y,200130,N,Y,Y,12.24,24500,8000,0,0,6004,A,24016,39128
+E0234,Administrative,Female,White,51,N,2019-06-08,7.56,Full-time,40,Chicago HQ,N,72670,70000,0,N,N,N,N,N,72670,N,Y,Y,4,2907,0,0,0,2180,C,0,42692
+E0235,Professional/Technical,Female,White,18,N,2026-12-13,0.05,Full-time,40,Chicago HQ,N,152690,145220,0,N,N,N,N,N,152690,Y,N,N,0,0,0,0,0,0,,0,0
+E0236,Professional/Technical,Female,White,57,N,2011-09-03,15.33,Full-time,40,Chicago HQ,N,134300,126940,0,N,N,N,N,N,134300,N,Y,Y,10,13430,0,0,0,4029,B,6715,235151
+E0237,Professional/Technical,Female,Hispanic or Latino,38,N,2021-08-30,5.34,Full-time,40,Atlanta,N,206230,198650,0,N,N,Y,N,Y,206230,N,Y,Y,11.88,24500,0,0,0,6187,A,24748,77176
+E0238,Hourly Operations,Female,Hispanic or Latino,22,N,2024-11-05,2.15,Full-time,37.5,Atlanta,N,48850,47510,0,N,N,N,N,N,48850,N,Y,Y,8,3908,0,0,0,1466,C,0,28859
+E0239,Administrative,Female,Black or African American,22,N,2025-06-18,1.54,Full-time,40,Chicago HQ,N,84510,82180,0,N,N,N,N,N,84510,N,Y,Y,4,3380,0,0,0,2535,C,0,17378
+E0240,Professional/Technical,Male,Two or More Races,30,N,2014-12-31,12,Full-time,37.5,Chicago HQ,N,94920,92370,0,N,N,N,N,N,94920,N,Y,N,0,0,0,0,0,2848,B,4746,14545
+E0241,Professional/Technical,Female,Black or African American,38,N,2020-01-15,6.96,Full-time,42,Chicago HQ,N,194150,190080,0,N,N,Y,N,Y,194150,N,Y,Y,12.62,24500,0,0,0,5824,A,23298,316036
+E0242,Professional/Technical,Male,Black or African American,18,N,2026-12-13,0.05,Full-time,42,New York,N,139660,132810,0,N,N,N,N,N,139660,Y,N,N,0,0,0,0,0,0,,0,0
+E0243,Professional/Technical,Male,White,28,N,2018-10-19,8.2,Full-time,42,New York,N,125630,121310,0,N,N,N,N,N,125630,N,Y,Y,6,7538,0,0,0,3769,B,6282,60276
+E0244,Administrative,Female,Black or African American,24,N,2024-07-16,2.46,Full-time,40,Atlanta,N,68870,66950,0,N,N,N,N,N,68870,N,Y,Y,8,5510,0,0,0,2066,C,0,20631
+E0245,Professional/Technical,Female,Asian,37,N,2016-01-15,10.96,Full-time,40,Atlanta,N,155160,147050,0,N,N,N,N,N,155160,N,Y,Y,6,9310,0,0,0,4655,B,7758,180272
+E0246,Professional/Technical,Male,White,45,N,2025-08-17,1.37,Full-time,40,Chicago HQ,N,151890,146800,0,N,N,N,N,N,151890,N,Y,N,0,0,0,0,0,4557,B,7594,4094
+E0247,Professional/Technical,Female,Asian,34,N,2022-03-20,4.78,Full-time,40,Atlanta,N,173920,164860,0,N,N,Y,N,Y,173920,N,Y,Y,14.09,24500,0,0,0,5218,A,20870,101530
+E0248,Administrative,Male,Black or African American,39,N,2023-11-17,3.12,Full-time,42,New York,N,74130,71090,0,N,N,N,N,N,74130,N,Y,Y,8,5930,0,0,0,2224,C,0,13091
+E0249,Senior Management,Female,White,58,N,1998-05-08,28.65,Full-time,40,New York,N,190670,181160,0,N,N,Y,N,Y,190670,N,Y,N,0,0,0,0,0,5720,A,22880,72601
+E0250,Senior Management,Male,White,52,N,2023-02-06,3.9,Full-time,40,Chicago HQ,N,187930,181510,0,N,N,Y,N,Y,187930,N,Y,Y,13.04,24500,8000,0,0,5638,A,22552,62697
+E0251,Professional/Technical,Female,Asian,41,N,2022-05-16,4.63,Full-time,37.5,Chicago HQ,N,135400,129990,0,N,N,N,N,N,135400,N,Y,Y,8,10832,0,0,0,4062,B,6770,45739
+E0252,Professional/Technical,Male,White,45,N,2011-03-06,15.82,Full-time,42,New York,N,161160,157170,0,N,N,N,N,N,161160,N,Y,Y,4,6446,0,0,0,4835,B,8058,218263
+E0253,Administrative,Female,Hispanic or Latino,53,N,2025-05-14,1.63,Full-time,40,Chicago HQ,N,63150,59870,0,N,N,N,N,N,63150,N,Y,Y,4,2526,0,0,0,1894,C,0,28109
+E0254,Hourly Operations,Female,Black or African American,43,N,2025-04-23,1.69,Full-time,40,Chicago HQ,N,48620,47290,0,N,N,N,N,N,48620,N,Y,Y,10,4862,0,0,0,1459,C,0,6701
+E0255,Professional/Technical,Male,White,45,N,2024-09-02,2.33,Full-time,40,Atlanta,N,113840,108280,0,N,N,N,N,N,113840,N,Y,Y,6,6830,0,0,0,3415,B,5692,24739
+E0256,Administrative,Female,White,26,N,2018-12-31,8,Full-time,40,New York,N,62840,61180,0,N,N,N,N,N,62840,N,Y,Y,8,5027,0,0,0,1885,C,0,34504
+E0257,Professional/Technical,Male,Hispanic or Latino,47,N,2024-06-02,2.58,Full-time,40,Chicago HQ,N,124100,118980,0,N,N,N,N,N,124100,N,Y,Y,8,9928,0,0,0,3723,B,6205,31684
+E0258,Professional/Technical,Female,White,50,N,2014-02-08,12.89,Full-time,40,Chicago HQ,N,97950,92520,0,N,N,N,N,N,97950,N,Y,N,0,0,0,0,0,2938,B,4898,0
+E0259,Administrative,Female,White,41,N,2025-09-04,1.32,Full-time,37.5,New York,N,53610,51820,0,N,N,N,N,N,53610,N,Y,Y,4,2144,0,0,0,1608,C,0,2965
+E0260,Administrative,Female,Black or African American,38,N,2026-01-16,0.96,Full-time,40,New York,N,67430,64040,0,N,N,N,N,N,67430,Y,N,N,0,0,0,0,0,0,,0,0
+E0261,Professional/Technical,Female,Asian,30,N,2023-09-13,3.3,Full-time,40,Atlanta,N,97160,94210,0,N,N,N,N,N,97160,N,Y,N,0,0,0,0,0,2915,B,4858,0
+E0262,Executive,Male,White,49,N,2020-12-31,6,Full-time,37.5,New York,N,380400,365000,0,Y,N,Y,Y,Y,360000,N,Y,N,0,0,0,0,0,10800,A,43200,0
+E0263,Hourly Operations,Male,Black or African American,33,N,2026-08-04,0.41,Full-time,40,Chicago HQ,N,43890,41790,0,N,N,N,N,N,43890,Y,N,N,0,0,0,0,0,0,,0,0
+E0264,Administrative,Male,Black or African American,41,N,2026-03-17,0.79,Full-time,40,New York,N,70590,67530,0,N,N,N,N,N,70590,Y,N,N,0,0,0,0,0,0,,0,0
+E0265,Executive,Female,White,44,N,2013-02-05,13.9,Full-time,40,New York,N,368530,356030,0,Y,N,Y,Y,Y,360000,N,Y,Y,6.81,24500,0,0,0,10800,A,36700,500478
+E0266,Hourly Operations,Female,Black or African American,47,N,2011-05-09,15.65,Full-time,40,New York,N,43380,41040,0,N,N,N,N,N,43380,N,Y,Y,8,3470,0,0,0,1301,C,0,178409
+E0267,Professional/Technical,Male,Hispanic or Latino,39,N,2024-04-18,2.7,Full-time,40,New York,N,87990,85950,0,N,N,N,N,N,87990,N,Y,Y,8,7039,0,0,0,2640,B,4400,30088
+E0268,Professional/Technical,Female,White,18,N,2026-12-13,0.05,Full-time,40,Atlanta,N,139550,132700,0,N,N,N,N,N,139550,Y,N,N,0,0,0,0,0,0,,0,0
+E0269,Professional/Technical,Male,Asian,52,N,2012-12-05,14.07,Full-time,42,Chicago HQ,N,129150,122840,0,N,N,N,N,N,129150,N,Y,Y,6,7749,0,0,0,3874,B,6458,111061
+E0270,Supervisor,Female,White,46,N,2019-08-07,7.4,Full-time,37.5,Chicago HQ,N,108320,102650,0,N,N,N,N,N,108320,N,Y,Y,8,8666,0,0,0,3250,B,5416,40017
+E0271,Professional/Technical,Female,White,27,N,2025-11-02,1.16,Full-time,42,Chicago HQ,N,121300,116860,0,N,N,N,N,N,121300,N,Y,N,0,0,0,0,0,3639,B,6065,1087
+E0272,Administrative,Female,White,35,N,2016-09-30,10.25,Full-time,40,New York,N,69190,65970,0,N,N,N,N,N,69190,N,Y,Y,4,2768,0,0,0,2076,C,0,43819
+E0273,Professional/Technical,Female,White,43,N,2025-09-30,1.25,Full-time,40,Atlanta,N,113480,108070,0,N,N,N,N,N,113480,N,Y,N,0,0,0,0,0,3404,B,5674,0
+E0274,Hourly Operations,Male,White,25,N,2024-01-15,2.96,Full-time,40,Chicago HQ,N,51230,49530,0,N,N,N,N,N,51230,N,Y,Y,8,4098,0,0,0,1537,C,0,25539
+E0275,Administrative,Female,White,59,N,2023-02-02,3.91,Full-time,40,Atlanta,N,72080,69580,0,N,N,N,N,N,72080,N,Y,N,0,0,0,0,0,2162,C,0,4003
+E0276,Professional/Technical,Male,Black or African American,46,N,2026-05-02,0.67,Full-time,37.5,New York,N,152750,145420,0,N,N,N,N,N,152750,Y,N,N,0,0,0,0,0,0,,0,0
+E0277,Professional/Technical,Female,Hispanic or Latino,34,N,2026-09-16,0.29,Full-time,42,New York,N,141870,133970,0,N,N,N,N,N,141870,Y,N,N,0,0,0,0,0,0,,0,0
+E0278,Professional/Technical,Male,Hispanic or Latino,45,N,2016-12-29,10,Full-time,42,Atlanta,N,167740,159810,0,N,N,N,N,Y,167740,N,Y,Y,4,6710,0,0,0,5032,B,8387,281647
+E0279,Professional/Technical,Female,White,45,N,2026-03-07,0.82,Full-time,37.5,Chicago HQ,N,170580,165940,0,N,N,Y,N,Y,170580,Y,N,N,0,0,0,0,0,0,,0,0
+E0280,Professional/Technical,Male,Hispanic or Latino,40,N,2026-02-12,0.88,Full-time,42,Chicago HQ,N,118090,113410,0,N,N,N,N,N,118090,Y,N,N,0,0,0,0,0,0,,0,0
+E0281,Administrative,Female,Hispanic or Latino,21,N,2024-01-08,2.98,Full-time,40,Chicago HQ,N,67120,65010,0,N,N,N,N,N,67120,N,Y,Y,4,2685,0,0,0,2014,C,0,23298
+E0282,Administrative,Female,Black or African American,42,N,2019-12-26,7.01,Full-time,37.5,Chicago HQ,N,64770,61310,0,N,N,N,N,N,64770,N,Y,Y,8,5182,0,0,0,1943,C,0,56590
+E0283,Supervisor,Female,White,33,N,2025-12-15,1.04,Full-time,37.5,Chicago HQ,N,100020,96140,0,N,N,N,N,N,100020,N,Y,Y,8,8002,0,0,0,3001,B,5001,12445
+E0284,Executive,Male,White,46,N,2024-07-17,2.46,Full-time,40,Atlanta,N,522170,511770,0,Y,N,Y,Y,Y,360000,N,Y,Y,6.81,24500,0,0,0,10800,A,36700,112532
+E0285,Hourly Operations,Female,Black or African American,43,N,2026-02-09,0.89,Full-time,40,Chicago HQ,N,50280,49090,0,N,N,N,N,N,50280,Y,N,N,0,0,0,0,0,0,,0,0
+E0286,Professional/Technical,Female,Black or African American,37,N,2026-12-13,0.05,Full-time,37.5,New York,N,158220,150760,0,N,N,N,N,N,158220,Y,N,N,0,0,0,0,0,0,,0,0
+E0287,Professional/Technical,Male,White,40,N,2026-05-26,0.6,Full-time,40,New York,N,211480,199870,0,N,N,Y,N,Y,211480,Y,N,N,0,0,0,0,0,0,,0,0
+E0288,Professional/Technical,Female,White,22,N,2022-12-31,4,Full-time,40,New York,N,88680,84400,0,N,N,N,N,N,88680,N,Y,Y,8,7094,0,0,0,2660,B,4434,87268
+E0289,Senior Management,Female,White,52,N,2019-11-16,7.12,Full-time,40,Chicago HQ,N,214830,209110,0,N,N,Y,N,Y,214830,N,Y,Y,11.4,24500,8000,0,0,6445,A,25780,215208
+E0290,Administrative,Female,White,64,N,2018-06-26,8.51,Full-time,40,New York,N,74410,70990,0,N,N,N,N,N,74410,N,Y,N,0,0,0,0,0,2232,C,0,0
+E0291,Administrative,Male,White,29,N,2016-01-01,11,Full-time,42,Atlanta,N,77150,72820,0,N,N,N,N,N,77150,N,Y,Y,6,4629,0,0,0,2314,C,0,115989
+E0292,Professional/Technical,Male,Asian,40,N,2009-09-30,17.25,Full-time,40,Chicago HQ,N,120410,115740,0,N,N,N,N,N,120410,N,Y,Y,8,9633,0,0,0,3612,B,6020,82781
+E0293,Professional/Technical,Female,White,41,N,2018-01-13,8.96,Full-time,40,Chicago HQ,N,141570,137370,0,N,N,N,N,N,141570,N,Y,Y,4,5663,0,0,0,4247,B,7078,119882
+E0294,Hourly Operations,Male,White,28,N,2025-07-14,1.46,Full-time,37.5,Chicago HQ,N,43760,42010,0,N,N,N,N,N,43760,N,Y,Y,4,1750,0,0,0,1313,C,0,8057
+E0295,Administrative,Female,Hispanic or Latino,42,N,2026-10-02,0.25,Full-time,40,New York,N,64050,61600,0,N,N,N,N,N,64050,Y,N,N,0,0,0,0,0,0,,0,0
+E0296,Professional/Technical,Female,Hispanic or Latino,28,N,2023-02-20,3.86,Full-time,37.5,Chicago HQ,N,125050,118510,0,N,N,N,N,N,125050,N,Y,Y,10,12505,0,0,0,3752,B,6252,76234
+E0297,Supervisor,Female,Black or African American,38,N,2025-07-17,1.46,Full-time,40,Chicago HQ,N,118960,112290,0,N,N,N,N,N,118960,N,Y,Y,8,9517,0,0,0,3569,B,5948,30926
+E0298,Executive,Male,White,45,Y,2008-10-04,18.24,Full-time,40,New York,N,405490,392540,0,Y,N,Y,Y,Y,360000,N,Y,Y,6.81,24500,0,0,0,10800,A,36700,345352
+E0299,Professional/Technical,Male,White,55,Y,2013-09-28,13.26,Full-time,42,Atlanta,N,159570,155480,0,N,N,N,N,N,159570,N,Y,Y,4,6383,0,0,0,4787,B,7978,296139
+E0300,Executive,Female,White,54,N,2018-10-21,8.19,Full-time,40,Atlanta,N,573200,544840,0,Y,N,Y,Y,Y,360000,N,Y,Y,6.81,24500,8000,0,0,10800,A,36700,608270
+E0301,Professional/Technical,Female,White,36,N,2019-07-31,7.42,Full-time,40,New York,N,146500,143380,0,N,N,N,N,N,146500,N,Y,N,0,0,0,0,0,4395,B,7325,17193
+E0302,Senior Management,Male,White,48,N,1996-12-31,30,Full-time,37.5,Chicago HQ,N,304380,288700,0,N,N,Y,N,Y,304380,N,Y,Y,8.05,24500,0,0,0,9131,A,36526,528754
+E0303,Supervisor,Male,White,43,N,2021-06-17,5.54,Full-time,37.5,New York,N,119670,116770,0,N,N,N,N,N,119670,N,Y,N,0,0,0,0,0,3590,B,5984,6870
+E0304,Professional/Technical,Male,White,26,N,2024-03-14,2.8,Full-time,37.5,New York,N,187000,181240,0,N,N,Y,N,Y,187000,N,Y,Y,13.1,24500,0,0,0,5610,A,22440,156182
+E0305,Professional/Technical,Male,White,43,N,2025-09-13,1.3,Full-time,42,Atlanta,N,143440,140390,0,N,N,N,N,N,143440,N,Y,Y,6,8606,0,0,0,4303,B,7172,12356
+E0306,Senior Management,Male,White,55,N,2001-10-27,25.18,Full-time,40,Atlanta,N,241230,231130,0,N,N,Y,N,Y,241230,N,Y,Y,10.16,24500,8000,0,0,7237,A,28948,446492
+E0307,Professional/Technical,Male,Hispanic or Latino,33,N,2024-04-19,2.7,Full-time,42,Atlanta,N,155660,152460,0,N,N,N,N,N,155660,N,Y,N,0,0,0,0,0,4670,B,7783,0
+E0308,Professional/Technical,Male,White,28,N,2016-12-31,10,Full-time,40,Chicago HQ,N,171850,168210,0,N,N,Y,N,Y,171850,N,Y,Y,14.26,24500,0,0,0,5156,A,20622,79450
+E0309,Professional/Technical,Female,White,30,N,2024-07-04,2.49,Full-time,40,New York,N,129590,126680,0,N,N,N,N,N,129590,N,Y,Y,4,5184,0,0,0,3888,B,6480,33691
+E0310,Administrative,Female,White,32,N,2022-04-09,4.73,Full-time,42,Atlanta,N,74500,72650,0,N,N,N,N,N,74500,N,Y,N,0,0,0,0,0,2235,C,0,0
+E0311,Professional/Technical,Male,White,34,N,2022-06-10,4.56,Full-time,42,Chicago HQ,N,155990,150610,0,N,N,N,N,N,155990,N,Y,Y,6,9359,0,0,0,4680,B,7800,53362
+E0312,Professional/Technical,Female,White,54,N,2016-08-04,10.41,Full-time,37.5,New York,N,126710,122360,0,N,N,N,N,N,126710,N,Y,Y,8,10137,0,0,0,3801,B,6336,519817
+E0313,Professional/Technical,Male,Black or African American,25,N,2025-10-04,1.24,Full-time,40,New York,N,141240,137490,0,N,N,N,N,N,141240,N,Y,Y,6,8474,0,0,0,4237,B,7062,22336
+E0314,Administrative,Female,Black or African American,40,N,2015-03-09,11.81,Full-time,40,Chicago HQ,N,71600,68100,0,N,N,N,N,N,71600,N,Y,Y,6,4296,0,0,0,2148,C,0,77618
+E0315,Professional/Technical,Male,White,35,N,2025-03-29,1.76,Full-time,42,Atlanta,N,145460,138830,0,N,N,N,N,N,145460,N,Y,Y,8,11637,0,0,0,4364,B,7273,46135
+E0316,Professional/Technical,Male,White,49,N,2021-08-29,5.34,Full-time,40,Chicago HQ,N,152430,143950,0,N,N,N,N,N,152430,N,Y,Y,6,9146,0,0,0,4573,B,7622,63240
+E0317,Supervisor,Female,Hispanic or Latino,38,N,2011-10-15,15.21,Full-time,40,Chicago HQ,N,103180,97750,0,N,N,N,N,N,103180,N,Y,Y,4,4127,0,0,0,3095,B,5159,407743
+E0318,Executive,Female,White,63,N,2020-01-16,6.96,Full-time,37.5,New York,N,501540,486560,0,Y,N,Y,Y,Y,360000,N,Y,Y,6.81,24500,11250,0,0,10800,A,36700,517708
+E0319,Administrative,Male,White,34,N,2026-04-02,0.75,Full-time,40,Atlanta,N,68000,65460,0,N,N,N,N,N,68000,Y,N,N,0,0,0,0,0,0,,0,0
+E0320,Professional/Technical,Male,White,43,N,2022-07-01,4.5,Full-time,40,Atlanta,N,125820,123250,0,N,N,N,N,N,125820,N,Y,Y,4,5033,0,0,0,3775,B,6291,41641
+E0321,Professional/Technical,Male,White,33,N,2022-06-10,4.56,Full-time,37.5,New York,N,127530,124700,0,N,N,N,N,N,127530,N,Y,Y,4,5101,0,0,0,3826,B,6376,36122
+E0322,Supervisor,Female,Asian,38,N,2020-11-10,6.14,Full-time,40,Chicago HQ,N,111240,107950,0,N,N,N,N,N,111240,N,Y,N,0,0,0,0,0,3337,B,5562,9538
+E0323,Administrative,Female,White,39,N,2020-09-27,6.26,Full-time,40,Chicago HQ,N,74280,72720,0,N,N,N,N,N,74280,N,Y,Y,8,5942,0,0,0,2228,C,0,100828
+E0324,Supervisor,Female,Black or African American,37,N,2020-06-23,6.52,Full-time,40,Atlanta,N,105980,100640,0,N,N,N,N,N,105980,N,Y,Y,4,4239,0,0,0,3179,B,5299,132881
+E0325,Executive,Female,Black or African American,49,N,2025-01-04,1.99,Full-time,40,Atlanta,N,386680,370390,0,Y,N,Y,Y,Y,360000,N,Y,Y,6.81,24500,0,0,0,10800,A,36700,154613
+E0326,Professional/Technical,Female,Two or More Races,30,N,2018-09-11,8.3,Full-time,42,Chicago HQ,N,148750,144570,0,N,N,N,N,N,148750,N,Y,Y,10,14875,0,0,0,4462,B,7438,62201
+E0327,Professional/Technical,Male,White,60,Y,2020-03-01,6.83,Full-time,40,Atlanta,N,164990,158470,0,N,N,N,N,Y,164990,N,Y,Y,10,16499,0,0,0,4950,B,8250,172826
+E0328,Administrative,Female,White,26,N,2026-03-30,0.76,Full-time,40,Chicago HQ,N,82080,79440,0,N,N,N,N,N,82080,Y,N,N,0,0,0,0,0,0,,0,0
+E0329,Professional/Technical,Male,Asian,29,N,2017-04-09,9.73,Full-time,40,New York,N,151910,146020,0,N,N,N,N,N,151910,N,Y,Y,6,9115,0,0,0,4557,B,7596,99342
+E0330,Professional/Technical,Male,Asian,56,N,2022-03-15,4.8,Full-time,42,Chicago HQ,N,158290,153930,0,N,N,N,N,N,158290,N,Y,Y,8,12663,0,0,0,4749,B,7914,28578
+E0331,Supervisor,Male,Asian,39,N,2023-11-01,3.16,Full-time,37.5,New York,N,96840,94860,0,N,N,N,N,N,96840,N,Y,Y,6,5810,0,0,0,2905,B,4842,27586
+E0332,Professional/Technical,Male,White,46,N,2013-08-11,13.39,Full-time,37.5,New York,N,155300,149110,0,N,N,N,N,N,155300,N,Y,N,0,0,0,0,0,4659,B,7765,20573
+E0333,Supervisor,Male,White,42,N,2019-04-12,7.72,Full-time,40,New York,N,97030,93380,0,N,N,N,N,N,97030,N,Y,N,0,0,0,0,0,2911,B,4852,0
+E0334,Professional/Technical,Female,White,38,N,2026-01-19,0.95,Full-time,40,Chicago HQ,N,125200,118580,0,N,N,N,N,N,125200,Y,N,N,0,0,0,0,0,0,,0,0
+E0335,Professional/Technical,Male,White,26,N,2025-09-03,1.33,Full-time,42,Atlanta,N,155410,151170,0,N,N,N,N,N,155410,N,Y,Y,4,6216,0,0,0,4662,B,7770,52869
+E0336,Senior Management,Female,Asian,50,N,2007-02-18,19.87,Full-time,40,New York,N,241810,234250,0,N,N,Y,N,Y,241810,N,Y,Y,10.13,24500,8000,0,0,7254,A,29017,498306
+E0337,Professional/Technical,Male,White,23,N,2021-12-31,5,Full-time,37.5,Chicago HQ,N,125890,122330,0,N,N,N,N,N,125890,N,Y,Y,6,7553,0,0,0,3777,B,6294,47233
+E0338,Supervisor,Male,White,37,N,2025-05-17,1.62,Full-time,40,Chicago HQ,N,97500,92510,0,N,N,N,N,N,97500,N,Y,Y,8,7800,0,0,0,2925,B,4875,13156
+E0339,Hourly Operations,Male,White,35,N,2017-12-20,9.03,Full-time,40,Chicago HQ,N,44890,42520,0,N,N,N,N,N,44890,N,Y,N,0,0,0,0,0,1347,C,0,0
+E0340,Professional/Technical,Male,Hispanic or Latino,57,Y,2026-10-18,0.2,Full-time,40,Chicago HQ,N,144270,137670,0,N,N,N,N,N,144270,Y,N,N,0,0,0,0,0,0,,0,0
+E0341,Executive,Male,White,61,N,2008-08-04,18.41,Full-time,40,Chicago HQ,N,461860,439390,0,Y,N,Y,Y,Y,360000,N,Y,Y,6.81,24500,11250,0,0,10800,A,36700,478528
+E0342,Senior Management,Male,White,43,N,2017-04-15,9.71,Full-time,40,Atlanta,N,242960,237800,0,N,N,Y,N,Y,242960,N,Y,Y,10.08,24500,0,0,0,7289,A,29155,321111
+E0343,Administrative,Female,White,41,N,2019-08-22,7.36,Full-time,40,New York,N,75940,73390,0,N,N,N,N,N,75940,N,Y,Y,6,4556,0,0,0,2278,C,0,42785
+E0344,Professional/Technical,Female,White,60,N,2022-11-15,4.13,Full-time,42,Atlanta,N,117920,112510,0,N,N,N,N,N,117920,N,Y,Y,6,7075,0,0,0,3538,B,5896,31528
+E0345,Professional/Technical,Male,White,43,N,2024-07-20,2.45,Full-time,40,Chicago HQ,N,208190,201380,0,N,N,Y,N,Y,208190,N,Y,Y,11.77,24500,0,0,0,6246,A,24983,69797
+E0346,Hourly Operations,Female,Black or African American,25,N,2022-04-06,4.74,Full-time,42,Chicago HQ,N,48610,46230,0,N,N,N,N,N,48610,N,Y,Y,6,2917,0,0,0,1458,C,0,47692
+E0347,Professional/Technical,Male,White,29,N,2025-09-15,1.29,Full-time,42,Chicago HQ,N,114460,110150,0,N,N,N,N,N,114460,N,Y,Y,6,6868,0,0,0,3434,B,5723,11635
+E0348,Administrative,Female,White,44,N,2022-02-04,4.9,Full-time,40,Atlanta,N,57590,54740,0,N,N,N,N,N,57590,N,Y,Y,4,2304,0,0,0,1728,C,0,22289
+E0349,Professional/Technical,Male,Black or African American,38,Y,2006-12-31,20,Full-time,40,Chicago HQ,N,175400,167550,0,N,N,Y,N,Y,175400,N,Y,Y,13.97,24500,0,0,0,5262,A,21048,488614
+E0350,Administrative,Female,Hispanic or Latino,47,Y,1997-12-31,29,Full-time,40,Atlanta,N,46350,43890,0,N,N,N,N,N,46350,N,Y,Y,6,2781,0,0,0,1390,C,0,235216
+E0351,Professional/Technical,Female,Asian,25,N,2020-01-01,7,Full-time,40,Atlanta,N,171540,166990,0,N,N,Y,N,Y,171540,N,Y,Y,14.28,24500,0,0,0,5146,A,20585,65142
+E0352,Administrative,Female,White,61,N,2020-09-15,6.29,Full-time,40,New York,N,69850,67520,0,N,N,N,N,N,69850,N,Y,Y,6,4191,0,0,0,2096,C,0,50847
+E0353,Administrative,Male,White,59,N,2022-11-24,4.1,Full-time,37.5,Chicago HQ,N,59640,56850,0,N,N,N,N,N,59640,N,Y,Y,6,3578,0,0,0,1789,C,0,21913
+E0354,Administrative,Female,Black or African American,47,N,2018-02-03,8.91,Full-time,40,New York,N,54160,52600,0,N,N,N,N,N,54160,N,Y,Y,4,2166,0,0,0,1625,C,0,85211
+E0355,Professional/Technical,Male,White,65,N,2020-05-06,6.65,Full-time,40,New York,N,145210,142030,0,N,N,N,N,N,145210,N,Y,Y,6,8713,0,0,0,4356,B,7260,38707
+E0356,Professional/Technical,Female,White,32,N,2024-11-24,2.1,Full-time,40,Atlanta,N,116950,112300,0,N,N,N,N,N,116950,N,Y,Y,6,7017,0,0,0,3508,B,5848,47362
+E0357,Professional/Technical,Female,White,63,N,2017-10-26,9.18,Full-time,37.5,Atlanta,N,162040,157310,0,N,N,N,N,N,162040,N,Y,Y,8,12963,0,0,0,4861,B,8102,201082
+E0358,Supervisor,Male,White,58,N,2025-07-02,1.5,Full-time,40,New York,N,103810,99070,0,N,N,N,N,N,103810,N,Y,Y,6,6229,0,0,0,3114,B,5190,12787
+E0359,Administrative,Female,White,56,N,2024-02-21,2.86,Full-time,40,Chicago HQ,N,66220,64720,0,N,N,N,N,N,66220,N,Y,Y,6,3973,0,0,0,1987,C,0,16409
+E0360,Supervisor,Male,White,48,N,2016-04-03,10.74,Full-time,40,Chicago HQ,N,82560,80050,0,N,N,N,N,N,82560,N,Y,Y,6,4954,0,0,0,2477,B,4128,78418
+E0361,Professional/Technical,Male,Asian,38,N,2020-03-03,6.83,Full-time,40,New York,N,195430,185070,0,N,N,Y,N,Y,195430,N,Y,N,0,0,0,0,0,5863,A,23452,19060
+E0362,Administrative,Female,Black or African American,31,N,2017-09-27,9.26,Full-time,37.5,Atlanta,N,61010,59500,0,N,N,N,N,N,61010,N,Y,N,0,0,0,0,0,1830,C,0,0
+E0363,Professional/Technical,Male,White,59,N,2022-08-27,4.34,Full-time,42,Atlanta,N,208740,200880,0,N,N,Y,N,Y,208740,N,Y,Y,11.74,24500,8000,0,0,6262,A,25049,103355
+E0364,Supervisor,Male,White,46,N,2023-02-07,3.9,Full-time,40,Chicago HQ,N,114860,109980,0,N,N,N,N,N,114860,N,Y,Y,4,4594,0,0,0,3446,B,5743,72757
+E0365,Executive,Male,White,54,N,2023-01-13,3.96,Full-time,40,Chicago HQ,N,664830,637830,0,Y,N,Y,Y,Y,360000,N,Y,Y,6.81,24500,8000,0,0,10800,A,36700,636756
+E0366,Professional/Technical,Male,White,56,N,2005-04-25,21.68,Full-time,40,Atlanta,N,146760,141040,0,N,N,N,N,N,146760,N,Y,Y,4,5870,0,0,0,4403,B,7338,513472
+E0367,Administrative,Female,White,36,N,2024-06-20,2.53,Full-time,37.5,New York,N,84350,81160,0,N,N,N,N,N,84350,N,Y,N,0,0,0,0,0,2530,C,0,2930
+E0368,Senior Management,Female,White,44,N,2015-01-03,11.99,Full-time,40,Chicago HQ,N,269870,261210,0,N,N,Y,N,Y,269870,N,Y,Y,9.08,24500,0,0,0,8096,A,32384,330736
+E0369,Professional/Technical,Male,White,36,N,2019-09-12,7.3,Full-time,42,Atlanta,N,116070,110030,0,N,N,N,N,N,116070,N,Y,Y,8,9286,0,0,0,3482,B,5804,57224
+E0370,Administrative,Female,White,36,N,2022-07-09,4.48,Full-time,37.5,Chicago HQ,N,72840,69730,0,N,N,N,N,N,72840,N,Y,Y,6,4370,0,0,0,2185,C,0,37231
+E0371,Professional/Technical,Male,White,35,N,2025-10-16,1.21,Full-time,37.5,New York,N,138530,135430,0,N,N,N,N,N,138530,N,Y,Y,4,5541,0,0,0,4156,B,6926,17820
+E0372,Professional/Technical,Female,White,27,N,2022-04-11,4.72,Full-time,40,Atlanta,N,118450,112680,0,N,N,N,N,N,118450,N,Y,Y,4,4738,0,0,0,3554,B,5922,101294
+E0373,Hourly Operations,Female,Hispanic or Latino,21,N,2024-01-01,3,Full-time,37.5,Chicago HQ,N,41070,39150,0,N,N,N,N,N,41070,N,Y,Y,8,3286,0,0,0,1232,C,0,5161
+E0374,Senior Management,Male,White,47,N,2019-01-28,7.92,Full-time,37.5,Atlanta,N,279540,270260,0,N,N,Y,N,Y,279540,N,Y,Y,8.76,24500,0,0,0,8386,A,33545,371872
+E0375,Senior Management,Female,White,51,N,2025-06-21,1.53,Full-time,40,Chicago HQ,N,292490,277140,0,N,N,Y,N,Y,292490,N,Y,Y,8.38,24500,8000,0,0,8775,A,35099,71787
+E0376,Professional/Technical,Male,Asian,45,N,2025-09-11,1.3,Full-time,40,Chicago HQ,N,168060,161820,0,N,N,Y,N,Y,168060,N,Y,N,0,0,0,0,0,5042,A,20167,0
+E0377,Professional/Technical,Female,Asian,36,N,2023-12-24,3.02,Full-time,40,Chicago HQ,N,150260,147100,0,N,N,N,N,N,150260,N,Y,Y,6,9016,0,0,0,4508,B,7513,67383
+E0378,Professional/Technical,Male,White,43,Y,2019-01-08,7.98,Full-time,37.5,Atlanta,N,204980,193940,0,N,N,Y,N,Y,204980,N,Y,Y,11.95,24500,0,0,0,6149,A,24598,234990
+E0379,Hourly Operations,Male,White,39,N,2023-04-08,3.73,Full-time,40,Chicago HQ,N,43580,42600,0,N,N,N,N,N,43580,N,Y,Y,10,4358,0,0,0,1307,C,0,21781
+E0380,Professional/Technical,Female,White,36,N,2008-12-31,18,Full-time,37.5,New York,N,130200,126430,0,N,N,N,N,N,130200,N,Y,Y,6,7812,0,0,0,3906,B,6510,246593
+E0381,Professional/Technical,Female,White,41,N,2025-07-06,1.49,Full-time,37.5,New York,N,147720,141330,0,N,N,N,N,N,147720,N,Y,N,0,0,0,0,0,4432,B,7386,0
+E0382,Senior Management,Female,White,42,N,2013-05-29,13.59,Full-time,40,Atlanta,N,185920,177800,0,N,N,Y,N,Y,185920,N,Y,Y,13.18,24500,0,0,0,5578,A,22310,390265
+E0383,Professional/Technical,Male,Hispanic or Latino,48,N,2025-02-28,1.84,Full-time,37.5,Atlanta,N,135070,129510,0,N,N,N,N,N,135070,N,Y,N,0,0,0,0,0,4052,B,6754,6236
+E0384,Senior Management,Male,White,49,N,2020-08-08,6.4,Full-time,42,New York,N,179710,175950,0,N,N,Y,N,Y,179710,N,Y,Y,10,17971,0,0,0,5391,A,21565,68877
+E0385,Professional/Technical,Male,White,50,N,2023-10-09,3.23,Full-time,40,Atlanta,N,116900,112850,0,N,N,N,N,N,116900,N,Y,N,0,0,0,0,0,3507,B,5845,5404
+E0386,Professional/Technical,Female,White,52,N,2023-07-08,3.48,Full-time,40,New York,N,142180,136610,0,N,N,N,N,N,142180,N,Y,Y,6,8531,0,0,0,4265,B,7109,113150
+E0387,Executive,Male,Two or More Races,57,N,2022-11-04,4.16,Full-time,42,Atlanta,N,360740,348150,0,Y,N,Y,Y,Y,360000,N,Y,Y,6.81,24500,8000,0,0,10800,A,36700,72471
+E0388,Professional/Technical,Male,Asian,33,N,2020-08-11,6.39,Full-time,40,Chicago HQ,N,233920,224910,0,N,N,Y,N,Y,233920,N,Y,Y,10.47,24500,0,0,0,7018,A,28070,220402
+E0389,Professional/Technical,Male,White,50,N,2022-08-13,4.38,Full-time,40,Chicago HQ,N,167520,158620,0,N,N,N,N,Y,167520,N,Y,Y,6,10051,0,0,0,5026,B,8376,100741
+E0390,Professional/Technical,Female,Hispanic or Latino,43,N,2009-10-27,17.18,Full-time,40,New York,N,130200,123680,0,N,N,N,N,N,130200,N,Y,N,0,0,0,0,0,3906,B,6510,0
+E0391,Executive,Female,Hispanic or Latino,59,N,2019-02-07,7.9,Full-time,40,Chicago HQ,N,434390,425710,0,Y,N,Y,Y,Y,360000,N,Y,Y,6.81,24500,8000,0,0,10800,A,36700,610090
+E0392,Professional/Technical,Male,Hispanic or Latino,24,N,2023-06-16,3.54,Full-time,42,Chicago HQ,N,137440,130420,0,N,N,N,N,N,137440,N,Y,Y,4,5498,0,0,0,4123,B,6872,67621
+E0393,Administrative,Female,Hispanic or Latino,45,N,2025-10-04,1.24,Full-time,40,New York,N,62590,59330,0,N,N,N,N,N,62590,N,Y,N,0,0,0,0,0,1878,C,0,854
+E0394,Professional/Technical,Male,Asian,36,N,2008-12-31,18,Full-time,40,New York,N,157380,148760,0,N,N,N,N,N,157380,N,Y,Y,6,9443,0,0,0,4721,B,7869,293559
+E0395,Professional/Technical,Male,White,37,N,2025-07-30,1.42,Full-time,40,Chicago HQ,N,161660,155270,0,N,N,N,N,N,161660,N,Y,Y,8,12933,0,0,0,4850,B,8083,37422
+E0396,Professional/Technical,Male,White,49,N,2025-06-07,1.57,Full-time,40,Atlanta,N,108280,105860,0,N,N,N,N,N,108280,N,Y,Y,8,8662,0,0,0,3248,B,5414,9160
+E0397,Professional/Technical,Male,White,18,N,2026-12-13,0.05,Full-time,40,Chicago HQ,N,124450,119090,0,N,N,N,N,N,124450,Y,N,N,0,0,0,0,0,0,,0,0
+E0398,Supervisor,Male,White,58,N,2026-04-14,0.71,Full-time,40,Chicago HQ,N,118150,111710,0,N,N,N,N,N,118150,Y,N,N,0,0,0,0,0,0,,0,0
+E0399,Administrative,Female,Hispanic or Latino,32,N,2021-09-04,5.32,Full-time,42,New York,N,84560,81470,0,N,N,N,N,N,84560,N,Y,N,0,0,0,0,0,2537,C,0,5492
+E0400,Professional/Technical,Male,White,37,N,2011-03-20,15.78,Full-time,40,Atlanta,N,138470,135150,0,N,N,N,N,N,138470,N,Y,N,0,0,0,0,0,4154,B,6924,0
+E0401,Administrative,Female,White,36,N,2011-08-01,15.42,Full-time,42,New York,N,69110,67440,0,N,N,N,N,N,69110,N,Y,N,0,0,0,0,0,2073,C,0,0
+E0402,Professional/Technical,Male,White,27,N,2025-08-03,1.41,Full-time,40,New York,N,185120,176100,0,N,N,Y,N,Y,185120,N,Y,Y,13.23,24500,0,0,0,5554,A,22214,12087
+E0403,Professional/Technical,Male,White,34,N,2026-05-04,0.66,Full-time,37.5,New York,N,99450,96060,0,N,N,N,N,N,99450,Y,N,N,0,0,0,0,0,0,,0,0
+E0404,Professional/Technical,Female,White,35,N,2026-03-12,0.8,Full-time,40,New York,N,155880,150890,0,N,N,N,N,N,155880,Y,N,N,0,0,0,0,0,0,,0,0
+E0405,Professional/Technical,Male,Hispanic or Latino,24,N,2021-04-23,5.69,Full-time,42,New York,N,116430,112020,0,N,N,N,N,N,116430,N,Y,Y,8,9314,0,0,0,3493,B,5822,78089
+E0406,Hourly Operations,Female,Hispanic or Latino,41,N,2023-10-20,3.2,Full-time,40,Chicago HQ,N,44450,42370,0,N,N,N,N,N,44450,N,Y,N,0,0,0,0,0,1334,C,0,0
+E0407,Professional/Technical,Male,Hispanic or Latino,37,N,2023-12-15,3.04,Full-time,42,Chicago HQ,N,141610,137140,0,N,N,N,N,N,141610,N,Y,N,0,0,0,0,0,4248,B,7080,0
+E0408,Senior Management,Male,Asian,44,N,2026-05-22,0.61,Full-time,40,Chicago HQ,N,273110,266760,0,N,N,Y,N,Y,273110,Y,N,N,0,0,0,0,0,0,,0,0
+E0409,Professional/Technical,Male,White,18,N,2026-12-13,0.05,Full-time,37.5,Atlanta,N,154450,148810,0,N,N,N,N,N,154450,Y,N,N,0,0,0,0,0,0,,0,0
+E0410,Administrative,Male,White,58,Y,2020-08-22,6.36,Full-time,42,New York,N,52610,50590,0,N,N,N,N,N,52610,N,Y,Y,4,2104,0,0,0,1578,C,0,70454
+E0411,Professional/Technical,Female,White,42,N,2016-02-26,10.84,Full-time,40,Chicago HQ,N,104640,100470,0,N,N,N,N,N,104640,N,Y,Y,6,6278,0,0,0,3139,B,5232,104841
+E0412,Hourly Operations,Male,Black or African American,18,N,2026-12-13,0.05,Full-time,40,New York,N,48330,46950,0,N,N,N,N,N,48330,Y,N,N,0,0,0,0,0,0,,0,0
+E0413,Professional/Technical,Female,White,40,N,2011-01-07,15.98,Full-time,40,Atlanta,N,139100,133990,0,N,N,N,N,N,139100,N,Y,Y,4,5564,0,0,0,4173,B,6955,127425
+E0414,Professional/Technical,Male,Asian,32,N,2012-12-31,14,Full-time,40,Atlanta,N,167600,161370,0,N,N,Y,N,Y,167600,N,Y,Y,14.62,24500,0,0,0,5028,A,20112,571204
+E0415,Professional/Technical,Female,White,28,N,2025-12-13,1.05,Full-time,40,Atlanta,N,188370,178940,0,N,N,Y,N,Y,188370,N,Y,Y,13.01,24500,0,0,0,5651,A,22604,11233
+E0416,Professional/Technical,Male,Hispanic or Latino,33,N,2026-12-06,0.07,Full-time,42,New York,N,128950,122930,0,N,N,N,N,N,128950,Y,N,N,0,0,0,0,0,0,,0,0
+E0417,Senior Management,Male,White,48,Y,2020-11-30,6.08,Full-time,37.5,Chicago HQ,N,239140,233340,0,N,N,Y,N,Y,239140,N,Y,N,0,0,0,0,0,7174,A,28697,37240
+E0418,Professional/Technical,Female,White,39,N,2018-08-03,8.41,Full-time,37.5,Chicago HQ,N,160840,154020,0,N,N,N,N,N,160840,N,Y,N,0,0,0,0,0,4825,B,8042,0
+E0419,Professional/Technical,Male,White,49,N,2015-08-18,11.37,Full-time,40,Chicago HQ,N,156840,151650,0,N,N,N,N,N,156840,N,Y,N,0,0,0,0,0,4705,B,7842,0
+E0420,Professional/Technical,Male,White,46,N,2023-04-04,3.74,Full-time,42,Atlanta,N,110120,104080,0,N,N,N,N,N,110120,N,Y,Y,4,4405,0,0,0,3304,B,5506,63305
+E0421,Senior Management,Female,White,57,N,2021-04-01,5.75,Full-time,40,Atlanta,N,289600,274660,0,N,N,Y,N,Y,289600,N,Y,Y,8.46,24500,8000,0,0,8688,A,34752,171621
+E0422,Professional/Technical,Male,Hispanic or Latino,31,N,2019-02-21,7.86,Full-time,42,New York,N,132170,129530,0,N,N,N,N,N,132170,N,Y,Y,4,5287,0,0,0,3965,B,6608,81947
+E0423,Administrative,Male,White,52,N,2026-07-15,0.46,Full-time,40,New York,N,46180,43870,0,N,N,N,N,N,46180,Y,N,N,0,0,0,0,0,0,,0,0
+E0424,Senior Management,Male,White,37,N,2010-03-31,16.75,Full-time,42,Chicago HQ,N,239430,227340,0,N,N,Y,N,Y,239430,N,Y,Y,10.23,24500,0,0,0,7183,A,28732,413152
+E0425,Supervisor,Male,White,53,N,2013-09-10,13.31,Full-time,42,Chicago HQ,N,111910,107530,0,N,N,N,N,N,111910,N,Y,Y,6,6715,0,0,0,3357,B,5596,276507
+E0426,Professional/Technical,Male,Asian,36,N,2025-05-24,1.6,Full-time,40,Chicago HQ,N,110840,108240,0,N,N,N,N,N,110840,N,Y,Y,8,8867,0,0,0,3325,B,5542,25114
+E0427,Hourly Operations,Male,Black or African American,36,N,2022-12-27,4.01,Full-time,37.5,Atlanta,N,40010,38160,0,N,N,N,N,N,40010,N,Y,Y,4,1600,0,0,0,1200,C,0,10138
+E0428,Professional/Technical,Male,Black or African American,55,N,2023-01-29,3.92,Full-time,40,Atlanta,N,129350,123990,0,N,N,N,N,N,129350,N,Y,Y,4,5174,0,0,0,3880,B,6468,26467
+E0429,Hourly Operations,Female,White,26,N,2026-07-14,0.47,Full-time,40,Chicago HQ,N,53890,52440,0,N,N,N,N,N,53890,Y,N,N,0,0,0,0,0,0,,0,0
+E0430,Professional/Technical,Female,White,45,N,2022-02-05,4.9,Full-time,40,Chicago HQ,N,167580,159820,0,N,N,N,N,Y,167580,N,Y,Y,4,6703,0,0,0,5027,B,8379,129002
+E0431,Professional/Technical,Female,White,47,N,2025-08-20,1.36,Full-time,40,Chicago HQ,N,148490,141160,0,N,N,N,N,N,148490,N,Y,Y,10,14849,0,0,0,4455,B,7424,14515
+E0432,Professional/Technical,Female,White,34,N,2018-12-25,8.02,Full-time,40,Atlanta,N,165400,160540,0,N,N,Y,N,Y,165400,N,Y,Y,14.81,24500,0,0,0,4962,A,19848,171804
+E0433,Professional/Technical,Male,White,42,N,2026-09-02,0.33,Full-time,40,Chicago HQ,N,148340,144140,0,N,N,N,N,N,148340,Y,N,N,0,0,0,0,0,0,,0,0
+E0434,Hourly Operations,Male,White,53,N,2012-03-09,14.81,Full-time,40,Atlanta,N,53170,51660,0,N,N,N,N,N,53170,N,Y,Y,6,3190,0,0,0,1595,C,0,125135
+E0435,Professional/Technical,Male,White,47,N,2025-10-23,1.19,Full-time,40,New York,N,196420,187350,0,N,N,Y,N,Y,196420,N,Y,Y,12.47,24500,0,0,0,5893,A,23570,14276
+E0436,Professional/Technical,Male,Asian,51,N,2023-08-18,3.37,Full-time,37.5,New York,N,120910,114660,0,N,N,N,N,N,120910,N,Y,Y,4,4836,0,0,0,3627,B,6046,64206
+E0437,Professional/Technical,Male,White,45,N,2025-02-27,1.84,Full-time,40,Chicago HQ,N,158790,152720,0,N,N,N,N,N,158790,N,Y,Y,6,9527,0,0,0,4764,B,7940,107234
+E0438,Professional/Technical,Female,White,30,N,2018-12-16,8.04,Full-time,40,Atlanta,N,149440,143660,0,N,N,N,N,N,149440,N,Y,N,0,0,0,0,0,4483,B,7472,0
+E0439,Professional/Technical,Male,White,26,N,2018-12-31,8,Full-time,40,New York,N,174650,167310,0,N,N,Y,N,Y,174650,N,Y,Y,14.03,24500,0,0,0,5240,A,20958,174889
+E0440,Professional/Technical,Female,White,42,N,2018-09-07,8.31,Full-time,37.5,Atlanta,N,147660,141810,0,N,N,N,N,N,147660,N,Y,Y,4,5906,0,0,0,4430,B,7383,78884
+E0441,Professional/Technical,Male,White,40,N,2022-07-25,4.44,Full-time,42,New York,N,142730,135820,0,N,N,N,N,N,142730,N,Y,N,0,0,0,0,0,4282,B,7136,9484
+E0442,Professional/Technical,Male,Hispanic or Latino,31,N,2014-12-24,12.02,Full-time,40,Chicago HQ,N,140850,133820,0,N,N,N,N,N,140850,N,Y,Y,8,11268,0,0,0,4226,B,7042,103034
+E0443,Professional/Technical,Female,Asian,39,N,2022-02-27,4.84,Full-time,40,Atlanta,N,151240,147920,0,N,N,N,N,N,151240,N,Y,Y,4,6050,0,0,0,4537,B,7562,120307
+E0444,Administrative,Female,White,43,N,2012-06-01,14.58,Full-time,37.5,Chicago HQ,N,59150,57920,0,N,N,N,N,N,59150,N,Y,Y,6,3549,0,0,0,1774,C,0,68712
+E0445,Professional/Technical,Male,Asian,30,N,2026-01-09,0.97,Full-time,40,Atlanta,N,112160,106760,0,N,N,N,N,N,112160,Y,N,N,0,0,0,0,0,0,,0,0
+E0446,Administrative,Female,White,47,N,2022-02-09,4.89,Full-time,42,Chicago HQ,N,72010,69220,0,N,N,N,N,N,72010,N,Y,N,0,0,0,0,0,2160,C,0,0
+E0447,Senior Management,Male,White,44,N,2021-11-23,5.1,Full-time,40,New York,N,233100,221590,0,N,N,Y,N,Y,233100,N,Y,Y,10.51,24500,0,0,0,6993,A,27972,141096
+E0448,Senior Management,Male,White,65,N,2007-07-15,19.46,Full-time,42,Chicago HQ,N,270250,257950,0,N,N,Y,N,Y,270250,N,Y,Y,9.07,24500,8000,0,0,8108,A,32430,666704
+E0449,Professional/Technical,Male,White,34,N,2024-04-24,2.69,Full-time,40,Atlanta,N,160880,153510,0,N,N,N,N,N,160880,N,Y,Y,10,16088,0,0,0,4826,B,8044,72371
+E0450,Professional/Technical,Male,White,43,N,2005-03-27,21.76,Full-time,40,Atlanta,N,178600,170800,0,N,N,Y,N,Y,178600,N,Y,Y,13.72,24500,0,0,0,5358,A,21432,335977
+E0451,Professional/Technical,Male,White,53,N,2020-09-25,6.26,Full-time,40,Chicago HQ,N,137640,134820,0,N,N,N,N,N,137640,N,Y,Y,4,5506,0,0,0,4129,B,6882,212120
+E0452,Administrative,Male,Black or African American,47,N,2025-02-10,1.89,Full-time,40,Chicago HQ,N,60740,59220,0,N,N,N,N,N,60740,N,Y,Y,4,2430,0,0,0,1822,C,0,8677
+E0453,Professional/Technical,Male,Asian,34,N,2023-08-18,3.37,Full-time,40,Chicago HQ,N,124600,121150,0,N,N,N,N,N,124600,N,Y,Y,4,4984,0,0,0,3738,B,6230,35353
+E0454,Professional/Technical,Male,White,54,N,2025-02-25,1.85,Full-time,40,Chicago HQ,N,162570,156610,0,N,N,N,N,N,162570,N,Y,Y,4,6503,0,0,0,4877,B,8128,15370
+E0455,Executive,Female,White,50,N,2025-06-19,1.53,Full-time,40,Chicago HQ,N,358780,350730,0,Y,N,Y,Y,Y,358780,N,Y,Y,6.83,24500,8000,0,0,10763,A,36737,95318
+E0456,Supervisor,Female,White,40,N,2005-01-08,21.98,Full-time,40,New York,N,104030,100320,0,N,N,N,N,N,104030,N,Y,Y,8,8322,0,0,0,3121,B,5202,234827
+E0457,Professional/Technical,Female,White,26,N,2021-06-14,5.55,Full-time,40,New York,N,154160,150150,0,N,N,N,N,N,154160,N,Y,N,0,0,0,0,0,4625,B,7708,32308
+E0458,Senior Management,Male,White,57,N,2020-03-31,6.75,Full-time,40,Chicago HQ,N,320060,305490,0,N,N,Y,N,Y,320060,N,Y,Y,7.65,24500,8000,0,0,9602,A,37898,265576
+E0459,Administrative,Female,White,38,N,2019-09-27,7.26,Full-time,40,New York,N,84860,83170,0,N,N,N,N,N,84860,N,Y,N,0,0,0,0,0,2546,C,0,0
+E0460,Supervisor,Male,White,51,N,2017-09-13,9.3,Full-time,40,Chicago HQ,N,96020,94060,0,N,N,N,N,N,96020,N,Y,N,0,0,0,0,0,2881,B,4801,0
+E0461,Supervisor,Male,White,50,N,2025-05-16,1.63,Full-time,40,Atlanta,N,100970,98670,0,N,N,N,N,N,100970,N,Y,Y,6,6058,0,0,0,3029,B,5048,26826
+E0462,Administrative,Female,White,42,N,2020-03-17,6.79,Full-time,40,Atlanta,N,83790,81360,0,N,N,N,N,N,83790,N,Y,Y,8,6703,0,0,0,2514,C,0,43648
+E0463,Executive,Male,White,58,N,2012-12-28,14.01,Full-time,42,New York,N,358410,349070,0,Y,N,Y,Y,Y,358410,N,Y,Y,6.84,24500,8000,0,0,10752,A,36748,666889
+E0464,Administrative,Male,White,23,N,2021-12-31,5,Full-time,37.5,New York,N,76620,72480,0,N,N,N,N,N,76620,N,Y,Y,6,4597,0,0,0,2299,C,0,72896
+E0465,Professional/Technical,Female,Two or More Races,38,N,2025-12-03,1.08,Full-time,42,Atlanta,N,156050,150240,0,N,N,N,N,N,156050,N,Y,Y,6,9363,0,0,0,4682,B,7802,45537
+E0466,Professional/Technical,Male,White,46,N,2010-05-04,16.66,Full-time,42,Atlanta,N,119900,114690,0,N,N,N,N,N,119900,N,Y,N,0,0,0,0,0,3597,B,5995,0
+E0467,Senior Management,Male,Two or More Races,50,N,2015-10-17,11.21,Full-time,42,New York,N,266520,251550,0,N,N,Y,N,Y,266520,N,Y,Y,9.19,24500,8000,0,0,7996,A,31982,338457
+E0468,Supervisor,Male,Black or African American,49,N,2024-10-10,2.22,Full-time,42,Atlanta,N,105370,99520,0,N,N,N,N,N,105370,N,Y,Y,8,8430,0,0,0,3161,B,5268,12423
+E0469,Professional/Technical,Female,Black or African American,23,Y,2023-06-30,3.5,Full-time,40,New York,N,119730,113890,0,N,N,N,N,N,119730,N,Y,Y,8,9578,0,0,0,3592,B,5986,26008
+E0470,Professional/Technical,Female,White,59,N,2021-03-21,5.78,Full-time,42,Atlanta,N,128270,124660,0,N,N,N,N,N,128270,N,Y,Y,6,7696,0,0,0,3848,B,6414,47037
+E0471,Executive,Female,White,60,N,2025-09-08,1.31,Full-time,40,Chicago HQ,N,512740,491310,0,Y,N,Y,Y,Y,360000,N,Y,Y,6.81,24500,11250,0,0,10800,A,36700,45802
+E0472,Administrative,Female,Hispanic or Latino,47,N,2018-04-04,8.74,Full-time,42,Chicago HQ,N,76510,74890,0,N,N,N,N,N,76510,N,Y,Y,8,6121,0,0,0,2295,C,0,119622
+E0473,Professional/Technical,Female,White,39,N,2019-10-13,7.22,Full-time,40,Atlanta,N,139340,133030,0,N,N,N,N,N,139340,N,Y,N,0,0,0,0,0,4180,B,6967,10515
+E0474,Professional/Technical,Male,White,47,N,2026-02-26,0.84,Full-time,37.5,Atlanta,N,168450,161670,0,N,N,Y,N,Y,168450,Y,N,N,0,0,0,0,0,0,,0,0
+E0475,Professional/Technical,Male,White,29,N,2022-03-10,4.81,Full-time,37.5,New York,N,140070,134690,0,N,N,N,N,N,140070,N,Y,Y,6,8404,0,0,0,4202,B,7004,189840
+E0476,Professional/Technical,Female,White,52,N,2026-12-13,0.05,Full-time,40,Chicago HQ,N,165160,160750,0,N,N,Y,N,Y,165160,Y,N,N,0,0,0,0,0,0,,0,0
+E0477,Professional/Technical,Female,White,48,N,2013-02-01,13.91,Full-time,40,Chicago HQ,N,131720,124510,0,N,N,N,N,N,131720,N,Y,Y,8,10538,0,0,0,3952,B,6586,126986
+E0478,Senior Management,Female,White,51,N,2018-06-20,8.53,Full-time,42,Atlanta,N,295700,279360,0,N,N,Y,N,Y,295700,N,Y,Y,8.29,24500,8000,0,0,8871,A,35484,426373
+E0479,Professional/Technical,Female,Asian,19,N,2025-12-31,1,Full-time,40,Atlanta,N,124810,119240,0,N,N,N,N,N,124810,Y,N,N,0,0,0,0,0,0,,0,0
+E0480,Professional/Technical,Male,Asian,32,N,2015-03-16,11.79,Full-time,40,Atlanta,N,111450,107660,0,N,N,N,N,N,111450,N,Y,N,0,0,0,0,0,3344,B,5572,34976
+E0481,Administrative,Female,Hispanic or Latino,47,N,2002-03-24,24.77,Full-time,40,New York,N,71450,67890,0,N,N,N,N,N,71450,N,Y,N,0,0,0,0,0,2144,C,0,0
+E0482,Executive,Male,White,56,N,2001-02-04,25.9,Full-time,40,New York,N,548940,523590,0,Y,N,Y,Y,Y,360000,N,Y,Y,6.81,24500,8000,0,0,10800,A,36700,4135144
+E0483,Administrative,Female,White,43,N,2020-07-10,6.48,Full-time,40,New York,N,87030,83210,0,N,N,N,N,N,87030,N,Y,N,0,0,0,0,0,2611,C,0,5618
+E0484,Administrative,Male,Black or African American,40,N,2022-08-07,4.4,Full-time,37.5,Atlanta,N,87100,82250,0,N,N,N,N,N,87100,N,Y,Y,6,5226,0,0,0,2613,C,0,20815
+E0485,Professional/Technical,Male,White,25,N,2025-08-23,1.36,Full-time,40,New York,N,188860,182230,0,N,N,Y,N,Y,188860,N,Y,Y,12.97,24500,0,0,0,5666,A,22663,25742
+E0486,Professional/Technical,Female,Hispanic or Latino,45,N,2024-01-19,2.95,Full-time,37.5,Chicago HQ,N,112450,108960,0,N,N,N,N,N,112450,N,Y,Y,6,6747,0,0,0,3374,B,5622,23637
+E0487,Senior Management,Male,White,38,N,2006-12-31,20,Full-time,37.5,Chicago HQ,N,191050,186680,0,N,N,Y,N,Y,191050,N,Y,Y,12.82,24500,0,0,0,5732,A,22926,413114
+E0488,Professional/Technical,Female,White,49,N,2019-12-14,7.05,Full-time,40,New York,N,168020,161470,0,N,N,Y,N,Y,168020,N,Y,Y,14.58,24500,0,0,0,5041,A,20162,150328
+E0489,Administrative,Male,White,42,N,2013-08-29,13.34,Full-time,40,New York,N,77560,73480,0,N,N,N,N,N,77560,N,Y,Y,10,7756,0,0,0,2327,C,0,127135
+E0490,Professional/Technical,Male,White,42,N,2013-08-07,13.4,Full-time,42,Chicago HQ,N,129300,122010,0,N,N,N,N,N,129300,N,Y,Y,8,10344,0,0,0,3879,B,6465,319050
+E0491,Senior Management,Male,White,56,Y,2016-07-24,10.44,Full-time,40,New York,N,197280,189060,0,N,N,Y,N,Y,197280,N,Y,Y,12.42,24500,8000,0,0,5918,A,23674,98021
+E0492,Hourly Operations,Male,White,40,Y,2025-12-30,1,Full-time,40,Atlanta,N,47090,45180,0,N,N,N,N,N,47090,N,Y,Y,8,3767,0,0,0,1413,C,0,7496
+E0493,Professional/Technical,Male,Black or African American,48,N,2023-08-14,3.38,Full-time,40,Atlanta,N,127240,122050,0,N,N,N,N,N,127240,N,Y,N,0,0,0,0,0,3817,B,6362,0
+E0494,Professional/Technical,Female,White,18,Y,2026-12-13,0.05,Full-time,37.5,New York,N,99520,94970,0,N,N,N,N,N,99520,Y,N,N,0,0,0,0,0,0,,0,0
+E0495,Professional/Technical,Male,Asian,36,N,2025-06-29,1.51,Full-time,37.5,Chicago HQ,N,134480,129130,0,N,N,N,N,N,134480,N,Y,N,0,0,0,0,0,4034,B,6724,1738
+E0496,Professional/Technical,Female,White,27,N,2024-07-20,2.45,Full-time,40,Chicago HQ,N,152440,147870,0,N,N,N,N,N,152440,N,Y,Y,6,9146,0,0,0,4573,B,7622,24361
+E0497,Executive,Male,White,56,N,2008-01-31,18.92,Full-time,40,New York,N,613110,600700,0,Y,N,Y,Y,Y,360000,N,Y,Y,6.81,24500,8000,0,0,10800,A,36700,702696
+E0498,Administrative,Female,Hispanic or Latino,47,N,2023-03-17,3.79,Full-time,40,New York,N,79400,77010,0,N,N,N,N,N,79400,N,Y,N,0,0,0,0,0,2382,C,0,0
+E0499,Senior Management,Male,White,51,N,2022-05-13,4.64,Full-time,40,Chicago HQ,N,220730,212950,0,N,N,Y,N,Y,220730,N,Y,Y,11.1,24500,8000,0,0,6622,A,26488,320161
+E0500,Professional/Technical,Male,White,24,N,2023-10-08,3.23,Full-time,42,Atlanta,N,114020,109790,0,N,N,N,N,N,114020,N,Y,Y,4,4561,0,0,0,3421,B,5701,26928

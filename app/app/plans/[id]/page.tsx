@@ -9,6 +9,7 @@ import { trim } from "@/lib/whatif";
 import { Advisor } from "@/components/Advisor";
 import { WhatIf } from "@/components/WhatIf";
 import { PairBars } from "@/components/charts";
+import { DOCS, DocLink } from "@/components/DocLinks";
 import { StatusPill, fmt, signed, verdictText } from "@/components/ui";
 import type { ImpactRow } from "@/engine/util";
 
@@ -137,6 +138,16 @@ export default async function PlanReport({ params }: { params: Promise<{ id: str
           </div>
         </section>
       ) : null}
+
+      {DOCS.plans[plan.id] && (
+        <section className="card" style={{ marginBottom: 16 }}>
+          <h2 className="h">Plan documents</h2>
+          <p className="sub">The source files for this plan</p>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill,minmax(280px,1fr))", gap: 10 }}>
+            {DOCS.plans[plan.id].map((d) => <DocLink key={d.file} d={d} />)}
+          </div>
+        </section>
+      )}
 
       <section className="card">
         <h2 className="h">Plan provisions</h2>

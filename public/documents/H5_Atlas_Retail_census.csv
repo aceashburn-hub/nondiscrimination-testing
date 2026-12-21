@@ -1,0 +1,501 @@
+Employee_ID,Job_Class,Gender,Race_Ethnicity,Age,Disability_Self_ID,Hire_Date,Years_of_Service,Employment_Status,Hours_Per_Week,Location,Union_CBA,Compensation_2026,Compensation_2025,Ownership_Pct,Officer,Family_of_5pct_Owner,HCE,Key_Employee,HCI_105h,Excludable_105h,HCE_125,Eligible,Plan_Option,Coverage_Tier,Total_Premium_$,Employer_Premium_$,Employee_Premium_$,Employer_HSA_$,FSA_Election_$,Enrolled,Cafeteria_NonTaxable_$
+E0001,Hourly Operations,Female,Hispanic or Latino,42,N,2025-04-02,1.75,Part-time,21,Stores - South,N,19820,18720,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0002,Administrative,Male,Hispanic or Latino,52,N,2026-03-22,0.78,Full-time,40,Stores - North,N,49330,46790,0,N,Y,Y,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0003,Administrative,Female,White,42,N,2024-10-17,2.2,Full-time,37.5,Stores - North,N,45360,43820,0,N,N,N,N,N,Y,N,Y,PPO,Family,28020,18157,9863,0,600,Y,18757
+E0004,Supervisor,Female,Hispanic or Latino,39,N,2006-06-10,20.56,Full-time,37.5,Outlet Stores,N,64610,61780,0,N,N,N,N,N,N,N,Y,PPO,Employee + Child(ren),17100,12004,5096,0,0,Y,12004
+E0005,Administrative,Male,White,50,N,2024-01-11,2.97,Full-time,37.5,Outlet Stores,N,52840,50570,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0006,Supervisor,Male,Two or More Races,46,N,2020-07-07,6.48,Full-time,42,Stores - South,N,84050,80500,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9500,6840,2660,0,0,Y,6840
+E0007,Supervisor,Male,Hispanic or Latino,52,Y,2018-07-12,8.47,Full-time,40,Corporate,N,60050,56890,0,N,N,N,N,N,N,N,Y,PPO,Family,28020,16140,11880,0,600,Y,16740
+E0008,Supervisor,Male,White,56,N,2012-06-09,14.56,Full-time,40,Corporate,N,69840,67460,0,N,N,N,N,N,N,N,Y,PPO,Employee + Spouse,19480,11220,8260,0,0,Y,11220
+E0009,Hourly Operations,Male,Black or African American,41,N,2025-12-27,1.01,Full-time,40,Stores - South,N,39890,38160,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0010,Supervisor,Female,White,41,N,2008-01-16,18.96,Full-time,40,Stores - South,N,58080,55520,0,N,N,N,N,N,N,N,Y,PPO,Family,28020,18157,9863,0,0,Y,18157
+E0011,Executive,Female,White,55,N,2022-01-13,4.96,Full-time,40,Outlet Stores,N,381900,363430,22,Y,N,Y,Y,Y,N,Y,Y,,,0,0,0,0,0,N,0
+E0012,Professional/Technical,Male,White,49,N,2025-04-24,1.69,Full-time,37.5,Corporate,N,136830,129810,0,N,N,N,N,Y,Y,N,Y,PPO,Employee Only,9500,6840,2660,0,0,Y,6840
+E0013,Supervisor,Female,White,51,N,2022-09-04,4.32,Full-time,40,Stores - South,N,64700,61820,0,N,N,N,N,N,N,N,Y,PPO,Employee + Spouse,19480,11220,8260,0,0,Y,11220
+E0014,Professional/Technical,Male,Hispanic or Latino,33,N,2012-01-01,15,Full-time,37.5,Outlet Stores,N,113430,110690,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,9500,7410,2090,0,0,Y,7410
+E0015,Hourly Operations,Female,White,18,N,2026-12-13,0.05,Full-time,40,Stores - South,N,31690,30180,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0016,Hourly Operations,Male,Hispanic or Latino,28,N,2026-05-10,0.64,Part-time,20,Outlet Stores,N,18530,17990,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0017,Supervisor,Female,White,47,Y,2021-05-30,5.59,Full-time,37.5,Outlet Stores,N,71500,69670,0,N,N,N,N,N,N,N,Y,PPO,Family,28020,18157,9863,0,0,Y,18157
+E0018,Supervisor,Male,White,39,N,2026-05-31,0.59,Full-time,40,Stores - North,N,71030,68030,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,600,N,600
+E0019,Hourly Operations,Female,Black or African American,59,N,2024-11-19,2.11,Part-time,17,Outlet Stores,N,16760,15830,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0020,Supervisor,Female,White,38,N,2018-07-27,8.43,Full-time,40,Stores - South,N,97370,93430,0,N,N,N,N,Y,N,N,Y,PPO,Family,28020,19670,8350,0,1200,Y,20870
+E0021,Supervisor,Male,White,42,N,2017-07-14,9.46,Full-time,42,Stores - North,N,84240,81320,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9500,6840,2660,0,0,Y,6840
+E0022,Professional/Technical,Male,White,31,N,2025-02-19,1.86,Full-time,42,Stores - South,N,123700,119760,0,N,N,N,N,Y,Y,N,Y,PPO,Employee Only,9500,7410,2090,0,0,Y,7410
+E0023,Senior Management,Male,White,36,N,2013-09-27,13.26,Full-time,40,Corporate,N,187500,177900,1.5,Y,N,Y,Y,Y,N,Y,Y,PPO,Employee Only,9500,7410,2090,0,3400,Y,10810
+E0024,Supervisor,Female,White,36,N,2025-09-22,1.27,Full-time,37.5,Outlet Stores,N,72580,69260,0,N,N,N,N,N,Y,N,Y,PPO,Family,28020,19670,8350,0,0,Y,19670
+E0025,Professional/Technical,Male,Hispanic or Latino,56,N,2024-04-20,2.7,Full-time,42,Stores - South,N,127260,123530,0,N,N,N,N,Y,Y,N,Y,PPO,Family,28020,16140,11880,0,0,Y,16140
+E0026,Supervisor,Male,White,48,N,2026-09-25,0.27,Full-time,40,Stores - North,N,76520,72210,0,N,N,N,N,N,Y,N,Y,PPO,Family,28020,18157,9863,0,0,Y,18157
+E0027,Administrative,Female,White,54,N,2019-12-20,7.03,Full-time,40,Stores - South,N,54360,52850,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0028,Hourly Operations,Female,Black or African American,22,N,2023-10-15,3.21,Full-time,40,Outlet Stores,N,30550,29560,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0029,Supervisor,Male,Black or African American,42,N,2022-07-11,4.47,Full-time,40,Stores - North,N,64670,61060,0,N,N,N,N,N,N,N,Y,PPO,Employee + Spouse,19480,12623,6857,0,0,Y,12623
+E0030,Hourly Operations,Female,White,38,N,2023-08-25,3.35,Part-time,25,Stores - North,N,19510,18990,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0031,Supervisor,Male,White,32,N,2019-01-11,7.97,Full-time,40,Stores - South,N,83470,81240,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9500,7410,2090,0,0,Y,7410
+E0032,Professional/Technical,Female,White,56,N,2026-05-14,0.63,Full-time,40,Stores - South,N,115860,110360,0,N,N,N,N,Y,Y,N,Y,PPO,Employee Only,9500,6080,3420,0,0,Y,6080
+E0033,Hourly Operations,Male,Hispanic or Latino,60,N,2022-02-06,4.9,Full-time,37.5,Corporate,N,34190,33000,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0034,Supervisor,Female,White,41,N,2025-10-23,1.19,Full-time,40,Outlet Stores,N,67680,64970,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,9500,6840,2660,0,0,Y,6840
+E0035,Supervisor,Male,Hispanic or Latino,35,N,2022-04-25,4.68,Full-time,40,Corporate,N,66660,63280,0,N,N,N,N,N,N,N,Y,PPO,Family,28020,19670,8350,0,0,Y,19670
+E0036,Hourly Operations,Female,White,23,N,2022-05-04,4.66,Part-time,27,Stores - South,N,21110,20510,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0037,Hourly Operations,Male,White,28,N,2023-02-07,3.9,Part-time,25,Stores - North,N,21770,20710,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0038,Administrative,Female,Hispanic or Latino,47,N,2024-11-18,2.12,Full-time,37.5,Stores - North,N,60960,59690,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0039,Hourly Operations,Female,Hispanic or Latino,25,N,2020-01-01,7,Part-time,18,Corporate,N,15370,14560,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0040,Administrative,Female,White,29,N,2025-02-08,1.89,Full-time,40,Stores - North,N,58270,56440,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,9500,7980,1520,0,2750,Y,10730
+E0041,Senior Management,Male,Asian,63,N,2022-07-06,4.49,Full-time,40,Corporate,N,168660,162090,1.5,Y,N,Y,Y,Y,N,Y,Y,PPO,Employee Only,9500,5320,4180,0,2000,Y,7320
+E0042,Hourly Operations,Female,Hispanic or Latino,58,N,2022-12-18,4.04,Full-time,40,Stores - South,N,34830,33980,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0043,Hourly Operations,Male,White,33,N,2023-11-02,3.16,Part-time,22,Corporate,N,18830,18170,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0044,Hourly Operations,Female,White,40,N,2018-05-19,8.62,Part-time,17,Outlet Stores,N,19450,18790,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0045,Supervisor,Male,White,55,N,2026-08-16,0.38,Full-time,42,Stores - North,N,102340,99500,0,N,N,N,N,Y,Y,N,Y,PPO,Family,28020,16140,11880,0,2000,Y,18140
+E0046,Administrative,Female,Hispanic or Latino,69,N,2014-01-09,12.97,Full-time,40,Corporate,N,59580,56960,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,2750,N,2750
+E0047,Hourly Operations,Female,Hispanic or Latino,25,N,2024-12-01,2.08,Part-time,15,Stores - South,N,14590,13840,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0048,Administrative,Female,White,43,N,2026-07-07,0.48,Full-time,40,Corporate,N,35430,33530,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Spouse,19480,12623,6857,0,0,Y,12623
+E0049,Professional/Technical,Female,White,34,N,2016-09-29,10.25,Full-time,37.5,Stores - North,N,150130,146990,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,9500,7410,2090,0,0,Y,7410
+E0050,Supervisor,Male,White,31,N,2017-04-06,9.74,Full-time,40,Corporate,N,57090,55920,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9500,7410,2090,0,2750,Y,10160
+E0051,Hourly Operations,Female,Other (AIAN/NHPI),18,N,2026-12-13,0.05,Full-time,40,Corporate,N,47310,46010,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0052,Administrative,Female,Black or African American,47,N,2012-11-29,14.09,Full-time,40,Corporate,N,42130,40260,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,1200,N,1200
+E0053,Senior Management,Female,White,53,N,2002-10-13,24.22,Full-time,40,Corporate,N,186480,178470,0,Y,N,Y,N,Y,N,Y,Y,PPO,Family,28020,16140,11880,0,3400,Y,19540
+E0054,Professional/Technical,Female,Black or African American,48,Y,2020-12-29,6,Full-time,40,Stores - South,N,97400,95080,0,N,N,N,N,Y,N,N,Y,PPO,Family,28020,18157,9863,0,0,Y,18157
+E0055,Supervisor,Female,Black or African American,28,N,2023-10-18,3.2,Full-time,40,Outlet Stores,N,64160,62170,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9500,7980,1520,0,0,Y,7980
+E0056,Hourly Operations,Female,White,32,N,2025-06-10,1.56,Full-time,40,Stores - North,N,34260,33510,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0057,Hourly Operations,Female,White,34,N,2022-09-25,4.27,Full-time,37.5,Stores - South,N,35530,34440,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0058,Supervisor,Female,Hispanic or Latino,48,N,2018-08-16,8.38,Full-time,40,Corporate,N,75070,72990,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0059,Administrative,Female,Asian,49,N,2014-09-24,12.27,Full-time,40,Corporate,N,50880,48500,0,N,N,N,N,N,N,N,Y,PPO,Family,28020,18157,9863,0,0,Y,18157
+E0060,Hourly Operations,Male,White,28,N,2019-09-17,7.29,Full-time,40,Outlet Stores,N,27390,26410,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0061,Supervisor,Male,Hispanic or Latino,50,N,2000-12-12,26.05,Full-time,42,Stores - South,N,73060,69100,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9500,6080,3420,0,0,Y,6080
+E0062,Hourly Operations,Female,White,41,N,2026-04-08,0.73,Full-time,42,Outlet Stores,N,31640,29900,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0063,Hourly Operations,Female,White,25,N,2023-07-02,3.5,Full-time,40,Outlet Stores,N,39760,37650,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0064,Senior Management,Male,White,58,N,2004-02-11,22.89,Full-time,40,Stores - North,N,184800,175100,0,Y,N,Y,N,Y,N,Y,Y,PPO,Employee Only,9500,6080,3420,0,0,Y,6080
+E0065,Supervisor,Female,Black or African American,25,N,2025-02-15,1.87,Full-time,40,Stores - North,N,101660,99290,0,N,N,N,N,Y,Y,N,Y,,,0,0,0,0,0,N,0
+E0066,Hourly Operations,Female,White,27,N,2025-04-14,1.71,Full-time,37.5,Stores - North,N,31400,30230,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0067,Hourly Operations,Female,Black or African American,38,N,2025-07-06,1.49,Part-time,18,Corporate,N,22120,21470,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0068,Hourly Operations,Female,Black or African American,41,N,2023-04-20,3.7,Full-time,42,Stores - North,N,39440,37410,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0069,Hourly Operations,Male,Hispanic or Latino,52,N,2020-07-12,6.47,Part-time,24,Stores - North,N,26920,26010,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0070,Supervisor,Male,White,49,N,2024-10-23,2.19,Full-time,37.5,Stores - South,N,83890,80580,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Child(ren),17100,11081,6019,0,2000,Y,13081
+E0071,Senior Management,Male,White,63,N,2025-10-17,1.2,Full-time,42,Stores - North,N,168650,160320,0,Y,N,Y,N,Y,Y,Y,Y,PPO,Employee Only,9500,5320,4180,0,3400,Y,8720
+E0072,Hourly Operations,Male,Other (AIAN/NHPI),43,N,2017-10-02,9.25,Full-time,40,Corporate,N,42540,41320,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0073,Hourly Operations,Female,Black or African American,50,N,2022-09-10,4.31,Part-time,16,Stores - North,N,14190,13800,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0074,Executive,Male,Black or African American,61,N,2014-09-19,12.28,Full-time,40,Stores - North,N,352490,345030,12,Y,N,Y,Y,Y,N,Y,Y,PPO,Employee + Spouse,19480,9818,9662,0,0,Y,9818
+E0075,Hourly Operations,Female,Black or African American,29,N,2023-10-22,3.19,Part-time,20,Stores - North,N,17640,16830,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0076,Professional/Technical,Male,Hispanic or Latino,50,N,2022-04-07,4.73,Full-time,40,Stores - South,N,128620,125200,0,N,N,N,N,Y,N,N,Y,PPO,Family,28020,16140,11880,0,0,Y,16140
+E0077,Senior Management,Male,White,47,N,2016-10-16,10.21,Full-time,40,Outlet Stores,N,169880,162150,0,Y,N,Y,N,Y,N,Y,Y,PPO,Family,28020,18157,9863,0,3400,Y,21557
+E0078,Administrative,Female,White,43,N,2018-01-09,8.97,Full-time,42,Stores - North,N,56250,53260,0,N,N,N,N,N,N,N,Y,PPO,Family,28020,18157,9863,0,2750,Y,20907
+E0079,Hourly Operations,Female,Hispanic or Latino,33,N,2020-12-20,6.03,Full-time,40,Corporate,N,30460,29830,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0080,Supervisor,Male,White,40,N,2023-06-01,3.58,Full-time,42,Corporate,N,56640,53760,0,N,N,N,N,N,N,N,Y,PPO,Family,28020,18157,9863,0,0,Y,18157
+E0081,Senior Management,Male,Asian,47,N,2023-11-23,3.1,Full-time,40,Outlet Stores,N,163980,155190,0,Y,N,N,N,Y,N,Y,Y,PPO,Employee Only,9500,6840,2660,0,0,Y,6840
+E0082,Hourly Operations,Female,Asian,43,N,2022-10-12,4.22,Part-time,18,Corporate,N,23410,22700,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0083,Supervisor,Female,Hispanic or Latino,44,N,2021-07-12,5.47,Full-time,37.5,Corporate,N,70430,68340,0,N,N,N,N,N,N,N,Y,PPO,Family,28020,18157,9863,0,0,Y,18157
+E0084,Hourly Operations,Female,Hispanic or Latino,24,N,2020-12-31,6,Part-time,17,Corporate,N,17560,16890,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0085,Professional/Technical,Female,Black or African American,50,N,2026-01-03,0.99,Full-time,37.5,Stores - South,N,100540,96850,0,N,N,N,N,Y,Y,N,Y,PPO,Family,28020,16140,11880,0,0,Y,16140
+E0086,Professional/Technical,Female,White,43,N,2016-04-07,10.73,Full-time,40,Stores - South,N,111400,107360,0,N,N,N,N,Y,N,N,Y,PPO,Employee + Spouse,19480,12623,6857,0,0,Y,12623
+E0087,Hourly Operations,Female,Black or African American,34,N,2026-07-25,0.44,Full-time,40,Stores - South,N,44680,43330,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0088,Hourly Operations,Male,White,18,N,2026-12-13,0.05,Part-time,27,Corporate,N,30040,28540,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0089,Hourly Operations,Female,Hispanic or Latino,54,N,2026-06-02,0.58,Full-time,37.5,Stores - North,N,43060,41670,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0090,Senior Management,Male,White,59,N,2017-09-23,9.27,Full-time,42,Stores - South,N,199010,191760,0,N,N,Y,N,Y,N,Y,Y,PPO,Employee Only,9500,6080,3420,0,600,Y,6680
+E0091,Hourly Operations,Female,White,62,N,2026-03-15,0.8,Full-time,40,Stores - South,N,31950,30980,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0092,Administrative,Female,White,41,N,2022-07-15,4.46,Full-time,40,Stores - North,N,57140,54910,0,N,N,N,N,N,N,N,Y,PPO,Family,28020,18157,9863,0,600,Y,18757
+E0093,Hourly Operations,Female,Black or African American,41,N,2016-04-08,10.73,Full-time,37.5,Outlet Stores,N,30550,29180,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0094,Supervisor,Male,White,49,N,2026-07-26,0.43,Full-time,40,Outlet Stores,N,70400,68010,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0095,Professional/Technical,Female,White,38,N,2016-12-29,10,Full-time,42,Outlet Stores,N,120150,116460,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,0,N,0
+E0096,Hourly Operations,Female,White,43,N,2022-10-27,4.18,Part-time,16,Corporate,N,14110,13490,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0097,Hourly Operations,Female,White,53,N,2022-12-25,4.02,Full-time,42,Outlet Stores,N,31760,30470,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0098,Hourly Operations,Male,White,34,N,2024-12-18,2.03,Full-time,42,Stores - South,N,45600,44350,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0099,Senior Management,Male,White,39,N,2023-03-12,3.81,Full-time,37.5,Outlet Stores,N,141310,138090,0,N,N,N,N,Y,N,N,Y,PPO,Employee + Spouse,19480,13675,5805,0,1200,Y,14875
+E0100,Hourly Operations,Female,Hispanic or Latino,18,N,2026-12-13,0.05,Full-time,42,Corporate,N,41230,39200,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0101,Hourly Operations,Male,White,43,N,2025-10-17,1.2,Part-time,17,Corporate,N,16430,15980,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0102,Senior Management,Male,White,55,N,2010-01-06,16.98,Full-time,37.5,Stores - North,N,254250,242210,0,N,N,Y,N,Y,N,Y,Y,PPO,Family,28020,16140,11880,0,0,Y,16140
+E0103,Hourly Operations,Male,White,35,N,2024-06-15,2.54,Full-time,40,Corporate,N,33450,31880,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0104,Administrative,Female,White,37,N,2018-07-14,8.47,Full-time,37.5,Stores - South,N,58380,55320,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0105,Administrative,Female,White,19,Y,2025-12-31,1,Full-time,42,Stores - North,N,54670,52050,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,9500,7980,1520,0,0,Y,7980
+E0106,Administrative,Female,Hispanic or Latino,18,N,2026-12-13,0.05,Full-time,40,Stores - North,N,68330,65470,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0107,Hourly Operations,Female,Hispanic or Latino,33,N,2025-10-17,1.2,Full-time,37.5,Outlet Stores,N,32240,31340,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0108,Hourly Operations,Female,Asian,48,N,2025-07-23,1.44,Seasonal,33,Outlet Stores,N,31140,29550,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0109,Hourly Operations,Male,Asian,30,N,2026-01-03,0.99,Full-time,40,Stores - North,N,41350,40360,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0110,Administrative,Male,Black or African American,47,N,2019-06-20,7.53,Full-time,40,Corporate,N,56790,54380,0,N,N,N,N,N,N,N,Y,PPO,Family,28020,18157,9863,0,0,Y,18157
+E0111,Senior Management,Male,Other (AIAN/NHPI),48,N,1996-12-31,30,Full-time,40,Stores - North,N,228610,221080,0,N,N,Y,N,Y,N,Y,Y,PPO,Employee Only,9500,6840,2660,0,1200,Y,8040
+E0112,Professional/Technical,Female,Asian,24,N,2024-09-30,2.25,Full-time,37.5,Stores - South,N,134600,128910,0,N,N,N,N,Y,Y,N,Y,,,0,0,0,0,0,N,0
+E0113,Hourly Operations,Female,Hispanic or Latino,29,N,2017-01-18,9.95,Part-time,18,Stores - North,N,20820,20090,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0114,Supervisor,Male,White,40,N,2025-01-09,1.97,Full-time,42,Outlet Stores,N,81690,78000,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Spouse,19480,12623,6857,0,0,Y,12623
+E0115,Supervisor,Female,Hispanic or Latino,42,Y,2002-12-31,24,Full-time,40,Outlet Stores,N,77440,73330,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9500,6840,2660,0,0,Y,6840
+E0116,Supervisor,Female,Other (AIAN/NHPI),24,Y,2020-12-31,6,Full-time,40,Corporate,N,70800,69360,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Spouse,19480,14727,4753,0,600,Y,15327
+E0117,Hourly Operations,Female,Hispanic or Latino,57,N,2024-01-24,2.93,Full-time,42,Stores - North,N,43620,41290,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0118,Professional/Technical,Female,White,47,N,2021-02-20,5.86,Full-time,40,Stores - South,N,83810,81060,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0119,Hourly Operations,Female,Hispanic or Latino,36,N,2026-08-08,0.4,Full-time,37.5,Stores - South,N,29540,28040,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0120,Hourly Operations,Male,Black or African American,46,N,2024-07-11,2.47,Seasonal,29,Stores - South,N,23560,22910,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0121,Administrative,Male,White,55,N,2020-11-26,6.09,Full-time,42,Stores - North,N,49350,46940,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9500,6080,3420,0,0,Y,6080
+E0122,Hourly Operations,Female,Black or African American,41,Y,2026-10-14,0.21,Full-time,37.5,Stores - North,N,26900,25990,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0123,Hourly Operations,Female,Black or African American,46,N,2025-07-23,1.44,Part-time,15,Outlet Stores,N,18270,17290,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0124,Hourly Operations,Male,White,29,N,2024-01-18,2.95,Full-time,40,Stores - South,N,51060,49370,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0125,Hourly Operations,Male,White,31,N,2025-07-21,1.45,Full-time,37.5,Outlet Stores,N,31010,29670,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0126,Hourly Operations,Female,Hispanic or Latino,43,N,2026-06-08,0.56,Full-time,40,Stores - North,N,35820,35060,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0127,Hourly Operations,Male,Black or African American,45,N,2021-08-15,5.38,Full-time,42,Stores - North,N,31680,30860,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0128,Hourly Operations,Female,Asian,18,N,2026-12-13,0.05,Part-time,29,Stores - South,N,25960,24800,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0129,Executive,Male,Hispanic or Latino,50,Y,2024-03-22,2.78,Full-time,42,Outlet Stores,N,304000,290580,6.5,Y,N,Y,Y,Y,Y,Y,Y,PPO,Family,28020,16140,11880,0,0,Y,16140
+E0130,Supervisor,Male,White,22,N,2022-12-31,4,Full-time,37.5,Stores - North,N,60170,56870,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,9500,7980,1520,0,0,Y,7980
+E0131,Administrative,Male,White,42,N,2024-01-15,2.96,Full-time,37.5,Outlet Stores,N,65950,63290,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0132,Hourly Operations,Female,White,47,N,2025-03-03,1.83,Part-time,28,Corporate,N,26740,25400,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0133,Professional/Technical,Male,White,46,N,2024-02-24,2.85,Full-time,40,Stores - South,N,104750,101590,0,N,N,N,N,Y,Y,N,Y,PPO,Employee Only,9500,6840,2660,0,0,Y,6840
+E0134,Administrative,Female,Black or African American,22,N,2022-12-31,4,Full-time,40,Corporate,N,49560,47070,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,9500,7980,1520,0,0,Y,7980
+E0135,Administrative,Female,Hispanic or Latino,51,N,2026-03-28,0.76,Full-time,37.5,Stores - North,N,45070,42860,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Spouse,19480,11220,8260,0,1200,Y,12420
+E0136,Hourly Operations,Female,Two or More Races,33,N,2019-06-16,7.54,Part-time,28,Outlet Stores,N,28230,27550,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0137,Senior Management,Male,White,63,N,2013-03-17,13.79,Full-time,40,Stores - South,N,193500,184360,0,N,N,Y,N,Y,N,Y,Y,PPO,Employee Only,9500,5320,4180,0,0,Y,5320
+E0138,Supervisor,Male,Black or African American,42,N,2016-12-15,10.04,Full-time,42,Stores - South,N,67420,64560,0,N,N,N,N,N,N,N,Y,PPO,Family,28020,18157,9863,0,0,Y,18157
+E0139,Hourly Operations,Male,Hispanic or Latino,30,N,2026-05-19,0.62,Part-time,25,Stores - South,N,19350,18310,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0140,Administrative,Female,Black or African American,33,N,2022-12-25,4.02,Full-time,37.5,Outlet Stores,N,47720,45990,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0141,Hourly Operations,Female,White,44,N,2025-02-27,1.84,Full-time,40,Stores - South,N,30710,29820,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0142,Hourly Operations,Female,Hispanic or Latino,23,N,2026-10-27,0.18,Full-time,40,Stores - South,N,34780,33400,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0143,Hourly Operations,Male,White,18,N,2026-12-13,0.05,Part-time,20,Outlet Stores,N,18290,17690,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0144,Administrative,Female,White,42,N,2021-11-22,5.11,Full-time,40,Stores - North,N,64650,61450,0,N,N,N,N,N,N,N,Y,PPO,Family,28020,18157,9863,0,0,Y,18157
+E0145,Hourly Operations,Female,Other (AIAN/NHPI),55,N,2026-01-31,0.91,Full-time,40,Corporate,N,42980,40960,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0146,Professional/Technical,Female,White,56,N,2023-11-27,3.09,Full-time,40,Stores - South,N,120640,115970,0,N,N,N,N,Y,N,N,Y,PPO,Family,28020,16140,11880,0,0,Y,16140
+E0147,Hourly Operations,Male,Black or African American,54,N,2024-01-03,2.99,Full-time,40,Outlet Stores,N,34420,33290,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0148,Hourly Operations,Male,Black or African American,53,N,2024-04-21,2.69,Part-time,21,Corporate,N,23290,22500,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0149,Administrative,Female,White,37,N,2019-03-09,7.81,Full-time,40,Stores - South,N,51080,48620,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0150,Professional/Technical,Male,White,49,N,2022-04-07,4.73,Full-time,40,Stores - North,N,112510,107720,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,9500,6840,2660,0,0,Y,6840
+E0151,Professional/Technical,Male,White,24,N,2020-12-31,6,Full-time,37.5,Corporate,N,125070,119180,0,N,N,N,N,Y,Y,N,Y,PPO,Employee Only,9500,7980,1520,0,0,Y,7980
+E0152,Professional/Technical,Female,White,41,N,2026-01-03,0.99,Full-time,40,Stores - North,N,95250,92380,0,N,N,N,N,Y,Y,N,Y,PPO,Employee Only,9500,6840,2660,0,0,Y,6840
+E0153,Hourly Operations,Male,Hispanic or Latino,59,N,2026-08-09,0.39,Part-time,24,Stores - South,N,21950,20990,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0154,Professional/Technical,Female,White,47,Y,2020-02-18,6.87,Full-time,37.5,Outlet Stores,N,110790,106820,0,N,N,N,N,Y,N,N,Y,PPO,Family,28020,18157,9863,0,0,Y,18157
+E0155,Supervisor,Male,Hispanic or Latino,43,N,2021-05-15,5.63,Full-time,40,Stores - North,N,62320,59010,0,N,N,N,N,N,N,N,Y,PPO,Family,28020,18157,9863,0,0,Y,18157
+E0156,Hourly Operations,Female,White,32,N,2026-12-13,0.05,Full-time,37.5,Stores - North,N,54970,52810,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0157,Senior Management,Male,Asian,41,N,2017-04-13,9.72,Full-time,37.5,Stores - North,N,171170,164670,0,N,N,Y,N,Y,N,Y,Y,,,0,0,0,0,3400,N,3400
+E0158,Hourly Operations,Male,Hispanic or Latino,39,N,2023-05-13,3.64,Full-time,42,Stores - South,N,38400,36980,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0159,Hourly Operations,Female,White,25,N,2026-05-22,0.61,Full-time,40,Stores - North,N,36480,35090,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0160,Hourly Operations,Female,Hispanic or Latino,33,N,2026-06-30,0.5,Full-time,42,Corporate,N,31950,30400,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0161,Executive,Female,White,54,N,2024-03-12,2.8,Full-time,37.5,Stores - North,N,390490,380330,0,Y,N,Y,Y,Y,Y,Y,Y,,,0,0,0,0,3400,N,3400
+E0162,Supervisor,Female,Black or African American,48,N,2014-08-09,12.39,Full-time,40,Outlet Stores,N,87490,82840,0,N,N,N,N,N,N,N,Y,PPO,Employee + Child(ren),17100,11081,6019,0,0,Y,11081
+E0163,Professional/Technical,Female,Asian,38,N,2015-01-19,11.95,Full-time,40,Stores - South,N,130330,127010,0,N,N,N,N,Y,N,N,Y,PPO,Family,28020,19670,8350,0,0,Y,19670
+E0164,Hourly Operations,Female,Black or African American,41,N,2023-04-19,3.7,Full-time,40,Stores - South,N,31380,29650,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0165,Professional/Technical,Male,White,49,N,2023-12-03,3.08,Full-time,37.5,Stores - North,N,101020,96360,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,9500,6840,2660,0,600,Y,7440
+E0166,Hourly Operations,Female,Asian,43,N,2025-09-29,1.25,Full-time,40,Outlet Stores,N,41180,39550,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0167,Supervisor,Male,Two or More Races,21,N,2024-01-01,3,Full-time,40,Corporate,N,56080,53870,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,600,N,600
+E0168,Supervisor,Male,Black or African American,42,N,2013-01-01,14,Full-time,37.5,Corporate,N,117200,111420,0,N,N,N,N,Y,N,N,Y,PPO,Family,28020,18157,9863,0,0,Y,18157
+E0169,Hourly Operations,Male,White,35,N,2026-03-15,0.8,Part-time,25,Corporate,N,25460,24540,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0170,Hourly Operations,Female,Hispanic or Latino,44,N,2026-12-13,0.05,Full-time,40,Outlet Stores,N,37390,36220,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0171,Hourly Operations,Female,Hispanic or Latino,38,N,2025-02-28,1.84,Part-time,22,Stores - South,N,25660,24460,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0172,Hourly Operations,Female,Black or African American,27,N,2026-01-20,0.94,Full-time,40,Stores - South,N,44350,42000,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0173,Hourly Operations,Female,Hispanic or Latino,44,N,2018-09-18,8.28,Full-time,40,Stores - North,N,33430,32610,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0174,Hourly Operations,Male,Black or African American,21,N,2025-02-21,1.86,Full-time,40,Corporate,N,38340,37090,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0175,Professional/Technical,Male,White,52,N,2026-09-06,0.32,Full-time,42,Corporate,N,124410,117800,0,N,N,N,N,Y,Y,N,Y,,,0,0,0,0,600,N,600
+E0176,Hourly Operations,Female,Black or African American,50,N,2024-07-06,2.49,Full-time,40,Corporate,N,48130,46840,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0177,Professional/Technical,Female,White,40,N,2024-03-15,2.8,Full-time,40,Stores - South,N,102480,96820,0,N,N,N,N,Y,Y,N,Y,PPO,Family,28020,18157,9863,0,0,Y,18157
+E0178,Administrative,Male,White,44,N,2020-07-05,6.49,Full-time,40,Corporate,N,56210,55010,0,N,N,N,N,N,N,N,Y,PPO,Family,28020,18157,9863,0,0,Y,18157
+E0179,Senior Management,Male,White,52,N,2025-03-09,1.81,Full-time,40,Stores - North,N,220870,215610,0,N,N,Y,N,Y,Y,Y,Y,,,0,0,0,0,3400,N,3400
+E0180,Hourly Operations,Female,Black or African American,29,N,2023-05-11,3.64,Full-time,42,Corporate,N,39360,37740,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0181,Hourly Operations,Female,Hispanic or Latino,25,Y,2025-11-15,1.13,Part-time,24,Corporate,N,25640,25140,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0182,Supervisor,Female,Asian,50,N,2023-07-25,3.44,Full-time,40,Stores - South,N,102690,97920,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,0,N,0
+E0183,Hourly Operations,Female,Hispanic or Latino,36,N,2024-03-28,2.76,Full-time,37.5,Outlet Stores,N,39240,37740,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0184,Hourly Operations,Female,Hispanic or Latino,47,N,2016-09-25,10.26,Part-time,19,Corporate,N,13060,12640,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0185,Hourly Operations,Female,White,34,N,2022-08-10,4.39,Full-time,40,Corporate,N,29990,29060,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0186,Hourly Operations,Male,Asian,42,N,2016-03-23,10.77,Full-time,40,Stores - South,N,41610,39360,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0187,Professional/Technical,Female,White,45,N,2026-10-21,0.19,Full-time,40,Stores - South,N,86820,84530,0,N,N,N,N,N,Y,N,Y,PPO,Family,28020,18157,9863,0,0,Y,18157
+E0188,Administrative,Female,White,57,N,2018-06-25,8.52,Full-time,40,Corporate,N,45620,44100,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0189,Supervisor,Female,Hispanic or Latino,41,N,2013-03-09,13.81,Full-time,37.5,Outlet Stores,N,83420,80430,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9500,6840,2660,0,600,Y,7440
+E0190,Hourly Operations,Male,White,31,N,2024-08-03,2.41,Part-time,27,Corporate,N,23010,22010,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0191,Hourly Operations,Female,Black or African American,62,Y,2024-06-01,2.58,Part-time,16,Outlet Stores,N,21540,20330,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0192,Professional/Technical,Male,Black or African American,39,N,2022-07-12,4.47,Full-time,40,Stores - North,N,135910,130000,0,N,N,N,N,Y,N,N,Y,PPO,Family,28020,19670,8350,0,2750,Y,22420
+E0193,Administrative,Male,Black or African American,37,N,2015-01-09,11.98,Full-time,42,Stores - North,N,53910,51930,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9500,7410,2090,0,0,Y,7410
+E0194,Professional/Technical,Male,Asian,46,N,2023-10-08,3.23,Full-time,37.5,Corporate,N,104250,101670,0,N,N,N,N,Y,N,N,Y,PPO,Employee + Spouse,19480,12623,6857,0,0,Y,12623
+E0195,Senior Management,Male,White,50,N,2024-12-26,2.01,Full-time,40,Stores - South,N,193730,183310,0,N,N,Y,N,Y,Y,Y,Y,,,0,0,0,0,1200,N,1200
+E0196,Professional/Technical,Male,Asian,35,N,2020-09-11,6.3,Full-time,40,Corporate,N,118480,115430,0,N,N,N,N,Y,N,N,Y,PPO,Employee + Child(ren),17100,12004,5096,0,0,Y,12004
+E0197,Professional/Technical,Female,White,34,N,2024-11-24,2.1,Full-time,40,Outlet Stores,N,144050,139380,0,N,N,N,N,Y,Y,N,Y,,,0,0,0,0,1200,N,1200
+E0198,Administrative,Female,Black or African American,55,N,2014-04-07,12.73,Full-time,40,Corporate,N,41520,39410,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0199,Hourly Operations,Female,Black or African American,27,Y,2024-10-18,2.2,Full-time,40,Stores - North,N,37020,35360,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0200,Professional/Technical,Male,Black or African American,46,N,2022-04-11,4.72,Full-time,40,Stores - South,N,73280,71430,0,N,N,N,N,N,N,N,Y,PPO,Employee + Child(ren),17100,11081,6019,0,0,Y,11081
+E0201,Hourly Operations,Female,Hispanic or Latino,34,N,2024-06-18,2.54,Full-time,40,Stores - North,N,37220,35220,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0202,Administrative,Male,White,18,N,2026-12-13,0.05,Full-time,40,Stores - South,N,49290,46540,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0203,Hourly Operations,Male,Hispanic or Latino,43,N,2024-05-22,2.61,Part-time,20,Stores - South,N,18370,17940,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0204,Supervisor,Male,Hispanic or Latino,58,N,2026-03-10,0.81,Full-time,40,Corporate,N,65660,62190,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0205,Supervisor,Male,Black or African American,45,N,2019-11-13,7.13,Full-time,37.5,Stores - South,N,74880,71170,0,N,N,N,N,N,N,N,Y,PPO,Family,28020,18157,9863,0,0,Y,18157
+E0206,Administrative,Male,White,28,N,2022-06-16,4.54,Full-time,40,Stores - South,N,41660,39610,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0207,Hourly Operations,Male,White,46,N,2022-11-05,4.15,Full-time,40,Corporate,N,31860,30510,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0208,Hourly Operations,Male,Hispanic or Latino,28,N,2026-12-13,0.05,Part-time,25,Corporate,N,24680,23970,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0209,Professional/Technical,Male,White,43,N,2025-06-25,1.52,Full-time,42,Stores - South,N,103370,98900,0,N,N,N,N,Y,Y,N,Y,PPO,Employee Only,9500,6840,2660,0,0,Y,6840
+E0210,Hourly Operations,Female,Hispanic or Latino,26,N,2022-03-18,4.79,Part-time,23,Stores - South,N,23480,22970,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0211,Executive,Female,Black or African American,46,N,2025-08-01,1.42,Full-time,40,Outlet Stores,N,330610,314400,0,Y,N,Y,Y,Y,Y,Y,Y,,,0,0,0,0,3400,N,3400
+E0212,Supervisor,Male,Hispanic or Latino,24,N,2020-12-31,6,Full-time,40,Outlet Stores,N,63030,60830,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Spouse,19480,14727,4753,0,0,Y,14727
+E0213,Hourly Operations,Female,White,43,N,2026-12-13,0.05,Part-time,19,Stores - North,N,16530,16150,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0214,Hourly Operations,Male,White,24,N,2020-12-31,6,Full-time,42,Outlet Stores,N,34430,32920,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0215,Supervisor,Female,Hispanic or Latino,44,N,2008-10-17,18.2,Full-time,40,Outlet Stores,N,80510,78500,0,N,N,N,N,N,N,N,Y,PPO,Family,28020,18157,9863,0,0,Y,18157
+E0216,Hourly Operations,Male,Hispanic or Latino,36,N,2024-10-28,2.17,Full-time,40,Stores - South,N,32320,31010,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0217,Hourly Operations,Female,White,33,N,2024-04-17,2.7,Full-time,37.5,Outlet Stores,N,40920,39600,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0218,Hourly Operations,Female,Black or African American,18,N,2026-12-13,0.05,Part-time,15,Stores - North,N,9900,9630,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0219,Professional/Technical,Male,White,58,N,2024-08-01,2.41,Full-time,40,Outlet Stores,N,128980,121840,0,N,N,N,N,Y,Y,N,Y,PPO,Employee Only,9500,6080,3420,0,2750,Y,8830
+E0220,Administrative,Female,Hispanic or Latino,54,N,2022-08-18,4.37,Full-time,40,Corporate,N,44760,43410,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0221,Hourly Operations,Male,White,35,N,2025-01-26,1.93,Full-time,40,Stores - North,N,29760,28830,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0222,Hourly Operations,Female,White,51,N,2019-09-14,7.3,Full-time,40,Stores - North,N,24770,24120,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0223,Hourly Operations,Female,Asian,48,N,2022-11-28,4.09,Full-time,40,Outlet Stores,N,52630,51510,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0224,Hourly Operations,Female,White,21,N,2024-01-01,3,Part-time,22,Stores - North,N,16680,16180,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0225,Professional/Technical,Male,White,48,N,2022-07-19,4.45,Full-time,40,Outlet Stores,N,116510,111470,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,2000,N,2000
+E0226,Hourly Operations,Female,Other (AIAN/NHPI),20,N,2024-12-31,2,Full-time,40,Stores - North,N,37620,35840,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0227,Hourly Operations,Male,White,26,N,2026-08-25,0.35,Full-time,40,Stores - North,N,44720,43410,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0228,Professional/Technical,Male,White,33,N,2023-05-26,3.6,Full-time,42,Stores - South,N,101330,95910,0,N,N,N,N,Y,N,N,Y,PPO,Employee + Spouse,19480,13675,5805,0,0,Y,13675
+E0229,Hourly Operations,Female,White,50,N,2025-07-15,1.46,Part-time,24,Corporate,N,24120,22940,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0230,Supervisor,Female,White,48,N,2024-06-21,2.53,Full-time,40,Corporate,N,100890,98330,0,N,N,N,N,Y,Y,N,Y,,,0,0,0,0,1200,N,1200
+E0231,Senior Management,Male,Hispanic or Latino,56,Y,2002-02-13,24.88,Full-time,40,Outlet Stores,N,182710,172410,0,N,N,Y,N,Y,N,Y,Y,,,0,0,0,0,0,N,0
+E0232,Hourly Operations,Female,Hispanic or Latino,38,N,2008-04-03,18.74,Full-time,40,Stores - South,N,40920,40030,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0233,Hourly Operations,Male,Black or African American,37,N,2019-04-30,7.67,Part-time,22,Corporate,N,16600,15840,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0234,Professional/Technical,Female,Asian,53,Y,2020-10-17,6.2,Full-time,40,Stores - South,N,100530,98320,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,600,N,600
+E0235,Executive,Male,White,53,Y,2023-12-29,3.01,Full-time,40,Outlet Stores,N,429600,409820,0,Y,N,Y,Y,Y,N,Y,Y,PPO,Family,28020,16140,11880,0,3400,Y,19540
+E0236,Executive,Male,White,47,Y,1997-12-31,29,Full-time,37.5,Outlet Stores,N,341350,329600,0,Y,N,Y,Y,Y,N,Y,Y,,,0,0,0,0,0,N,0
+E0237,Professional/Technical,Male,White,35,N,2025-10-03,1.24,Full-time,40,Corporate,N,104570,102330,0,N,N,N,N,Y,Y,N,Y,,,0,0,0,0,0,N,0
+E0238,Hourly Operations,Female,Other (AIAN/NHPI),31,N,2025-09-20,1.28,Full-time,42,Corporate,N,36630,35350,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0239,Professional/Technical,Female,White,38,N,2023-01-08,3.98,Full-time,37.5,Corporate,N,102050,97770,0,N,N,N,N,Y,N,N,Y,PPO,Employee + Spouse,19480,13675,5805,0,0,Y,13675
+E0240,Hourly Operations,Female,Hispanic or Latino,37,N,2018-04-20,8.7,Full-time,40,Corporate,N,30670,29020,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0241,Professional/Technical,Male,White,30,N,2026-04-02,0.75,Full-time,42,Stores - North,N,103220,98640,0,N,N,N,N,Y,Y,N,Y,PPO,Employee Only,9500,7410,2090,0,0,Y,7410
+E0242,Hourly Operations,Male,White,33,N,2012-01-01,15,Full-time,40,Stores - South,N,41480,39590,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0243,Professional/Technical,Female,Asian,43,Y,2024-05-06,2.65,Full-time,42,Stores - South,N,114380,110650,0,N,N,N,N,Y,Y,N,Y,PPO,Family,28020,18157,9863,0,0,Y,18157
+E0244,Hourly Operations,Female,Hispanic or Latino,42,N,2021-04-15,5.71,Full-time,42,Stores - North,N,32170,31310,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0245,Professional/Technical,Female,Hispanic or Latino,45,N,2018-12-04,8.07,Full-time,40,Corporate,N,99930,97780,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,9500,6840,2660,0,0,Y,6840
+E0246,Hourly Operations,Female,White,33,N,2026-10-03,0.24,Part-time,19,Outlet Stores,N,20560,19540,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0247,Administrative,Female,Hispanic or Latino,53,N,2024-07-14,2.46,Full-time,40,Corporate,N,44170,42960,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Child(ren),17100,9850,7250,0,0,Y,9850
+E0248,Hourly Operations,Female,Hispanic or Latino,28,N,2026-06-27,0.51,Full-time,40,Corporate,N,31840,31090,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0249,Supervisor,Male,Black or African American,42,N,2026-07-15,0.46,Full-time,37.5,Corporate,N,91780,87440,0,N,N,N,N,Y,Y,N,Y,PPO,Employee + Spouse,19480,12623,6857,0,1200,Y,13823
+E0250,Professional/Technical,Female,White,26,N,2018-12-31,8,Full-time,40,Stores - North,N,98550,96190,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,0,N,0
+E0251,Hourly Operations,Female,Hispanic or Latino,18,N,2026-12-13,0.05,Part-time,24,Outlet Stores,N,22700,21960,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0252,Hourly Operations,Female,Black or African American,30,N,2024-10-21,2.19,Full-time,40,Corporate,N,44760,42740,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0253,Supervisor,Female,White,50,N,2026-10-21,0.19,Full-time,42,Outlet Stores,N,93340,91120,0,N,N,N,N,Y,Y,N,Y,PPO,Employee + Child(ren),17100,9850,7250,0,0,Y,9850
+E0254,Professional/Technical,Female,Asian,45,N,2017-07-07,9.48,Full-time,37.5,Outlet Stores,N,132390,129310,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,9500,6840,2660,0,0,Y,6840
+E0255,Executive,Male,White,55,N,2024-10-09,2.23,Full-time,37.5,Stores - South,N,383740,369990,0,Y,N,Y,Y,Y,Y,Y,Y,PPO,Employee Only,9500,6080,3420,0,0,Y,6080
+E0256,Administrative,Male,Two or More Races,35,N,2024-01-14,2.96,Full-time,42,Stores - North,N,55820,53830,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0257,Supervisor,Male,White,32,N,2024-07-28,2.43,Full-time,37.5,Stores - South,N,63920,61230,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,9500,7410,2090,0,0,Y,7410
+E0258,Professional/Technical,Male,White,44,N,2013-06-15,13.54,Full-time,40,Corporate,N,112360,107480,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,1200,N,1200
+E0259,Professional/Technical,Male,White,42,N,2022-04-03,4.74,Full-time,40,Corporate,N,144670,137460,0,N,N,N,N,Y,N,N,Y,PPO,Family,28020,18157,9863,0,1200,Y,19357
+E0260,Hourly Operations,Male,White,35,Y,2026-06-22,0.53,Part-time,16,Outlet Stores,N,19190,18710,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0261,Hourly Operations,Female,White,18,N,2026-12-13,0.05,Full-time,37.5,Stores - North,N,51730,49520,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0262,Supervisor,Male,White,39,N,2024-03-04,2.83,Full-time,42,Stores - South,N,69060,65900,0,N,N,N,N,N,Y,N,Y,PPO,Family,28020,19670,8350,0,0,Y,19670
+E0263,Supervisor,Female,Asian,40,N,2019-08-24,7.35,Full-time,37.5,Outlet Stores,N,85500,83410,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9500,6840,2660,0,2750,Y,9590
+E0264,Hourly Operations,Male,White,31,N,2026-05-31,0.59,Full-time,40,Stores - North,N,34910,33230,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0265,Supervisor,Female,White,37,N,2025-10-10,1.22,Full-time,42,Stores - South,N,64810,63020,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0266,Hourly Operations,Female,Hispanic or Latino,44,N,2022-08-15,4.38,Part-time,21,Stores - South,N,22490,21840,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0267,Hourly Operations,Male,White,29,N,2026-09-26,0.26,Part-time,15,Stores - North,N,14840,14340,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0268,Hourly Operations,Female,White,49,N,2012-03-16,14.79,Full-time,40,Outlet Stores,N,45380,42810,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0269,Hourly Operations,Female,Hispanic or Latino,42,N,2023-11-02,3.16,Full-time,40,Outlet Stores,N,42540,40480,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0270,Hourly Operations,Female,Black or African American,18,N,2026-12-13,0.05,Part-time,19,Corporate,N,15860,15080,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0271,Senior Management,Female,White,45,N,2000-01-01,27,Full-time,42,Stores - South,N,196030,189980,0,N,N,Y,N,Y,N,Y,Y,PPO,Employee + Child(ren),17100,11081,6019,0,600,Y,11681
+E0272,Hourly Operations,Male,White,18,N,2026-12-13,0.05,Full-time,40,Stores - South,N,37570,36040,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0273,Hourly Operations,Male,White,25,N,2026-05-14,0.63,Full-time,40,Corporate,N,37340,35360,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0274,Professional/Technical,Male,White,54,N,2025-09-17,1.29,Full-time,40,Outlet Stores,N,147610,141110,0,N,N,N,N,Y,Y,N,Y,,,0,0,0,0,0,N,0
+E0275,Administrative,Female,Hispanic or Latino,18,N,2026-12-13,0.05,Full-time,37.5,Outlet Stores,N,48810,46540,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0276,Professional/Technical,Female,White,36,N,2019-05-06,7.66,Full-time,40,Stores - North,N,111960,108480,0,N,N,N,N,Y,N,N,Y,PPO,Family,28020,19670,8350,0,0,Y,19670
+E0277,Supervisor,Male,Two or More Races,36,N,2026-09-17,0.29,Full-time,42,Stores - South,N,72930,69100,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Spouse,19480,13675,5805,0,2750,Y,16425
+E0278,Supervisor,Male,White,49,N,2007-12-14,19.05,Full-time,37.5,Corporate,N,75290,71040,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0279,Professional/Technical,Male,Hispanic or Latino,36,N,2020-02-05,6.9,Full-time,40,Corporate,N,142290,137400,0,N,N,N,N,Y,N,N,Y,PPO,Family,28020,19670,8350,0,0,Y,19670
+E0280,Administrative,Female,Black or African American,47,N,2024-11-04,2.15,Full-time,40,Stores - South,N,74260,71500,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0281,Professional/Technical,Female,Black or African American,38,N,2021-04-30,5.67,Full-time,42,Corporate,N,113300,107060,0,N,N,N,N,Y,N,N,Y,PPO,Family,28020,19670,8350,0,0,Y,19670
+E0282,Hourly Operations,Male,Black or African American,45,N,2025-02-18,1.86,Full-time,40,Outlet Stores,N,25420,24580,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0283,Supervisor,Male,White,46,N,2019-05-04,7.66,Full-time,40,Outlet Stores,N,66880,64670,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0284,Hourly Operations,Female,White,46,N,2024-08-22,2.36,Full-time,42,Stores - South,N,41170,39250,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0285,Administrative,Female,Hispanic or Latino,61,N,2025-06-13,1.55,Full-time,37.5,Stores - North,N,45970,43920,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,9500,5320,4180,0,0,Y,5320
+E0286,Hourly Operations,Female,White,46,N,2018-11-01,8.16,Seasonal,31,Stores - North,N,34190,33490,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0287,Supervisor,Female,Black or African American,48,N,2026-10-15,0.21,Full-time,40,Stores - North,N,68690,66530,0,N,N,N,N,N,Y,N,Y,PPO,Family,28020,18157,9863,0,0,Y,18157
+E0288,Supervisor,Female,White,42,N,2022-01-20,4.94,Full-time,37.5,Corporate,N,75410,71530,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9500,6840,2660,0,1200,Y,8040
+E0289,Hourly Operations,Female,Black or African American,28,N,2025-11-10,1.14,Full-time,40,Outlet Stores,N,35570,34630,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0290,Supervisor,Male,White,54,N,2019-10-24,7.19,Full-time,42,Stores - South,N,81520,77620,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9500,6080,3420,0,0,Y,6080
+E0291,Administrative,Female,White,48,N,2025-11-18,1.12,Full-time,40,Stores - South,N,50740,48160,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0292,Hourly Operations,Male,Hispanic or Latino,24,N,2020-12-31,6,Full-time,37.5,Outlet Stores,N,37060,35460,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0293,Hourly Operations,Female,Black or African American,22,N,2026-02-11,0.88,Full-time,42,Stores - North,N,36330,34570,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0294,Hourly Operations,Female,Hispanic or Latino,27,N,2026-07-31,0.42,Full-time,40,Corporate,N,31380,30660,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0295,Hourly Operations,Female,Black or African American,45,N,2022-12-22,4.02,Full-time,40,Stores - South,N,32230,31190,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0296,Hourly Operations,Male,Hispanic or Latino,28,N,2020-12-29,6,Full-time,40,Stores - North,N,28660,27540,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0297,Professional/Technical,Female,White,52,N,2026-08-14,0.38,Full-time,37.5,Corporate,N,120670,114380,0,N,N,N,N,Y,Y,N,Y,PPO,Family,28020,16140,11880,0,0,Y,16140
+E0298,Administrative,Female,White,41,N,2022-10-12,4.22,Full-time,37.5,Stores - South,N,39970,38510,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0299,Supervisor,Male,White,30,N,2019-12-30,7,Full-time,40,Outlet Stores,N,69920,68160,0,N,N,N,N,N,N,N,Y,PPO,Family,28020,19670,8350,0,0,Y,19670
+E0300,Supervisor,Male,White,47,N,2005-04-26,21.68,Full-time,40,Stores - North,N,79660,76980,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,2000,N,2000
+E0301,Hourly Operations,Female,Hispanic or Latino,49,N,2023-04-01,3.75,Full-time,42,Corporate,N,34590,33420,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0302,Hourly Operations,Male,White,49,N,2025-01-17,1.95,Part-time,29,Outlet Stores,N,25900,25300,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0303,Professional/Technical,Female,Asian,37,N,2008-01-01,19,Full-time,40,Stores - North,N,79170,76390,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,2750,N,2750
+E0304,Hourly Operations,Male,Black or African American,34,N,2021-07-19,5.45,Part-time,27,Stores - North,N,19930,19420,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0305,Hourly Operations,Male,White,27,N,2022-09-28,4.26,Full-time,40,Stores - South,N,29790,29010,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0306,Hourly Operations,Female,Hispanic or Latino,21,N,2026-10-29,0.17,Seasonal,28,Outlet Stores,N,23590,22910,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0307,Professional/Technical,Female,White,34,N,2025-12-16,1.04,Full-time,40,Corporate,N,120790,114750,0,N,N,N,N,Y,Y,N,Y,,,0,0,0,0,0,N,0
+E0308,Professional/Technical,Male,Asian,41,Y,2024-09-30,2.25,Full-time,42,Corporate,N,108910,104930,0,N,N,N,N,Y,Y,N,Y,PPO,Employee Only,9500,6840,2660,0,0,Y,6840
+E0309,Administrative,Female,White,63,Y,2018-05-24,8.61,Full-time,40,Stores - North,N,41880,40580,0,N,N,N,N,N,N,N,Y,PPO,Family,28020,14122,13898,0,0,Y,14122
+E0310,Hourly Operations,Female,Two or More Races,46,N,2026-05-10,0.64,Full-time,40,Corporate,N,37050,35710,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0311,Senior Management,Female,Asian,48,N,2025-04-09,1.73,Full-time,40,Stores - South,N,197360,187080,0,N,N,Y,N,Y,Y,Y,Y,PPO,Employee Only,9500,6840,2660,0,0,Y,6840
+E0312,Hourly Operations,Male,White,48,N,2024-06-06,2.57,Part-time,27,Stores - North,N,25650,24380,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0313,Hourly Operations,Female,White,34,N,2023-01-05,3.99,Full-time,37.5,Outlet Stores,N,29990,28770,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0314,Supervisor,Male,Black or African American,47,N,2026-09-19,0.28,Full-time,40,Stores - South,N,93660,89330,0,N,N,N,N,Y,Y,N,Y,PPO,Family,28020,18157,9863,0,2750,Y,20907
+E0315,Hourly Operations,Female,Black or African American,27,N,2026-10-04,0.24,Full-time,37.5,Stores - South,N,47420,45770,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0316,Hourly Operations,Female,White,52,N,2020-07-18,6.45,Part-time,29,Stores - South,N,21800,21160,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0317,Professional/Technical,Female,White,37,N,2011-08-10,15.39,Full-time,40,Outlet Stores,N,83330,78990,0,N,N,N,N,N,N,N,Y,PPO,Family,28020,19670,8350,0,2750,Y,22420
+E0318,Hourly Operations,Female,White,57,N,2013-01-11,13.97,Full-time,40,Corporate,N,33900,32170,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0319,Hourly Operations,Male,Black or African American,34,N,2024-06-27,2.51,Full-time,40,Stores - South,N,37280,36470,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0320,Professional/Technical,Female,White,48,N,2026-07-30,0.42,Full-time,40,Outlet Stores,N,128010,125150,0,N,N,N,N,Y,Y,N,Y,,,0,0,0,0,0,N,0
+E0321,Hourly Operations,Male,Black or African American,30,N,2025-07-26,1.43,Full-time,40,Outlet Stores,N,43300,41010,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0322,Hourly Operations,Female,White,39,N,2025-05-24,1.6,Full-time,40,Outlet Stores,N,32460,31110,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0323,Hourly Operations,Male,White,40,N,2021-09-18,5.28,Full-time,42,Stores - North,N,49500,47370,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0324,Hourly Operations,Male,Hispanic or Latino,46,N,2021-02-12,5.88,Full-time,37.5,Outlet Stores,N,38160,36290,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0325,Hourly Operations,Male,Hispanic or Latino,48,N,2022-04-20,4.7,Full-time,40,Stores - South,N,34680,33680,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0326,Hourly Operations,Male,White,49,N,2025-10-26,1.18,Part-time,17,Outlet Stores,N,17300,16640,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0327,Administrative,Female,Black or African American,23,N,2024-08-05,2.4,Full-time,40,Stores - North,N,49640,46940,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,9500,7980,1520,0,0,Y,7980
+E0328,Administrative,Female,Black or African American,53,N,2024-05-26,2.6,Full-time,40,Corporate,N,60460,57280,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0329,Hourly Operations,Male,White,32,N,2021-04-02,5.75,Full-time,37.5,Stores - South,N,39520,38020,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0330,Hourly Operations,Female,Black or African American,18,N,2026-12-13,0.05,Part-time,18,Corporate,N,19050,18230,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0331,Hourly Operations,Female,Black or African American,24,N,2026-05-15,0.63,Full-time,40,Stores - North,N,37980,36890,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0332,Supervisor,Female,White,47,N,2026-11-13,0.13,Full-time,42,Stores - South,N,58150,56770,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,9500,6840,2660,0,0,Y,6840
+E0333,Hourly Operations,Male,White,24,N,2024-12-13,2.05,Full-time,42,Stores - North,N,40130,39290,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0334,Hourly Operations,Female,White,18,N,2026-12-13,0.05,Full-time,40,Stores - South,N,38810,37500,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0335,Hourly Operations,Female,Hispanic or Latino,27,N,2022-05-16,4.63,Part-time,20,Stores - South,N,15440,15010,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0336,Hourly Operations,Female,White,42,N,2022-09-04,4.32,Part-time,26,Corporate,N,18790,17740,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0337,Senior Management,Female,White,45,N,2021-11-21,5.11,Full-time,37.5,Stores - South,N,164030,155210,0,N,N,N,N,Y,N,N,Y,PPO,Employee + Child(ren),17100,11081,6019,0,0,Y,11081
+E0338,Hourly Operations,Female,White,34,N,2024-05-18,2.62,Full-time,40,Stores - North,N,30560,29390,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0339,Hourly Operations,Male,Hispanic or Latino,63,N,2026-07-26,0.43,Full-time,42,Stores - North,N,38670,36890,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0340,Professional/Technical,Female,White,39,N,2026-06-15,0.54,Full-time,42,Corporate,N,122320,115710,0,N,N,N,N,Y,Y,N,Y,PPO,Employee Only,9500,7410,2090,0,2750,Y,10160
+E0341,Administrative,Female,Two or More Races,44,N,2026-05-27,0.6,Full-time,40,Outlet Stores,N,64380,61400,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0342,Hourly Operations,Male,White,32,N,2024-04-23,2.69,Full-time,40,Outlet Stores,N,39610,38810,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0343,Hourly Operations,Female,Black or African American,53,N,2020-04-15,6.71,Full-time,40,Outlet Stores,N,37310,36040,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0344,Hourly Operations,Female,White,25,N,2025-10-21,1.19,Part-time,28,Outlet Stores,N,21980,21100,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0345,Hourly Operations,Male,White,40,N,2026-10-30,0.17,Full-time,40,Stores - South,N,24230,23160,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0346,Administrative,Female,Other (AIAN/NHPI),32,N,2018-05-15,8.63,Full-time,40,Outlet Stores,N,48580,46410,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0347,Professional/Technical,Male,White,27,N,2022-12-24,4.02,Full-time,37.5,Stores - South,N,92480,88140,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,0,N,0
+E0348,Professional/Technical,Female,White,40,N,2017-04-29,9.67,Full-time,37.5,Stores - North,N,98520,94280,0,N,N,N,N,Y,N,N,Y,PPO,Family,28020,18157,9863,0,0,Y,18157
+E0349,Professional/Technical,Male,White,33,N,2024-10-06,2.23,Full-time,40,Outlet Stores,N,92020,87640,0,N,N,N,N,Y,Y,N,Y,PPO,Family,28020,19670,8350,0,0,Y,19670
+E0350,Hourly Operations,Female,Hispanic or Latino,61,N,2021-08-17,5.37,Part-time,28,Outlet Stores,N,29910,29320,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0351,Supervisor,Male,White,36,N,2025-10-06,1.23,Full-time,40,Corporate,N,80650,76470,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0352,Hourly Operations,Male,Black or African American,52,N,2024-10-17,2.2,Full-time,40,Stores - South,N,36990,35800,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0353,Administrative,Female,Hispanic or Latino,24,N,2020-12-31,6,Full-time,40,Corporate,N,53760,51940,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,9500,7980,1520,0,0,Y,7980
+E0354,Administrative,Male,White,45,N,2019-04-12,7.72,Full-time,42,Stores - South,N,51430,48610,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0355,Supervisor,Female,White,44,N,2025-01-23,1.94,Full-time,37.5,Outlet Stores,N,88200,85160,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Child(ren),17100,11081,6019,0,0,Y,11081
+E0356,Hourly Operations,Male,Black or African American,33,N,2024-01-04,2.99,Full-time,42,Stores - North,N,39700,38600,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0357,Supervisor,Male,White,46,N,2022-12-25,4.02,Full-time,42,Corporate,N,60210,57030,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9500,6840,2660,0,0,Y,6840
+E0358,Executive,Female,White,50,N,2008-11-03,18.16,Full-time,37.5,Stores - South,N,317180,308610,0,Y,N,Y,Y,Y,N,Y,Y,,,0,0,0,0,0,N,0
+E0359,Hourly Operations,Female,Black or African American,36,N,2014-10-17,12.21,Full-time,42,Stores - South,N,27780,27050,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0360,Hourly Operations,Male,Black or African American,47,N,2026-07-06,0.49,Part-time,29,Stores - South,N,25340,24610,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0361,Professional/Technical,Male,Hispanic or Latino,21,N,2026-07-23,0.44,Full-time,42,Outlet Stores,N,105560,100380,0,N,N,N,N,Y,Y,N,Y,,,0,0,0,0,0,N,0
+E0362,Hourly Operations,Female,Two or More Races,24,N,2024-05-28,2.59,Part-time,20,Stores - North,N,18770,18030,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0363,Hourly Operations,Male,White,41,N,2016-10-05,10.24,Part-time,16,Stores - South,N,14240,13480,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0364,Supervisor,Male,White,49,N,2015-09-05,11.32,Full-time,37.5,Stores - South,N,71530,69800,0,N,N,N,N,N,N,N,Y,PPO,Family,28020,18157,9863,0,0,Y,18157
+E0365,Supervisor,Male,White,30,Y,2026-01-08,0.98,Full-time,37.5,Stores - North,N,64400,60760,0,N,N,N,N,N,Y,N,Y,PPO,Family,28020,19670,8350,0,0,Y,19670
+E0366,Supervisor,Female,White,43,N,2013-09-11,13.3,Full-time,42,Corporate,N,47790,45200,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0367,Administrative,Female,Black or African American,40,N,2019-12-11,7.06,Full-time,40,Stores - South,N,50350,48060,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0368,Hourly Operations,Female,White,39,N,2025-10-08,1.23,Full-time,42,Outlet Stores,N,42590,40730,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0369,Supervisor,Male,White,27,N,2017-12-31,9,Full-time,42,Stores - North,N,73140,69570,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0370,Hourly Operations,Female,Hispanic or Latino,52,N,2026-12-05,0.07,Full-time,40,Outlet Stores,N,33030,32190,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0371,Supervisor,Male,Hispanic or Latino,28,N,2024-04-19,2.7,Full-time,40,Outlet Stores,N,97430,92400,0,N,N,N,N,Y,Y,N,Y,PPO,Family,28020,21183,6837,0,0,Y,21183
+E0372,Hourly Operations,Female,Black or African American,29,N,2025-12-03,1.08,Part-time,25,Corporate,N,23020,22150,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0373,Professional/Technical,Male,White,33,N,2012-01-01,15,Full-time,37.5,Corporate,N,124270,118770,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,9500,7410,2090,0,600,Y,8010
+E0374,Senior Management,Female,White,45,N,2004-08-09,22.39,Full-time,37.5,Corporate,N,146210,142990,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,9500,6840,2660,0,0,Y,6840
+E0375,Supervisor,Male,White,34,N,2024-08-18,2.37,Full-time,42,Stores - South,N,71960,69970,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0376,Hourly Operations,Male,White,29,N,2021-05-23,5.61,Full-time,42,Stores - South,N,40180,39330,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0377,Professional/Technical,Male,White,35,N,2024-07-27,2.43,Full-time,40,Outlet Stores,N,78690,74890,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,2750,N,2750
+E0378,Hourly Operations,Male,Hispanic or Latino,48,N,2022-05-28,4.59,Full-time,40,Outlet Stores,N,26610,25550,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0379,Professional/Technical,Female,White,48,N,2013-05-18,13.62,Full-time,40,Stores - South,N,123600,118480,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,9500,6840,2660,0,0,Y,6840
+E0380,Senior Management,Male,White,49,N,2026-05-15,0.63,Full-time,40,Outlet Stores,N,174240,166340,0,N,N,Y,N,Y,Y,Y,Y,PPO,Employee Only,9500,6840,2660,0,2000,Y,8840
+E0381,Supervisor,Female,White,39,N,2020-02-04,6.9,Full-time,40,Corporate,N,77450,75830,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0382,Hourly Operations,Female,Black or African American,44,N,2026-01-29,0.92,Full-time,42,Stores - South,N,34530,33160,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0383,Hourly Operations,Male,Hispanic or Latino,33,N,2024-11-23,2.1,Full-time,40,Stores - North,N,26740,25520,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0384,Supervisor,Female,Black or African American,33,N,2015-06-16,11.54,Full-time,40,Stores - South,N,84720,82010,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9500,7410,2090,0,0,Y,7410
+E0385,Supervisor,Male,Hispanic or Latino,43,N,2019-08-11,7.39,Full-time,40,Stores - South,N,89310,86130,0,N,N,N,N,N,N,N,Y,PPO,Family,28020,18157,9863,0,2750,Y,20907
+E0386,Administrative,Male,Hispanic or Latino,44,N,2026-11-09,0.14,Full-time,40,Stores - North,N,39790,38690,0,N,N,N,N,N,Y,N,Y,PPO,Family,28020,18157,9863,0,2750,Y,20907
+E0387,Supervisor,Female,White,52,N,2022-09-05,4.32,Full-time,40,Outlet Stores,N,79710,77400,0,N,N,N,N,N,N,N,Y,PPO,Family,28020,16140,11880,0,0,Y,16140
+E0388,Hourly Operations,Female,Hispanic or Latino,18,N,2026-12-13,0.05,Full-time,40,Stores - North,N,41640,39600,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0389,Hourly Operations,Female,White,35,N,2021-04-16,5.71,Seasonal,39,Stores - South,N,31300,30270,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0390,Hourly Operations,Female,Black or African American,34,N,2024-08-25,2.35,Part-time,21,Corporate,N,24230,23550,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0391,Hourly Operations,Female,Hispanic or Latino,42,Y,2026-11-06,0.15,Full-time,37.5,Outlet Stores,N,37980,35830,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0392,Professional/Technical,Male,White,41,N,2023-02-11,3.89,Full-time,42,Stores - South,N,101290,96710,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,0,N,0
+E0393,Supervisor,Female,White,33,N,2016-03-04,10.83,Full-time,40,Outlet Stores,N,79760,77580,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9500,7410,2090,0,0,Y,7410
+E0394,Administrative,Female,Black or African American,48,N,2024-07-19,2.45,Full-time,40,Stores - South,N,55580,52910,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0395,Hourly Operations,Female,Hispanic or Latino,54,N,2026-11-27,0.09,Full-time,37.5,Corporate,N,47960,46560,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0396,Professional/Technical,Female,White,31,N,2015-01-03,11.99,Full-time,40,Corporate,N,129310,125210,0,N,N,N,N,Y,N,N,Y,PPO,Employee + Spouse,19480,13675,5805,0,0,Y,13675
+E0397,Hourly Operations,Female,White,44,N,2022-03-11,4.81,Full-time,40,Stores - South,N,51800,48920,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0398,Professional/Technical,Male,Asian,30,N,2026-03-13,0.8,Full-time,40,Stores - North,N,94100,91740,0,N,N,N,N,Y,Y,N,Y,PPO,Employee + Child(ren),17100,12004,5096,0,0,Y,12004
+E0399,Professional/Technical,Male,White,51,N,2023-04-16,3.71,Full-time,37.5,Outlet Stores,N,111320,108780,0,N,N,N,N,Y,N,N,Y,PPO,Family,28020,16140,11880,0,2750,Y,18890
+E0400,Senior Management,Female,Black or African American,55,N,2012-06-13,14.55,Full-time,40,Corporate,N,194490,186670,0,N,N,Y,N,Y,N,Y,Y,PPO,Employee + Spouse,19480,11220,8260,0,2750,Y,13970
+E0401,Supervisor,Male,Hispanic or Latino,49,N,2017-11-22,9.11,Full-time,40,Corporate,N,95910,91310,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,9500,6840,2660,0,0,Y,6840
+E0402,Professional/Technical,Male,White,26,N,2025-08-20,1.36,Full-time,40,Stores - North,N,135120,131170,0,N,N,N,N,Y,Y,N,Y,PPO,Employee Only,9500,7980,1520,0,600,Y,8580
+E0403,Administrative,Female,White,30,N,2023-11-07,3.15,Full-time,42,Corporate,N,58380,55440,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9500,7410,2090,0,0,Y,7410
+E0404,Hourly Operations,Male,Asian,18,N,2026-12-13,0.05,Part-time,27,Outlet Stores,N,24910,24020,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0405,Hourly Operations,Male,White,21,N,2026-04-10,0.73,Full-time,37.5,Stores - South,N,37630,35860,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0406,Hourly Operations,Male,Hispanic or Latino,50,N,2021-01-07,5.98,Full-time,40,Outlet Stores,N,37740,36210,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0407,Professional/Technical,Female,Black or African American,42,Y,2013-10-27,13.18,Full-time,42,Stores - South,N,100460,95110,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,9500,6840,2660,0,0,Y,6840
+E0408,Supervisor,Male,Hispanic or Latino,47,N,2025-02-04,1.9,Full-time,42,Corporate,N,71380,69920,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,9500,6840,2660,0,0,Y,6840
+E0409,Hourly Operations,Male,Black or African American,31,N,2026-07-08,0.48,Full-time,40,Corporate,N,30270,29390,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0410,Supervisor,Female,Hispanic or Latino,49,N,2021-03-12,5.8,Full-time,40,Outlet Stores,N,61270,59020,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9500,6840,2660,0,2750,Y,9590
+E0411,Professional/Technical,Female,White,29,N,2016-01-01,11,Full-time,37.5,Corporate,N,121720,116110,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,9500,7980,1520,0,0,Y,7980
+E0412,Hourly Operations,Male,Hispanic or Latino,41,N,2025-07-02,1.5,Part-time,23,Outlet Stores,N,18020,17620,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0413,Hourly Operations,Female,Hispanic or Latino,35,N,2026-06-09,0.56,Full-time,40,Stores - South,N,33920,32790,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0414,Hourly Operations,Female,Hispanic or Latino,37,N,2026-07-29,0.42,Part-time,27,Outlet Stores,N,25310,24310,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0415,Executive,Male,Hispanic or Latino,57,N,2026-01-24,0.93,Full-time,40,Outlet Stores,N,320420,306910,0,Y,N,Y,Y,Y,Y,Y,Y,PPO,Family,28020,16140,11880,0,0,Y,16140
+E0416,Hourly Operations,Male,Black or African American,36,Y,2024-03-01,2.83,Full-time,40,Stores - South,N,52720,50830,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0417,Professional/Technical,Male,Hispanic or Latino,23,N,2021-12-31,5,Full-time,40,Outlet Stores,N,153640,146450,0,N,N,N,N,Y,Y,N,Y,PPO,Employee Only,9500,7980,1520,0,0,Y,7980
+E0418,Administrative,Female,Black or African American,36,N,2024-11-18,2.12,Full-time,40,Stores - South,N,47100,45360,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0419,Senior Management,Female,White,46,Y,2022-05-03,4.66,Full-time,40,Stores - North,N,157600,154510,0,N,N,N,N,Y,N,N,Y,PPO,Family,28020,18157,9863,0,0,Y,18157
+E0420,Hourly Operations,Female,Hispanic or Latino,33,N,2025-06-13,1.55,Full-time,42,Corporate,N,43890,42200,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0421,Supervisor,Female,Black or African American,41,N,2026-05-13,0.64,Full-time,40,Stores - North,N,78800,75680,0,N,N,N,N,N,Y,N,Y,PPO,Family,28020,18157,9863,0,600,Y,18757
+E0422,Hourly Operations,Male,Hispanic or Latino,46,N,2016-05-05,10.66,Part-time,26,Stores - South,N,23840,22650,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0423,Supervisor,Male,Hispanic or Latino,56,N,1988-12-31,38,Full-time,40,Outlet Stores,N,41160,39700,0,N,N,N,N,N,N,N,Y,PPO,Family,28020,16140,11880,0,0,Y,16140
+E0424,Hourly Operations,Male,Black or African American,29,N,2024-09-07,2.31,Full-time,40,Corporate,N,39580,38060,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0425,Administrative,Female,Black or African American,30,N,2014-12-31,12,Full-time,37.5,Corporate,N,48770,46320,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9500,7410,2090,0,0,Y,7410
+E0426,Hourly Operations,Female,Hispanic or Latino,28,N,2025-08-10,1.39,Full-time,37.5,Stores - South,N,36450,35710,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0427,Hourly Operations,Female,Two or More Races,31,N,2022-11-23,4.1,Full-time,42,Corporate,N,33870,33020,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0428,Administrative,Female,Asian,55,N,2024-01-03,2.99,Full-time,42,Stores - South,N,49030,47030,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0429,Hourly Operations,Female,Other (AIAN/NHPI),52,N,2026-11-21,0.11,Full-time,40,Corporate,N,25420,24330,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0430,Supervisor,Male,Hispanic or Latino,26,N,2018-12-31,8,Full-time,40,Stores - South,N,70420,67150,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9500,7980,1520,0,0,Y,7980
+E0431,Professional/Technical,Male,White,50,N,2026-06-14,0.55,Full-time,40,Stores - North,N,116800,111460,0,N,N,N,N,Y,Y,N,Y,PPO,Employee Only,9500,6080,3420,0,0,Y,6080
+E0432,Hourly Operations,Female,White,33,N,2026-07-24,0.44,Full-time,40,Outlet Stores,N,49370,46670,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0433,Hourly Operations,Female,Hispanic or Latino,57,N,2020-05-09,6.64,Full-time,37.5,Corporate,N,39810,38160,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0434,Hourly Operations,Female,Hispanic or Latino,34,N,2021-10-07,5.23,Part-time,18,Stores - North,N,18930,18420,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0435,Professional/Technical,Female,White,34,N,2024-08-23,2.35,Full-time,40,Stores - South,N,74420,72170,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0436,Hourly Operations,Female,White,25,N,2021-09-18,5.28,Part-time,24,Stores - South,N,24350,23090,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0437,Executive,Male,White,48,N,2015-04-30,11.67,Full-time,37.5,Outlet Stores,N,345680,335840,0,Y,N,Y,Y,Y,N,Y,Y,,,0,0,0,0,0,N,0
+E0438,Professional/Technical,Female,White,51,Y,2015-11-13,11.13,Full-time,40,Corporate,N,97710,94300,0,N,N,N,N,Y,N,N,Y,PPO,Employee + Spouse,19480,11220,8260,0,0,Y,11220
+E0439,Supervisor,Male,Black or African American,48,N,2017-07-02,9.5,Full-time,37.5,Stores - South,N,66160,63680,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0440,Professional/Technical,Male,Asian,35,N,2022-08-29,4.34,Full-time,37.5,Outlet Stores,N,177930,172120,0,N,N,Y,N,Y,N,Y,Y,PPO,Employee Only,9500,7410,2090,0,1200,Y,8610
+E0441,Professional/Technical,Male,White,41,N,2024-10-03,2.24,Full-time,40,Stores - North,N,79110,76350,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Spouse,19480,12623,6857,0,0,Y,12623
+E0442,Hourly Operations,Female,Hispanic or Latino,40,N,2025-06-19,1.53,Full-time,40,Stores - South,N,37090,35510,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0443,Administrative,Male,White,49,N,2026-07-19,0.45,Full-time,40,Stores - South,N,46510,45430,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0444,Professional/Technical,Male,Black or African American,32,N,2025-06-05,1.57,Full-time,40,Stores - South,N,115380,110130,0,N,N,N,N,Y,Y,N,Y,PPO,Family,28020,19670,8350,0,0,Y,19670
+E0445,Hourly Operations,Female,White,52,N,2003-09-09,23.31,Full-time,40,Stores - North,N,38010,36420,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0446,Supervisor,Female,White,43,N,2010-04-23,16.69,Full-time,40,Stores - South,N,57310,54180,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0447,Hourly Operations,Male,White,18,Y,2026-12-13,0.05,Seasonal,29,Stores - North,N,22650,21900,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0448,Hourly Operations,Male,Hispanic or Latino,52,N,2024-03-12,2.8,Full-time,40,Stores - South,N,42750,40660,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0449,Hourly Operations,Female,Hispanic or Latino,24,N,2026-02-10,0.89,Full-time,42,Corporate,N,30240,28970,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0450,Supervisor,Male,White,53,N,2008-08-20,18.36,Full-time,37.5,Stores - South,N,58360,55940,0,N,N,N,N,N,N,N,Y,PPO,Employee + Spouse,19480,11220,8260,0,0,Y,11220
+E0451,Supervisor,Female,White,54,N,2026-08-26,0.35,Full-time,42,Stores - South,N,81810,77230,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,9500,6080,3420,0,0,Y,6080
+E0452,Hourly Operations,Female,Asian,31,N,2026-09-19,0.28,Seasonal,27,Stores - South,N,31880,30120,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0453,Hourly Operations,Male,Black or African American,33,N,2012-03-26,14.77,Full-time,37.5,Corporate,N,35420,34360,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0454,Supervisor,Female,Hispanic or Latino,39,N,2010-02-21,16.86,Full-time,42,Stores - South,N,72530,69000,0,N,N,N,N,N,N,N,Y,PPO,Employee + Child(ren),17100,12004,5096,0,0,Y,12004
+E0455,Professional/Technical,Male,White,43,N,2019-03-06,7.82,Full-time,40,Stores - North,N,149640,144080,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,600,N,600
+E0456,Hourly Operations,Male,Black or African American,24,N,2021-03-30,5.75,Seasonal,31,Stores - South,N,29660,28640,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0457,Hourly Operations,Male,White,49,N,2026-09-26,0.26,Part-time,21,Stores - North,N,25640,24730,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0458,Administrative,Female,White,45,N,2021-11-04,5.16,Full-time,40,Stores - North,N,59490,56310,0,N,N,N,N,N,N,N,Y,PPO,Family,28020,18157,9863,0,0,Y,18157
+E0459,Supervisor,Male,White,24,N,2020-12-31,6,Full-time,37.5,Corporate,N,64810,61790,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,9500,7980,1520,0,0,Y,7980
+E0460,Hourly Operations,Female,Two or More Races,23,N,2026-11-23,0.1,Full-time,40,Stores - South,N,52380,50820,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0461,Professional/Technical,Female,White,51,N,2021-11-12,5.13,Full-time,40,Stores - South,N,97890,93380,0,N,N,N,N,Y,N,N,Y,,,0,0,0,0,0,N,0
+E0462,Hourly Operations,Female,Hispanic or Latino,38,N,2026-10-03,0.24,Full-time,37.5,Corporate,N,33950,32680,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0463,Supervisor,Male,Hispanic or Latino,43,N,2017-12-01,9.08,Full-time,40,Corporate,N,56590,53900,0,N,N,N,N,N,N,N,Y,PPO,Family,28020,18157,9863,0,0,Y,18157
+E0464,Professional/Technical,Male,White,33,N,2024-08-16,2.37,Full-time,40,Outlet Stores,N,92370,87960,0,N,N,N,N,Y,Y,N,Y,,,0,0,0,0,0,N,0
+E0465,Professional/Technical,Female,Black or African American,50,N,2026-04-05,0.74,Full-time,40,Corporate,N,77160,73220,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,9500,6080,3420,0,0,Y,6080
+E0466,Hourly Operations,Male,White,18,N,2026-12-13,0.05,Part-time,27,Outlet Stores,N,25830,24450,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0467,Hourly Operations,Male,White,25,N,2020-02-03,6.91,Full-time,37.5,Outlet Stores,N,39130,37680,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0468,Hourly Operations,Female,Black or African American,19,N,2025-12-31,1,Full-time,42,Stores - South,N,29210,27610,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0469,Hourly Operations,Female,Two or More Races,29,N,2021-07-14,5.46,Full-time,37.5,Corporate,N,29630,28400,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0470,Administrative,Male,Black or African American,53,N,2024-02-07,2.9,Full-time,37.5,Stores - South,N,65000,62170,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0471,Administrative,Male,White,33,N,2026-10-22,0.19,Full-time,40,Corporate,N,44730,42860,0,N,N,N,N,N,Y,N,Y,PPO,Employee Only,9500,7410,2090,0,0,Y,7410
+E0472,Hourly Operations,Female,Black or African American,51,N,2025-12-02,1.08,Full-time,40,Stores - North,N,40130,38910,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0473,Professional/Technical,Female,White,51,N,2025-08-05,1.4,Full-time,40,Stores - North,N,118120,111620,0,N,N,N,N,Y,Y,N,Y,PPO,Employee Only,9500,6080,3420,0,0,Y,6080
+E0474,Hourly Operations,Male,Black or African American,22,N,2025-03-29,1.76,Part-time,15,Outlet Stores,N,12380,11750,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0475,Hourly Operations,Male,White,62,N,2025-04-19,1.7,Part-time,22,Outlet Stores,N,25000,24080,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0476,Hourly Operations,Female,White,49,N,2021-03-21,5.78,Full-time,40,Stores - South,N,53710,51930,0,N,N,N,N,N,N,N,N,,,0,0,0,0,0,N,0
+E0477,Administrative,Female,White,36,N,2026-02-10,0.89,Full-time,40,Stores - South,N,49320,47500,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0478,Hourly Operations,Female,White,33,N,2025-12-12,1.05,Full-time,37.5,Stores - South,N,39620,38360,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0479,Hourly Operations,Male,Black or African American,41,N,2025-09-08,1.31,Full-time,40,Corporate,N,36230,35440,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0480,Administrative,Female,Two or More Races,26,N,2024-04-07,2.73,Full-time,40,Corporate,N,54910,52440,0,N,N,N,N,N,Y,N,Y,,,0,0,0,0,0,N,0
+E0481,Professional/Technical,Male,White,61,Y,2026-06-04,0.57,Full-time,37.5,Stores - South,N,97360,93020,0,N,N,N,N,Y,Y,N,Y,PPO,Family,28020,14122,13898,0,0,Y,14122
+E0482,Professional/Technical,Male,White,59,N,2023-03-07,3.82,Full-time,40,Stores - North,N,127520,122620,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,9500,6080,3420,0,0,Y,6080
+E0483,Hourly Operations,Male,Hispanic or Latino,25,N,2024-02-29,2.84,Part-time,20,Stores - North,N,18430,17630,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0484,Hourly Operations,Male,Black or African American,18,N,2026-12-13,0.05,Part-time,16,Stores - North,N,13910,13290,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0485,Professional/Technical,Female,White,58,N,2024-10-11,2.22,Full-time,42,Outlet Stores,N,90070,86770,0,N,N,N,N,N,Y,N,Y,PPO,Family,28020,16140,11880,0,0,Y,16140
+E0486,Supervisor,Female,White,38,N,2026-12-13,0.05,Full-time,37.5,Outlet Stores,N,86710,84620,0,N,N,N,N,N,Y,N,Y,PPO,Family,28020,19670,8350,0,0,Y,19670
+E0487,Supervisor,Female,Black or African American,27,N,2017-12-31,9,Full-time,37.5,Stores - North,N,66230,64570,0,N,N,N,N,N,N,N,Y,PPO,Employee + Spouse,19480,14727,4753,0,1200,Y,15927
+E0488,Professional/Technical,Male,White,48,Y,2016-12-19,10.03,Full-time,37.5,Corporate,N,95940,90790,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,9500,6840,2660,0,1200,Y,8040
+E0489,Administrative,Female,Black or African American,52,N,2024-05-27,2.6,Full-time,42,Stores - South,N,53070,51650,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0490,Professional/Technical,Male,White,30,N,2017-10-24,9.19,Full-time,40,Outlet Stores,N,144350,137680,0,N,N,N,N,Y,N,N,Y,PPO,Employee + Spouse,19480,13675,5805,0,1200,Y,14875
+E0491,Hourly Operations,Female,White,46,N,2025-11-21,1.11,Full-time,40,Corporate,N,34070,32530,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0492,Executive,Female,Two or More Races,49,N,2026-03-19,0.79,Full-time,42,Outlet Stores,N,449130,432410,0,Y,N,Y,Y,Y,Y,Y,Y,PPO,Employee Only,9500,6840,2660,0,2000,Y,8840
+E0493,Professional/Technical,Male,Hispanic or Latino,18,N,2026-12-13,0.05,Full-time,42,Outlet Stores,N,92650,88330,0,N,N,N,N,Y,Y,N,Y,PPO,Employee Only,9500,7980,1520,0,0,Y,7980
+E0494,Supervisor,Female,White,38,N,2022-06-29,4.51,Full-time,42,Outlet Stores,N,65240,63330,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9500,7410,2090,0,1200,Y,8610
+E0495,Supervisor,Male,Other (AIAN/NHPI),49,N,2022-02-26,4.84,Full-time,37.5,Outlet Stores,N,76950,75200,0,N,N,N,N,N,N,N,Y,PPO,Family,28020,18157,9863,0,0,Y,18157
+E0496,Hourly Operations,Male,Hispanic or Latino,49,N,2021-11-05,5.15,Part-time,15,Corporate,N,16710,15850,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0497,Hourly Operations,Female,Black or African American,49,N,2025-07-31,1.42,Full-time,40,Outlet Stores,N,45890,44230,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0498,Professional/Technical,Male,Black or African American,49,N,2026-05-10,0.64,Full-time,37.5,Stores - South,N,109200,103870,0,N,N,N,N,Y,Y,N,Y,PPO,Employee Only,9500,6840,2660,0,0,Y,6840
+E0499,Professional/Technical,Male,White,54,N,2022-03-18,4.79,Full-time,40,Corporate,N,105960,101910,0,N,N,N,N,Y,N,N,Y,PPO,Family,28020,16140,11880,0,0,Y,16140
+E0500,Professional/Technical,Male,White,44,N,2026-10-30,0.17,Full-time,40,Stores - South,N,104420,100990,0,N,N,N,N,Y,Y,N,Y,PPO,Employee + Child(ren),17100,11081,6019,0,0,Y,11081

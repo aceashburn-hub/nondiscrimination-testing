@@ -15,6 +15,7 @@ This is a portfolio demo on 10 synthetic sample plans (5 retirement, 5 health). 
 | `/app/tests` | Test library: legal basis, formula and pass rule for each test, plus the 2026 IRS limits |
 | `/app/ask` | Questions on all plans or one plan, answered by Claude from computed results |
 | `/app/add` | Upload a census CSV, run all tests in the browser, optionally save |
+| `/app/documents` | Downloadable plan summaries, census files and the answer key |
 
 ## Architecture
 
@@ -39,6 +40,7 @@ The engine is checked against the sample answer key: `npm test` runs 87 expected
 - **Add a test:** write a `TestDefinition` in `engine/tests/`, add it to `engine/registry.ts`, add its description to `content/tests.json`, and optionally a fix to `PLAYBOOK` in `lib/advisor.ts`.
 - **New plan year:** add a row to `LIMITS` in `engine/limits.ts`.
 - **Colors and type:** edit the variables at the top of `app/globals.css`.
+- **Demo documents:** put files in `public/documents/` and list them in `content/documents.json`.
 - **Navigation:** edit `NAV` in `components/AppShell.tsx`.
 - **AI model or effort:** `MODEL` and `EFFORT` in `lib/ai.ts`.
 

@@ -1,0 +1,501 @@
+Employee_ID,Job_Class,Gender,Race_Ethnicity,Age,Disability_Self_ID,Hire_Date,Years_of_Service,Employment_Status,Hours_Per_Week,Location,Union_CBA,Compensation_2026,Compensation_2025,Ownership_Pct,Officer,Family_of_5pct_Owner,HCE,Key_Employee,HCI_105h,Plan_Comp_401a17,Excludable_410b,Eligible,Participating,Deferral_Pct_Elected,Elective_Deferral_$,Catch_Up_$,Employer_Match_$,After_Tax_$,SH_Nonelective_$,PS_Allocation_Group,Profit_Sharing_$,Account_Balance_12_31_2025
+E0001,Professional/Technical,Male,Asian,29,N,2024-01-22,2.94,Full-time,40,Remote,N,157750,148860,0,N,N,N,N,Y,157750,N,Y,N,0,0,0,0,0,0,,0,0
+E0002,Professional/Technical,Female,White,37,N,2014-11-08,12.15,Full-time,40,Remote,N,118580,115520,0,N,N,N,N,N,118580,N,Y,Y,6,7115,0,4743,0,0,,0,81896
+E0003,Supervisor,Male,Asian,47,N,2026-06-17,0.54,Full-time,40,Remote,N,100800,98340,0,N,N,N,N,N,100800,N,Y,N,0,0,0,0,0,0,,0,0
+E0004,Professional/Technical,Male,White,48,N,2020-02-06,6.9,Full-time,40,Austin HQ,N,142290,137920,0,N,N,N,N,Y,142290,N,Y,N,0,0,0,0,0,0,,0,0
+E0005,Hourly Operations,Female,White,18,N,2026-12-13,0.05,Full-time,42,Austin HQ,N,52020,50290,0,N,N,N,N,N,52020,N,Y,N,0,0,0,0,0,0,,0,0
+E0006,Hourly Operations,Female,Hispanic or Latino,25,N,2021-11-28,5.09,Full-time,40,Remote,N,39980,37970,0,N,N,N,N,N,39980,N,Y,N,0,0,0,0,0,0,,0,0
+E0007,Hourly Operations,Female,Hispanic or Latino,56,N,2022-04-15,4.71,Full-time,37.5,Austin HQ,N,48540,47040,0,N,N,N,N,N,48540,N,Y,N,0,0,0,0,0,0,,0,0
+E0008,Hourly Operations,Female,White,18,N,2026-12-13,0.05,Full-time,37.5,Seattle,N,48060,46910,0,N,N,N,N,N,48060,N,Y,Y,2,961,0,961,0,0,,0,204
+E0009,Professional/Technical,Male,White,49,N,2015-02-04,11.9,Full-time,40,Austin HQ,N,124140,121400,0,N,N,N,N,N,124140,N,Y,N,0,0,0,0,0,0,,0,28076
+E0010,Administrative,Female,White,53,N,2022-09-25,4.27,Full-time,40,Remote,N,42540,40450,0,N,Y,Y,N,N,42540,N,Y,Y,10,4254,0,1702,0,0,,0,18647
+E0011,Professional/Technical,Female,White,43,N,2008-05-19,18.62,Full-time,42,Austin HQ,N,146980,143600,0,N,N,N,N,Y,146980,N,Y,Y,4,5879,0,5879,0,0,,0,430186
+E0012,Professional/Technical,Male,White,39,N,2016-12-05,10.07,Full-time,42,Seattle,N,182830,176110,0,N,N,Y,N,Y,182830,N,Y,Y,13.4,24500,0,7313,0,0,,0,214794
+E0013,Professional/Technical,Male,White,36,N,2017-02-19,9.86,Full-time,37.5,Austin HQ,N,106820,104110,0,N,N,N,N,N,106820,N,Y,Y,1,1068,0,1068,0,0,,0,142574
+E0014,Professional/Technical,Male,Black or African American,39,N,2016-02-02,10.91,Full-time,42,Remote,N,115250,111350,0,N,N,N,N,N,115250,N,Y,N,0,0,0,0,0,0,,0,0
+E0015,Administrative,Female,White,48,N,2025-09-15,1.29,Full-time,37.5,Austin HQ,N,84920,81730,0,N,N,N,N,N,84920,N,Y,N,0,0,0,0,0,0,,0,0
+E0016,Hourly Operations,Female,Hispanic or Latino,39,N,2026-02-21,0.86,Seasonal,30,Remote,N,30900,30110,0,N,N,N,N,N,30900,N,Y,N,0,0,0,0,0,0,,0,0
+E0017,Professional/Technical,Male,Asian,48,N,2020-09-19,6.28,Full-time,42,Remote,N,133420,126930,0,N,N,N,N,N,133420,N,Y,Y,3,4003,0,4003,0,0,,0,204288
+E0018,Supervisor,Female,White,62,N,2025-07-21,1.45,Full-time,40,Seattle,N,91010,86650,0,N,N,N,N,N,91010,N,Y,N,0,0,0,0,0,0,,0,0
+E0019,Administrative,Male,Black or African American,41,N,2021-07-17,5.46,Full-time,40,Seattle,N,63460,59880,0,N,N,N,N,N,63460,N,Y,Y,2,1269,0,1269,0,0,,0,37649
+E0020,Professional/Technical,Female,White,39,N,2025-06-30,1.5,Full-time,37.5,Remote,N,112920,107630,0,N,N,N,N,N,112920,N,Y,N,0,0,0,0,0,0,,0,0
+E0021,Hourly Operations,Male,White,35,N,2022-01-23,4.94,Full-time,40,Austin HQ,N,51530,49920,0,N,N,N,N,N,51530,N,Y,N,0,0,0,0,0,0,,0,4419
+E0022,Administrative,Female,Two or More Races,45,N,2024-01-09,2.98,Full-time,40,Austin HQ,N,69710,65970,0,N,N,N,N,N,69710,N,Y,N,0,0,0,0,0,0,,0,3294
+E0023,Professional/Technical,Female,White,37,N,2008-01-01,19,Full-time,40,Seattle,N,145320,141090,0,N,N,N,N,Y,145320,N,Y,Y,6,8719,0,5813,0,0,,0,173809
+E0024,Hourly Operations,Male,White,44,N,2025-01-13,1.96,Full-time,40,Seattle,N,47580,44970,0,N,N,N,N,N,47580,N,Y,Y,1,476,0,476,0,0,,0,10506
+E0025,Professional/Technical,Male,White,37,N,2026-03-13,0.8,Full-time,40,Austin HQ,N,136450,129910,0,N,N,N,N,N,136450,N,Y,N,0,0,0,0,0,0,,0,2057
+E0026,Supervisor,Male,White,29,N,2016-01-01,11,Full-time,40,Seattle,N,88250,84220,0,N,N,N,N,N,88250,N,Y,N,0,0,0,0,0,0,,0,36266
+E0027,Hourly Operations,Male,Hispanic or Latino,20,N,2024-12-31,2,Full-time,40,Seattle,N,52140,49590,0,N,N,N,N,N,52140,N,Y,N,0,0,0,0,0,0,,0,0
+E0028,Professional/Technical,Male,White,45,N,2021-11-07,5.15,Full-time,40,Remote,N,119990,116860,0,N,N,N,N,N,119990,N,Y,N,0,0,0,0,0,0,,0,4990
+E0029,Supervisor,Male,White,38,N,2018-03-13,8.8,Full-time,42,Seattle,N,91300,87630,0,N,N,N,N,N,91300,N,Y,N,0,0,0,0,0,0,,0,0
+E0030,Hourly Operations,Male,Black or African American,22,N,2026-10-14,0.21,Part-time,22,Seattle,N,26510,25240,0,N,N,N,N,N,26510,N,Y,Y,2,530,0,530,0,0,,0,501
+E0031,Hourly Operations,Male,Black or African American,39,N,2020-05-23,6.61,Full-time,40,Remote,N,40600,39100,0,N,N,N,N,N,40600,N,Y,N,0,0,0,0,0,0,,0,0
+E0032,Hourly Operations,Male,Hispanic or Latino,28,N,2026-10-26,0.18,Full-time,40,Austin HQ,N,39380,37640,0,N,N,N,N,N,39380,N,Y,N,0,0,0,0,0,0,,0,136
+E0033,Professional/Technical,Male,White,51,N,2024-07-09,2.48,Full-time,40,Remote,N,100850,95260,0,N,N,N,N,N,100850,N,Y,Y,1,1008,0,1008,0,0,,0,15748
+E0034,Supervisor,Male,White,38,N,2020-08-05,6.4,Full-time,40,Seattle,N,90670,87640,0,N,N,N,N,N,90670,N,Y,N,0,0,0,0,0,0,,0,0
+E0035,Hourly Operations,Female,White,50,Y,2024-02-07,2.9,Full-time,42,Remote,N,38960,37910,0,N,N,N,N,N,38960,N,Y,N,0,0,0,0,0,0,,0,0
+E0036,Professional/Technical,Male,White,31,N,2025-05-05,1.66,Full-time,42,Remote,N,133980,127960,0,N,N,N,N,N,133980,N,Y,Y,1,1340,0,1340,0,0,,0,24568
+E0037,Professional/Technical,Male,White,33,N,2022-06-15,4.54,Full-time,40,Austin HQ,N,170430,162910,0,N,N,Y,N,Y,170430,N,Y,Y,14.38,24500,0,6817,0,0,,0,50391
+E0038,Hourly Operations,Female,Hispanic or Latino,29,N,2018-06-30,8.5,Full-time,40,Seattle,N,75990,74200,0,N,N,N,N,N,75990,N,Y,N,0,0,0,0,0,0,,0,4309
+E0039,Hourly Operations,Female,Black or African American,30,N,2024-05-04,2.66,Full-time,37.5,Seattle,N,46710,44380,0,N,N,N,N,N,46710,N,Y,N,0,0,0,0,0,0,,0,1598
+E0040,Professional/Technical,Male,Hispanic or Latino,42,N,2015-08-11,11.39,Full-time,37.5,Remote,N,140010,134050,0,N,N,N,N,Y,140010,N,Y,N,0,0,0,0,0,0,,0,47087
+E0041,Professional/Technical,Female,White,33,N,2021-05-20,5.62,Full-time,40,Remote,N,119370,112760,0,N,N,N,N,N,119370,N,Y,N,0,0,0,0,0,0,,0,0
+E0042,Executive,Male,Black or African American,48,N,1997-09-07,29.31,Full-time,40,Remote,N,517490,501380,22,Y,N,Y,Y,Y,360000,N,Y,Y,6.81,24500,0,14400,0,0,,0,1966444
+E0043,Senior Management,Male,White,48,N,2018-01-29,8.92,Full-time,42,Austin HQ,N,246930,236440,1.5,Y,N,Y,Y,Y,246930,N,Y,Y,9.92,24500,0,9877,19000,0,,0,410400
+E0044,Hourly Operations,Male,White,23,N,2025-06-21,1.53,Full-time,42,Seattle,N,51920,49180,0,N,N,N,N,N,51920,N,Y,Y,1,519,0,519,0,0,,0,6449
+E0045,Senior Management,Male,White,66,N,2026-01-01,1,Full-time,42,Seattle,N,243350,238380,1.5,Y,N,Y,Y,Y,243350,N,Y,Y,10,24335,0,9734,0,0,,0,59138
+E0046,Hourly Operations,Female,White,34,N,2021-03-25,5.77,Full-time,40,Austin HQ,N,43860,41980,0,N,N,N,N,N,43860,N,Y,Y,5,2193,0,1754,0,0,,0,33281
+E0047,Professional/Technical,Male,Two or More Races,45,N,2016-07-13,10.47,Full-time,37.5,Austin HQ,N,138800,133780,0,N,N,N,N,Y,138800,N,Y,Y,6,8328,0,5552,0,0,,0,179477
+E0048,Supervisor,Male,Hispanic or Latino,32,N,2022-08-22,4.36,Full-time,37.5,Seattle,N,81450,77850,0,N,N,N,N,N,81450,N,Y,Y,3,2444,0,2444,0,0,,0,51988
+E0049,Senior Management,Male,Black or African American,42,N,2023-06-07,3.57,Full-time,40,Austin HQ,N,238910,230760,0,Y,N,Y,Y,Y,238910,N,Y,Y,10,23891,0,9556,0,0,,0,102416
+E0050,Hourly Operations,Female,White,24,N,2026-04-25,0.68,Full-time,37.5,Seattle,N,38160,36410,0,N,N,N,N,N,38160,N,Y,Y,3,1145,0,1145,0,0,,0,2712
+E0051,Hourly Operations,Female,White,18,N,2026-12-13,0.05,Full-time,37.5,Seattle,N,37120,35610,0,N,N,N,N,N,37120,N,Y,Y,2,742,0,742,0,0,,0,121
+E0052,Professional/Technical,Male,White,46,N,2020-07-29,6.42,Full-time,40,Austin HQ,N,123290,118710,0,N,N,N,N,N,123290,N,Y,N,0,0,0,0,0,0,,0,0
+E0053,Hourly Operations,Female,Black or African American,64,N,2025-06-17,1.54,Full-time,40,Seattle,N,50540,48650,0,N,N,N,N,N,50540,N,Y,N,0,0,0,0,0,0,,0,516
+E0054,Professional/Technical,Female,Two or More Races,27,N,2017-12-31,9,Full-time,40,Remote,N,154680,150450,0,N,N,N,N,Y,154680,N,Y,N,0,0,0,0,0,0,,0,13551
+E0055,Hourly Operations,Male,White,45,N,2013-07-03,13.49,Full-time,37.5,Remote,N,39570,38120,0,N,N,N,N,N,39570,N,Y,N,0,0,0,0,0,0,,0,3422
+E0056,Professional/Technical,Male,White,29,N,2016-01-01,11,Full-time,40,Austin HQ,N,132860,126980,0,N,N,N,N,N,132860,N,Y,Y,3,3986,0,3986,0,0,,0,200090
+E0057,Administrative,Female,Black or African American,28,N,2026-06-25,0.52,Full-time,37.5,Austin HQ,N,67990,65180,0,N,N,N,N,N,67990,N,Y,Y,6,4079,0,2720,0,0,,0,8851
+E0058,Professional/Technical,Female,Hispanic or Latino,35,N,2017-12-03,9.08,Full-time,42,Seattle,N,139220,134420,0,N,N,N,N,Y,139220,N,Y,Y,3,4177,0,4177,0,0,,0,201322
+E0059,Professional/Technical,Female,Black or African American,24,N,2024-05-24,2.6,Full-time,42,Remote,N,106830,103650,0,N,N,N,N,N,106830,N,Y,N,0,0,0,0,0,0,,0,0
+E0060,Supervisor,Female,White,41,N,2022-12-02,4.08,Full-time,40,Seattle,N,73250,69400,0,N,N,N,N,N,73250,N,Y,Y,2,1465,0,1465,0,0,,0,43616
+E0061,Professional/Technical,Female,White,41,N,2023-04-15,3.71,Full-time,40,Seattle,N,105580,100300,0,N,N,N,N,N,105580,N,Y,N,0,0,0,0,0,0,,0,9955
+E0062,Hourly Operations,Female,Two or More Races,47,N,2026-04-29,0.67,Full-time,40,Austin HQ,N,46650,44060,0,N,N,N,N,N,46650,N,Y,N,0,0,0,0,0,0,,0,0
+E0063,Professional/Technical,Male,White,43,N,2021-11-23,5.1,Full-time,40,Remote,N,134870,131630,0,N,N,N,N,N,134870,N,Y,N,0,0,0,0,0,0,,0,15501
+E0064,Executive,Male,White,42,N,2003-07-25,23.44,Full-time,40,Seattle,N,587900,560630,12,Y,N,Y,Y,Y,360000,N,Y,Y,6.81,24500,0,14400,0,0,,0,1397291
+E0065,Professional/Technical,Male,Hispanic or Latino,54,N,2025-03-02,1.83,Full-time,40,Seattle,N,125050,118180,0,N,N,N,N,N,125050,N,Y,Y,4,5002,0,5002,0,0,,0,12191
+E0066,Executive,Female,White,57,N,2024-02-25,2.85,Full-time,40,Seattle,N,369140,351560,6.5,Y,N,Y,Y,Y,360000,N,Y,Y,6.81,24500,8000,14400,0,0,,0,237398
+E0067,Professional/Technical,Female,White,27,N,2017-12-31,9,Full-time,40,Austin HQ,N,94110,91990,0,N,N,N,N,N,94110,N,Y,N,0,0,0,0,0,0,,0,0
+E0068,Professional/Technical,Female,Two or More Races,38,N,2021-12-13,5.05,Full-time,40,Austin HQ,N,121350,114490,0,N,N,N,N,N,121350,N,Y,Y,2,2427,0,2427,0,0,,0,43139
+E0069,Professional/Technical,Female,White,37,N,2015-12-04,11.07,Full-time,40,Seattle,N,99650,96210,0,N,N,N,N,N,99650,N,Y,N,0,0,0,0,0,0,,0,0
+E0070,Hourly Operations,Male,Black or African American,48,N,2022-01-04,4.99,Full-time,40,Austin HQ,N,47300,46210,0,N,N,N,N,N,47300,N,Y,N,0,0,0,0,0,0,,0,0
+E0071,Supervisor,Female,Hispanic or Latino,46,N,2016-09-28,10.26,Full-time,40,Remote,N,93350,91020,0,N,N,N,N,N,93350,N,Y,N,0,0,0,0,0,0,,0,18280
+E0072,Hourly Operations,Male,Hispanic or Latino,25,N,2025-09-03,1.33,Full-time,37.5,Austin HQ,N,55940,54520,0,N,N,N,N,N,55940,N,Y,Y,1,559,0,559,0,0,,0,7453
+E0073,Hourly Operations,Male,Black or African American,37,N,2019-12-23,7.02,Full-time,40,Austin HQ,N,58640,57350,0,N,N,N,N,N,58640,N,Y,N,0,0,0,0,0,0,,0,0
+E0074,Professional/Technical,Male,Asian,38,N,2021-08-03,5.41,Full-time,42,Seattle,N,115130,109430,0,N,N,N,N,N,115130,N,Y,Y,5,5756,0,4605,0,0,,0,48027
+E0075,Professional/Technical,Female,White,44,N,2025-02-05,1.9,Full-time,40,Seattle,N,126890,123800,0,N,N,N,N,N,126890,N,Y,N,0,0,0,0,0,0,,0,0
+E0076,Professional/Technical,Male,White,48,N,2017-02-22,9.85,Full-time,40,Remote,N,130750,126290,0,N,N,N,N,N,130750,N,Y,N,0,0,0,0,0,0,,0,14593
+E0077,Professional/Technical,Male,Black or African American,48,N,2018-05-29,8.59,Full-time,40,Seattle,N,108090,102230,0,N,N,N,N,N,108090,N,Y,N,0,0,0,0,0,0,,0,0
+E0078,Professional/Technical,Female,Black or African American,32,N,2019-09-17,7.29,Full-time,37.5,Remote,N,176480,172620,0,N,N,Y,N,Y,176480,N,Y,Y,12,21178,0,7059,0,0,,0,208549
+E0079,Professional/Technical,Male,White,39,Y,2018-04-04,8.74,Full-time,37.5,Remote,N,112380,108940,0,N,N,N,N,N,112380,N,Y,Y,3,3371,0,3371,0,0,,0,40629
+E0080,Hourly Operations,Male,Black or African American,18,N,2026-12-13,0.05,Full-time,40,Remote,N,44470,42070,0,N,N,N,N,N,44470,N,Y,N,0,0,0,0,0,0,,0,0
+E0081,Administrative,Male,Black or African American,49,N,2024-06-11,2.55,Full-time,40,Remote,N,74940,71670,0,N,N,N,N,N,74940,N,Y,N,0,0,0,0,0,0,,0,1935
+E0082,Hourly Operations,Male,Hispanic or Latino,42,N,2018-07-05,8.49,Full-time,42,Remote,N,47050,45290,0,N,N,N,N,N,47050,N,Y,N,0,0,0,0,0,0,,0,0
+E0083,Professional/Technical,Male,White,49,N,2018-08-13,8.38,Full-time,40,Seattle,N,113320,110660,0,N,N,N,N,N,113320,N,Y,N,0,0,0,0,0,0,,0,0
+E0084,Professional/Technical,Female,White,48,N,2016-05-03,10.66,Full-time,40,Austin HQ,N,152760,146030,0,N,N,N,N,Y,152760,N,Y,Y,4,6110,0,6110,0,0,,0,127586
+E0085,Administrative,Female,Two or More Races,41,N,2024-07-30,2.42,Full-time,40,Austin HQ,N,69140,67460,0,N,N,N,N,N,69140,N,Y,Y,2,1383,0,1383,0,0,,0,10110
+E0086,Professional/Technical,Male,White,31,N,2022-04-09,4.73,Full-time,40,Seattle,N,106610,100820,0,N,N,N,N,N,106610,N,Y,Y,3,3198,0,3198,0,0,,0,43375
+E0087,Professional/Technical,Female,White,35,N,2026-09-11,0.3,Full-time,40,Austin HQ,N,139940,132200,0,N,N,N,N,Y,139940,N,Y,Y,3,4198,0,4198,0,0,,0,2726
+E0088,Professional/Technical,Female,Asian,39,N,2005-12-31,21,Full-time,40,Remote,N,116150,113800,0,N,N,N,N,N,116150,N,Y,Y,2,2323,0,2323,0,0,,0,250681
+E0089,Professional/Technical,Female,White,45,N,2022-02-06,4.9,Full-time,40,Seattle,N,136820,131760,0,N,N,N,N,N,136820,N,Y,N,0,0,0,0,0,0,,0,0
+E0090,Administrative,Male,Asian,45,N,2024-12-19,2.03,Full-time,42,Remote,N,64820,62580,0,N,N,N,N,N,64820,N,Y,Y,2,1296,0,1296,0,0,,0,20373
+E0091,Professional/Technical,Female,White,37,N,2024-11-18,2.12,Full-time,40,Austin HQ,N,133700,126200,0,N,N,N,N,N,133700,N,Y,Y,3,4011,0,4011,0,0,,0,22020
+E0092,Hourly Operations,Male,Hispanic or Latino,36,N,2021-12-09,5.06,Full-time,40,Remote,N,42250,40770,0,N,N,N,N,N,42250,N,Y,N,0,0,0,0,0,0,,0,4281
+E0093,Professional/Technical,Female,White,19,N,2025-12-31,1,Full-time,42,Austin HQ,N,133000,129660,0,N,N,N,N,N,133000,N,Y,Y,2,2660,0,2660,0,0,,0,10381
+E0094,Senior Management,Female,White,43,N,2024-07-02,2.5,Full-time,40,Remote,N,220200,212100,0,Y,N,Y,N,Y,220200,N,Y,Y,11.13,24500,0,8808,17000,0,,0,56934
+E0095,Supervisor,Male,White,18,N,2026-12-13,0.05,Full-time,40,Remote,N,111090,106980,0,N,N,N,N,N,111090,N,Y,N,0,0,0,0,0,0,,0,98
+E0096,Senior Management,Female,White,51,N,2026-05-22,0.61,Full-time,37.5,Seattle,N,249140,238210,0,Y,N,Y,Y,Y,249140,N,Y,Y,9.83,24500,8000,9966,13000,0,,0,6114
+E0097,Professional/Technical,Male,Hispanic or Latino,38,N,2025-10-19,1.2,Full-time,40,Austin HQ,N,135340,131190,0,N,N,N,N,N,135340,N,Y,Y,3,4060,0,4060,0,0,,0,11769
+E0098,Administrative,Female,Two or More Races,50,N,2024-02-03,2.91,Full-time,40,Austin HQ,N,72480,68640,0,N,N,N,N,N,72480,N,Y,Y,1,725,0,725,0,0,,0,15448
+E0099,Professional/Technical,Female,Asian,33,N,2025-05-08,1.65,Full-time,40,Austin HQ,N,113620,107560,0,N,N,N,N,N,113620,N,Y,Y,2,2272,0,2272,0,0,,0,11635
+E0100,Administrative,Male,Hispanic or Latino,41,N,2020-07-05,6.49,Full-time,40,Remote,N,58550,56520,0,N,N,N,N,N,58550,N,Y,Y,4,2342,0,2342,0,0,,0,11763
+E0101,Hourly Operations,Male,White,39,N,2023-04-26,3.68,Full-time,37.5,Remote,N,42300,41440,0,N,N,N,N,N,42300,N,Y,Y,4,1692,0,1692,0,0,,0,25602
+E0102,Senior Management,Male,White,48,N,2017-04-19,9.7,Full-time,42,Austin HQ,N,241450,233130,0,Y,N,Y,Y,Y,241450,N,Y,Y,10.15,24500,0,9658,0,0,,0,291985
+E0103,Hourly Operations,Female,Hispanic or Latino,53,N,2015-05-04,11.66,Full-time,40,Remote,N,61920,59690,0,N,N,N,N,N,61920,N,Y,Y,1,619,0,619,0,0,,0,107505
+E0104,Professional/Technical,Male,White,26,N,2025-06-09,1.56,Full-time,42,Austin HQ,N,115810,109960,0,N,N,N,N,N,115810,N,Y,N,0,0,0,0,0,0,,0,0
+E0105,Professional/Technical,Male,White,37,N,2023-05-22,3.61,Full-time,37.5,Seattle,N,112390,108470,0,N,N,N,N,N,112390,N,Y,N,0,0,0,0,0,0,,0,0
+E0106,Administrative,Male,Hispanic or Latino,52,N,2025-12-18,1.03,Full-time,40,Remote,N,79000,75210,0,N,N,N,N,N,79000,N,Y,N,0,0,0,0,0,0,,0,1079
+E0107,Hourly Operations,Female,White,44,N,2026-11-10,0.14,Full-time,42,Seattle,N,41930,39690,0,N,N,N,N,N,41930,N,Y,N,0,0,0,0,0,0,,0,0
+E0108,Professional/Technical,Female,White,49,N,2016-10-04,10.24,Full-time,40,Austin HQ,N,106540,104080,0,N,N,N,N,N,106540,N,Y,Y,1,1065,0,1065,0,0,,0,71553
+E0109,Professional/Technical,Male,White,32,N,2015-02-01,11.91,Full-time,40,Austin HQ,N,118800,113530,0,N,N,N,N,N,118800,N,Y,N,0,0,0,0,0,0,,0,0
+E0110,Professional/Technical,Male,Asian,25,N,2026-09-03,0.33,Full-time,37.5,Seattle,N,124980,118070,0,N,N,N,N,N,124980,N,Y,N,0,0,0,0,0,0,,0,342
+E0111,Administrative,Male,Hispanic or Latino,53,N,2015-10-24,11.19,Full-time,40,Austin HQ,N,68620,67030,0,N,N,N,N,N,68620,N,Y,N,0,0,0,0,0,0,,0,0
+E0112,Professional/Technical,Female,Hispanic or Latino,45,N,2025-06-23,1.52,Full-time,40,Remote,N,157530,150780,0,N,N,N,N,Y,157530,N,Y,N,0,0,0,0,0,0,,0,3815
+E0113,Professional/Technical,Male,Two or More Races,51,N,2025-04-17,1.71,Full-time,42,Austin HQ,N,115950,111900,0,N,N,N,N,N,115950,N,Y,Y,1,1160,0,1160,0,0,,0,10177
+E0114,Professional/Technical,Male,White,52,N,2024-02-23,2.85,Full-time,37.5,Seattle,N,135900,130330,0,N,N,N,N,N,135900,N,Y,N,0,0,0,0,0,0,,0,3961
+E0115,Administrative,Female,Two or More Races,41,N,2025-10-05,1.24,Full-time,40,Seattle,N,66730,64350,0,N,N,N,N,N,66730,N,Y,Y,1,667,0,667,0,0,,0,10472
+E0116,Professional/Technical,Female,White,37,N,2025-01-04,1.99,Full-time,42,Seattle,N,124480,119540,0,N,N,N,N,N,124480,N,Y,N,0,0,0,0,0,0,,0,0
+E0117,Professional/Technical,Male,White,53,N,2023-07-01,3.5,Full-time,40,Austin HQ,N,137250,130980,0,N,N,N,N,N,137250,N,Y,Y,4,5490,0,5490,0,0,,0,119408
+E0118,Administrative,Female,Hispanic or Latino,51,Y,2018-07-22,8.44,Full-time,42,Austin HQ,N,67470,64680,0,N,N,N,N,N,67470,N,Y,Y,3,2024,0,2024,0,0,,0,35606
+E0119,Hourly Operations,Male,White,35,N,2026-10-02,0.25,Full-time,40,Austin HQ,N,46960,45090,0,N,N,N,N,N,46960,N,Y,N,0,0,0,0,0,0,,0,0
+E0120,Supervisor,Male,White,44,N,2026-02-14,0.88,Full-time,40,Austin HQ,N,99830,95400,0,N,N,N,N,N,99830,N,Y,Y,3,2995,0,2995,0,0,,0,14690
+E0121,Professional/Technical,Male,Asian,40,N,2021-04-17,5.71,Full-time,42,Seattle,N,113580,110630,0,N,N,N,N,N,113580,N,Y,N,0,0,0,0,0,0,,0,0
+E0122,Hourly Operations,Female,White,36,N,2025-11-13,1.13,Full-time,40,Seattle,N,39650,38190,0,N,N,N,N,N,39650,N,Y,N,0,0,0,0,0,0,,0,0
+E0123,Professional/Technical,Male,Hispanic or Latino,49,N,2013-10-18,13.2,Full-time,42,Austin HQ,N,127420,121350,0,N,N,N,N,N,127420,N,Y,N,0,0,0,0,0,0,,0,0
+E0124,Professional/Technical,Female,White,37,N,2020-11-24,6.1,Full-time,40,Remote,N,140380,133950,0,N,N,N,N,Y,140380,N,Y,N,0,0,0,0,0,0,,0,0
+E0125,Supervisor,Female,White,43,N,2023-08-31,3.33,Full-time,40,Remote,N,89730,85340,0,N,N,N,N,N,89730,N,Y,Y,1,897,0,897,0,0,,0,39430
+E0126,Professional/Technical,Female,White,45,N,2024-06-06,2.57,Full-time,42,Seattle,N,181060,170920,0,N,N,Y,N,Y,181060,N,Y,Y,13.53,24500,0,7242,0,0,,0,70142
+E0127,Hourly Operations,Female,White,51,N,2025-03-26,1.77,Full-time,40,Seattle,N,48780,46760,0,N,N,N,N,N,48780,N,Y,N,0,0,0,0,0,0,,0,0
+E0128,Administrative,Female,White,46,N,2019-04-22,7.69,Full-time,40,Seattle,N,70800,68830,0,N,N,N,N,N,70800,N,Y,N,0,0,0,0,0,0,,0,9130
+E0129,Hourly Operations,Female,Two or More Races,39,N,2024-10-04,2.24,Part-time,15,Seattle,N,14740,14340,0,N,N,N,N,N,14740,N,Y,N,0,0,0,0,0,0,,0,554
+E0130,Professional/Technical,Male,Asian,20,N,2024-12-31,2,Full-time,37.5,Seattle,N,111230,108710,0,N,N,N,N,N,111230,N,Y,Y,3,3337,0,3337,0,0,,0,23567
+E0131,Hourly Operations,Female,Hispanic or Latino,49,N,2026-12-13,0.05,Part-time,28,Seattle,N,28850,27850,0,N,N,N,N,N,28850,N,Y,Y,1,288,0,288,0,0,,0,139
+E0132,Administrative,Female,Hispanic or Latino,38,N,2025-10-22,1.19,Full-time,40,Austin HQ,N,63510,60580,0,N,N,N,N,N,63510,N,Y,Y,3,1905,0,1905,0,0,,0,5882
+E0133,Senior Management,Male,White,56,N,2023-08-02,3.41,Full-time,37.5,Remote,N,313100,300690,0,Y,N,Y,Y,Y,313100,N,Y,Y,7.82,24500,8000,12524,14000,0,,0,95016
+E0134,Professional/Technical,Male,Hispanic or Latino,47,N,2022-05-11,4.64,Full-time,37.5,Austin HQ,N,107000,104150,0,N,N,N,N,N,107000,N,Y,N,0,0,0,0,0,0,,0,0
+E0135,Hourly Operations,Male,Asian,43,N,2024-09-07,2.31,Full-time,40,Seattle,N,37220,35880,0,N,N,N,N,N,37220,N,Y,N,0,0,0,0,0,0,,0,1060
+E0136,Hourly Operations,Female,Hispanic or Latino,29,N,2019-06-01,7.58,Full-time,40,Austin HQ,N,37380,35540,0,N,N,N,N,N,37380,N,Y,N,0,0,0,0,0,0,,0,2340
+E0137,Administrative,Female,White,60,N,2023-10-27,3.18,Full-time,40,Remote,N,52850,51810,0,N,N,N,N,N,52850,N,Y,Y,3,1586,0,1586,0,0,,0,44470
+E0138,Professional/Technical,Male,Hispanic or Latino,32,N,2012-12-31,14,Full-time,40,Seattle,N,112170,109250,0,N,N,N,N,N,112170,N,Y,Y,3,3365,0,3365,0,0,,0,279625
+E0139,Professional/Technical,Male,Asian,22,N,2025-06-04,1.57,Full-time,37.5,Remote,N,163860,156890,0,N,N,N,N,Y,163860,N,Y,N,0,0,0,0,0,0,,0,0
+E0140,Senior Management,Male,Other (AIAN/NHPI),39,N,2024-01-24,2.93,Full-time,42,Seattle,N,224670,213550,0,Y,N,Y,N,Y,224670,N,Y,Y,10.9,24500,0,8987,15000,0,,0,51198
+E0141,Hourly Operations,Female,Black or African American,33,N,2022-08-23,4.36,Part-time,20,Remote,N,34940,33410,0,N,N,N,N,N,34940,N,Y,N,0,0,0,0,0,0,,0,0
+E0142,Professional/Technical,Male,White,27,Y,2017-12-31,9,Full-time,40,Seattle,N,158680,151640,0,N,N,N,N,Y,158680,N,Y,N,0,0,0,0,0,0,,0,11669
+E0143,Professional/Technical,Male,White,34,N,2015-08-13,11.38,Full-time,42,Seattle,N,171550,164420,0,N,N,Y,N,Y,171550,N,Y,Y,12,20586,0,6862,9000,0,,0,325671
+E0144,Executive,Male,Asian,51,Y,1993-12-31,33,Full-time,40,Seattle,N,421610,412980,0,Y,N,Y,Y,Y,360000,N,Y,Y,6.81,24500,8000,14400,18000,0,,0,1595305
+E0145,Senior Management,Male,White,59,N,2006-04-14,20.71,Full-time,40,Austin HQ,N,188550,182970,0,Y,N,Y,N,Y,188550,N,Y,Y,12.99,24500,8000,7542,0,0,,0,944559
+E0146,Professional/Technical,Male,White,24,N,2021-07-25,5.43,Full-time,37.5,Remote,N,135750,132990,0,N,N,N,N,N,135750,N,Y,N,0,0,0,0,0,0,,0,6845
+E0147,Hourly Operations,Female,Black or African American,42,N,2025-03-20,1.78,Full-time,37.5,Austin HQ,N,43820,41710,0,N,N,N,N,N,43820,N,Y,N,0,0,0,0,0,0,,0,1577
+E0148,Executive,Male,White,56,N,2022-02-19,4.86,Full-time,42,Remote,N,318160,303460,0,Y,N,Y,Y,Y,318160,N,Y,Y,7.7,24500,8000,12726,0,0,,0,139985
+E0149,Professional/Technical,Female,White,39,N,2023-07-22,3.44,Full-time,42,Seattle,N,152760,147450,0,N,N,N,N,Y,152760,N,Y,Y,5,7638,0,6110,0,0,,0,16185
+E0150,Executive,Female,White,45,N,2026-09-04,0.32,Full-time,40,Remote,N,356540,339800,0,Y,N,Y,Y,Y,356540,N,Y,Y,6.87,24500,0,14262,15000,0,,0,12132
+E0151,Hourly Operations,Female,White,31,N,2023-08-23,3.36,Full-time,40,Austin HQ,N,52120,49860,0,N,N,N,N,N,52120,N,Y,Y,2,1042,0,1042,0,0,,0,10333
+E0152,Senior Management,Female,White,47,N,2021-11-12,5.13,Full-time,40,Austin HQ,N,221570,215650,0,Y,N,Y,N,Y,221570,N,Y,Y,11.06,24500,0,8863,18000,0,,0,111577
+E0153,Professional/Technical,Male,White,52,N,2021-06-26,5.51,Full-time,40,Seattle,N,141700,136620,0,N,N,N,N,Y,141700,N,Y,Y,2,2834,0,2834,0,0,,0,42709
+E0154,Hourly Operations,Male,Black or African American,26,N,2023-10-05,3.24,Full-time,40,Seattle,N,42700,41290,0,N,N,N,N,N,42700,N,Y,N,0,0,0,0,0,0,,0,0
+E0155,Professional/Technical,Male,Asian,25,N,2025-02-13,1.88,Full-time,42,Austin HQ,N,151640,147180,0,N,N,N,N,Y,151640,N,Y,Y,3,4549,0,4549,0,0,,0,30841
+E0156,Hourly Operations,Male,Hispanic or Latino,42,N,2024-12-20,2.03,Full-time,40,Austin HQ,N,45080,44060,0,N,N,N,N,N,45080,N,Y,N,0,0,0,0,0,0,,0,0
+E0157,Professional/Technical,Male,Two or More Races,22,N,2025-07-23,1.44,Full-time,42,Remote,N,151500,146800,0,N,N,N,N,Y,151500,N,Y,N,0,0,0,0,0,0,,0,0
+E0158,Hourly Operations,Male,White,46,N,2021-11-19,5.11,Full-time,37.5,Seattle,N,33000,31230,0,N,N,N,N,N,33000,N,Y,N,0,0,0,0,0,0,,0,0
+E0159,Professional/Technical,Male,Asian,41,N,2025-11-05,1.15,Full-time,40,Seattle,N,121400,115270,0,N,N,N,N,N,121400,N,Y,Y,3,3642,0,3642,0,0,,0,21171
+E0160,Administrative,Female,White,57,N,2026-12-08,0.06,Full-time,37.5,Remote,N,75370,73060,0,N,N,N,N,N,75370,N,Y,Y,1,754,0,754,0,0,,0,465
+E0161,Professional/Technical,Male,Asian,47,N,2020-04-11,6.72,Full-time,40,Austin HQ,N,154200,150710,0,N,N,N,N,Y,154200,N,Y,N,0,0,0,0,0,0,,0,0
+E0162,Hourly Operations,Female,White,45,N,2024-02-25,2.85,Full-time,37.5,Remote,N,47390,46380,0,N,N,N,N,N,47390,N,Y,N,0,0,0,0,0,0,,0,2786
+E0163,Hourly Operations,Female,Black or African American,37,N,2022-04-20,4.7,Full-time,40,Seattle,N,39410,38480,0,N,N,N,N,N,39410,N,Y,Y,3,1182,0,1182,0,0,,0,19003
+E0164,Hourly Operations,Male,White,32,N,2017-04-28,9.68,Full-time,40,Austin HQ,N,43660,42770,0,N,N,N,N,N,43660,N,Y,Y,4,1746,0,1746,0,0,,0,45251
+E0165,Professional/Technical,Female,White,35,N,2019-12-15,7.04,Full-time,40,Austin HQ,N,114120,110720,0,N,N,N,N,N,114120,N,Y,N,0,0,0,0,0,0,,0,11769
+E0166,Senior Management,Female,White,64,N,2026-06-04,0.57,Full-time,37.5,Austin HQ,N,280360,270370,0,Y,N,Y,Y,Y,280360,N,Y,Y,8.74,24500,8000,11214,0,0,,0,9186
+E0167,Hourly Operations,Female,White,37,N,2024-10-08,2.23,Part-time,20,Austin HQ,N,24750,23860,0,N,N,N,N,N,24750,N,Y,N,0,0,0,0,0,0,,0,0
+E0168,Supervisor,Male,White,41,N,2020-12-02,6.08,Full-time,40,Remote,N,97260,93850,0,N,N,N,N,N,97260,N,Y,N,0,0,0,0,0,0,,0,4757
+E0169,Professional/Technical,Male,White,40,N,2021-10-21,5.19,Full-time,37.5,Remote,N,126100,120920,0,N,N,N,N,N,126100,N,Y,N,0,0,0,0,0,0,,0,0
+E0170,Supervisor,Male,White,26,N,2018-12-31,8,Full-time,40,Remote,N,104110,99890,0,N,N,N,N,N,104110,N,Y,Y,6,6247,0,4164,0,0,,0,90357
+E0171,Hourly Operations,Female,Other (AIAN/NHPI),37,N,2022-09-17,4.29,Full-time,40,Seattle,N,40130,38840,0,N,N,N,N,N,40130,N,Y,N,0,0,0,0,0,0,,0,0
+E0172,Professional/Technical,Female,Asian,56,N,2012-06-15,14.54,Full-time,40,Seattle,N,134700,127190,0,N,N,N,N,N,134700,N,Y,N,0,0,0,0,0,0,,0,0
+E0173,Professional/Technical,Female,White,24,N,2024-01-03,2.99,Full-time,37.5,Austin HQ,N,104750,99890,0,N,N,N,N,N,104750,N,Y,N,0,0,0,0,0,0,,0,7626
+E0174,Professional/Technical,Female,White,44,N,2022-04-21,4.7,Full-time,40,Austin HQ,N,115540,111270,0,N,N,N,N,N,115540,N,Y,N,0,0,0,0,0,0,,0,6949
+E0175,Hourly Operations,Female,Hispanic or Latino,34,Y,2021-07-22,5.44,Full-time,37.5,Seattle,N,70460,68930,0,N,N,N,N,N,70460,N,Y,N,0,0,0,0,0,0,,0,0
+E0176,Supervisor,Male,Hispanic or Latino,33,N,2024-08-06,2.4,Full-time,40,Remote,N,75780,74160,0,N,N,N,N,N,75780,N,Y,Y,2,1516,0,1516,0,0,,0,14483
+E0177,Professional/Technical,Male,White,27,N,2023-07-31,3.42,Full-time,42,Remote,N,128930,121990,0,N,N,N,N,N,128930,N,Y,Y,5,6446,0,5157,0,0,,0,30961
+E0178,Hourly Operations,Female,Hispanic or Latino,44,N,2023-02-27,3.84,Full-time,40,Austin HQ,N,52330,49520,0,N,N,N,N,N,52330,N,Y,N,0,0,0,0,0,0,,0,2464
+E0179,Professional/Technical,Male,White,36,N,2008-12-31,18,Full-time,40,Remote,N,97460,92880,0,N,N,N,N,N,97460,N,Y,Y,3,2924,0,2924,0,0,,0,156702
+E0180,Executive,Male,White,58,N,2024-08-15,2.38,Full-time,40,Austin HQ,N,485570,462660,0,Y,N,Y,Y,Y,360000,N,Y,Y,6.81,24500,8000,14400,17000,0,,0,181806
+E0181,Hourly Operations,Female,Hispanic or Latino,35,N,2026-11-13,0.13,Full-time,42,Seattle,N,64100,61500,0,N,N,N,N,N,64100,N,Y,Y,1,641,0,641,0,0,,0,632
+E0182,Professional/Technical,Female,Asian,29,N,2023-09-26,3.26,Full-time,40,Remote,N,136010,131910,0,N,N,N,N,N,136010,N,Y,Y,4,5440,0,5440,0,0,,0,44716
+E0183,Administrative,Male,Asian,54,N,2026-03-30,0.76,Full-time,40,Remote,N,56450,54800,0,N,N,N,N,N,56450,N,Y,N,0,0,0,0,0,0,,0,0
+E0184,Professional/Technical,Female,Asian,40,N,2016-06-02,10.58,Full-time,40,Seattle,N,122850,117390,0,N,N,N,N,N,122850,N,Y,N,0,0,0,0,0,0,,0,0
+E0185,Senior Management,Female,White,50,N,2017-01-16,9.95,Full-time,40,Seattle,N,232970,222810,0,N,N,Y,N,Y,232970,N,Y,N,0,0,0,0,0,0,,0,32371
+E0186,Hourly Operations,Female,Hispanic or Latino,34,N,2026-08-30,0.34,Seasonal,28,Seattle,N,28230,26750,0,N,N,N,N,N,28230,N,Y,N,0,0,0,0,0,0,,0,209
+E0187,Hourly Operations,Male,White,26,N,2026-03-12,0.8,Part-time,22,Remote,N,20040,19620,0,N,N,N,N,N,20040,N,Y,N,0,0,0,0,0,0,,0,543
+E0188,Hourly Operations,Female,White,22,N,2024-05-31,2.58,Part-time,15,Remote,N,19610,18700,0,N,N,N,N,N,19610,N,Y,N,0,0,0,0,0,0,,0,867
+E0189,Hourly Operations,Female,Hispanic or Latino,33,N,2023-01-18,3.95,Full-time,40,Austin HQ,N,52970,51670,0,N,N,N,N,N,52970,N,Y,N,0,0,0,0,0,0,,0,0
+E0190,Professional/Technical,Male,White,51,N,1997-06-01,29.58,Full-time,37.5,Remote,N,177740,173040,0,N,N,Y,N,Y,177740,N,Y,Y,12,21329,0,7110,0,0,,0,2433773
+E0191,Professional/Technical,Female,White,29,N,2022-12-13,4.05,Full-time,40,Remote,N,156030,150080,0,N,N,N,N,Y,156030,N,Y,Y,4,6241,0,6241,0,0,,0,25882
+E0192,Senior Management,Male,White,50,N,2019-10-18,7.2,Full-time,37.5,Remote,N,288140,276940,0,N,N,Y,N,Y,288140,N,Y,Y,8.5,24500,8000,11526,0,0,,0,501647
+E0193,Professional/Technical,Male,White,32,N,2012-12-31,14,Full-time,40,Remote,N,133900,127300,0,N,N,N,N,N,133900,N,Y,Y,3,4017,0,4017,0,0,,0,74618
+E0194,Professional/Technical,Male,White,42,N,2025-03-28,1.76,Full-time,40,Remote,N,218070,211850,0,N,N,Y,N,Y,218070,N,Y,Y,11.23,24500,0,8723,9000,0,,0,84975
+E0195,Hourly Operations,Female,Black or African American,32,N,2024-11-10,2.14,Full-time,40,Austin HQ,N,57860,56660,0,N,N,N,N,N,57860,N,Y,Y,2,1157,0,1157,0,0,,0,29559
+E0196,Senior Management,Male,Asian,60,N,2021-03-16,5.79,Full-time,37.5,Austin HQ,N,250550,240510,0,N,N,Y,N,Y,250550,N,Y,Y,9.78,24500,11250,10022,13000,0,,0,84368
+E0197,Administrative,Male,White,18,N,2026-12-13,0.05,Full-time,40,Remote,N,50450,48870,0,N,N,N,N,N,50450,N,Y,Y,6,3027,0,2018,0,0,,0,152
+E0198,Hourly Operations,Female,White,31,N,2025-04-22,1.69,Part-time,24,Remote,N,22160,21000,0,N,N,N,N,N,22160,N,Y,N,0,0,0,0,0,0,,0,753
+E0199,Professional/Technical,Male,White,46,N,2024-12-29,2,Full-time,40,Remote,N,124510,117740,0,N,N,N,N,N,124510,N,Y,Y,1,1245,0,1245,0,0,,0,16621
+E0200,Hourly Operations,Male,Hispanic or Latino,32,N,2026-12-10,0.06,Full-time,40,Seattle,N,46520,44300,0,N,N,N,N,N,46520,N,Y,Y,3,1396,0,1396,0,0,,0,534
+E0201,Senior Management,Female,White,55,N,2024-09-10,2.31,Full-time,37.5,Seattle,N,328020,320810,0,N,N,Y,N,Y,328020,N,Y,Y,7.47,24500,8000,13121,0,0,,0,46044
+E0202,Professional/Technical,Male,White,46,N,2017-03-16,9.79,Full-time,37.5,Austin HQ,N,126150,123530,0,N,N,N,N,N,126150,N,Y,N,0,0,0,0,0,0,,0,0
+E0203,Supervisor,Male,White,50,N,2009-04-14,17.71,Full-time,40,Remote,N,103090,100300,0,N,N,N,N,N,103090,N,Y,N,0,0,0,0,0,0,,0,0
+E0204,Hourly Operations,Female,White,56,Y,2026-06-02,0.58,Full-time,40,Austin HQ,N,51100,49860,0,N,N,N,N,N,51100,N,Y,Y,3,1533,0,1533,0,0,,0,1595
+E0205,Professional/Technical,Male,White,28,N,2020-07-16,6.46,Full-time,42,Austin HQ,N,124950,121720,0,N,N,N,N,N,124950,N,Y,N,0,0,0,0,0,0,,0,0
+E0206,Supervisor,Female,Black or African American,50,N,2021-09-05,5.32,Full-time,40,Austin HQ,N,79010,76440,0,N,N,N,N,N,79010,N,Y,Y,4,3160,0,3160,0,0,,0,80262
+E0207,Professional/Technical,Male,White,44,N,2026-03-19,0.79,Full-time,42,Remote,N,103280,98400,0,N,N,N,N,N,103280,N,Y,Y,2,2066,0,2066,0,0,,0,14454
+E0208,Executive,Male,White,57,N,2000-05-17,26.62,Full-time,40,Austin HQ,N,402080,393620,0,Y,N,Y,Y,Y,360000,N,Y,Y,6.81,24500,8000,14400,0,0,,0,1664003
+E0209,Professional/Technical,Male,White,32,N,2025-11-10,1.14,Full-time,40,Remote,N,149770,143230,0,N,N,N,N,Y,149770,N,Y,N,0,0,0,0,0,0,,0,0
+E0210,Professional/Technical,Female,Two or More Races,52,N,2010-07-16,16.46,Full-time,42,Remote,N,145240,142090,0,N,N,N,N,Y,145240,N,Y,Y,1,1452,0,1452,0,0,,0,353807
+E0211,Administrative,Female,White,46,N,2026-01-20,0.94,Full-time,40,Remote,N,54070,51610,0,N,N,N,N,N,54070,N,Y,N,0,0,0,0,0,0,,0,0
+E0212,Professional/Technical,Female,White,43,N,2001-12-31,25,Full-time,40,Austin HQ,N,127460,122190,0,N,N,N,N,N,127460,N,Y,Y,3,3824,0,3824,0,0,,0,202550
+E0213,Professional/Technical,Female,White,38,N,2025-05-12,1.64,Full-time,40,Austin HQ,N,121580,114780,0,N,N,N,N,N,121580,N,Y,N,0,0,0,0,0,0,,0,2113
+E0214,Professional/Technical,Male,White,30,N,2018-04-25,8.68,Full-time,37.5,Austin HQ,N,164940,159460,0,N,N,N,N,Y,164940,N,Y,N,0,0,0,0,0,0,,0,0
+E0215,Professional/Technical,Male,White,43,N,2026-04-06,0.74,Full-time,40,Austin HQ,N,127120,124440,0,N,N,N,N,N,127120,N,Y,N,0,0,0,0,0,0,,0,0
+E0216,Supervisor,Male,White,47,N,2020-01-11,6.97,Full-time,40,Remote,N,92820,90670,0,N,N,N,N,N,92820,N,Y,Y,3,2785,0,2785,0,0,,0,91558
+E0217,Administrative,Female,White,30,N,2021-03-23,5.77,Full-time,40,Remote,N,67420,65130,0,N,N,N,N,N,67420,N,Y,Y,3,2023,0,2023,0,0,,0,35713
+E0218,Professional/Technical,Female,White,36,N,2023-03-17,3.79,Full-time,42,Austin HQ,N,155020,149330,0,N,N,N,N,Y,155020,N,Y,Y,5,7751,0,6201,0,0,,0,27428
+E0219,Supervisor,Female,Asian,41,N,2018-06-18,8.54,Full-time,37.5,Austin HQ,N,104270,99770,0,N,N,N,N,N,104270,N,Y,N,0,0,0,0,0,0,,0,0
+E0220,Professional/Technical,Male,Asian,36,N,2025-12-26,1.01,Full-time,40,Seattle,N,130480,126780,0,N,N,N,N,N,130480,N,Y,N,0,0,0,0,0,0,,0,3873
+E0221,Professional/Technical,Female,Asian,47,Y,2024-12-01,2.08,Full-time,40,Seattle,N,139360,135840,0,N,N,N,N,Y,139360,N,Y,N,0,0,0,0,0,0,,0,9603
+E0222,Administrative,Female,Black or African American,62,Y,2025-07-03,1.49,Full-time,40,Austin HQ,N,58240,56160,0,N,N,N,N,N,58240,N,Y,Y,3,1747,0,1747,0,0,,0,10040
+E0223,Professional/Technical,Male,White,52,N,2019-02-11,7.89,Full-time,40,Remote,N,136370,132280,0,N,N,N,N,N,136370,N,Y,Y,3,4091,0,4091,0,0,,0,97685
+E0224,Hourly Operations,Female,White,18,N,2026-12-13,0.05,Full-time,37.5,Remote,N,56910,54590,0,N,N,N,N,N,56910,N,Y,N,0,0,0,0,0,0,,0,98
+E0225,Hourly Operations,Male,Hispanic or Latino,37,N,2023-04-12,3.72,Full-time,40,Remote,N,50420,48120,0,N,N,N,N,N,50420,N,Y,N,0,0,0,0,0,0,,0,0
+E0226,Supervisor,Male,White,50,N,2026-12-13,0.05,Full-time,42,Austin HQ,N,58910,57200,0,N,N,N,N,N,58910,N,Y,Y,2,1178,0,1178,0,0,,0,351
+E0227,Administrative,Female,Hispanic or Latino,51,N,2021-08-08,5.4,Full-time,40,Remote,N,102420,98870,0,N,N,N,N,N,102420,N,Y,N,0,0,0,0,0,0,,0,0
+E0228,Professional/Technical,Male,Two or More Races,28,N,2021-06-27,5.51,Full-time,40,Remote,N,132360,126330,0,N,N,N,N,N,132360,N,Y,Y,2,2647,0,2647,0,0,,0,76671
+E0229,Professional/Technical,Male,White,57,N,2025-11-30,1.08,Full-time,42,Seattle,N,102020,99080,0,N,N,N,N,N,102020,N,Y,Y,1,1020,0,1020,0,0,,0,4856
+E0230,Senior Management,Male,White,46,N,1998-12-31,28,Full-time,42,Seattle,N,212750,206310,0,N,N,Y,N,Y,212750,N,Y,Y,10,21275,0,8510,20000,0,,0,495639
+E0231,Professional/Technical,Male,Asian,49,N,2021-09-24,5.27,Full-time,40,Seattle,N,165830,156790,0,N,N,N,N,Y,165830,N,Y,N,0,0,0,0,0,0,,0,11455
+E0232,Supervisor,Male,White,46,N,2023-11-26,3.1,Full-time,37.5,Remote,N,89720,85670,0,N,N,N,N,N,89720,N,Y,N,0,0,0,0,0,0,,0,5287
+E0233,Hourly Operations,Male,Asian,19,N,2025-12-31,1,Full-time,37.5,Austin HQ,N,39630,38140,0,N,N,N,N,N,39630,N,Y,N,0,0,0,0,0,0,,0,558
+E0234,Professional/Technical,Female,Hispanic or Latino,38,N,2021-05-12,5.64,Full-time,40,Remote,N,124450,119860,0,N,N,N,N,N,124450,N,Y,N,0,0,0,0,0,0,,0,13548
+E0235,Hourly Operations,Female,Two or More Races,22,N,2023-10-19,3.2,Full-time,40,Austin HQ,N,39160,37120,0,N,N,N,N,N,39160,N,Y,N,0,0,0,0,0,0,,0,1944
+E0236,Hourly Operations,Female,White,19,N,2025-12-31,1,Part-time,29,Remote,N,33110,31390,0,N,N,N,N,N,33110,N,Y,N,0,0,0,0,0,0,,0,652
+E0237,Administrative,Female,White,58,N,2024-02-17,2.87,Full-time,37.5,Seattle,N,61020,58960,0,N,N,N,N,N,61020,N,Y,N,0,0,0,0,0,0,,0,0
+E0238,Professional/Technical,Male,Asian,50,N,2023-12-17,3.04,Full-time,40,Remote,N,122990,117670,0,N,N,N,N,N,122990,N,Y,Y,1,1230,0,1230,0,0,,0,36258
+E0239,Professional/Technical,Female,Asian,49,N,2020-11-02,6.16,Full-time,42,Austin HQ,N,124390,118700,0,N,N,N,N,N,124390,N,Y,N,0,0,0,0,0,0,,0,5705
+E0240,Professional/Technical,Male,White,44,N,2021-12-20,5.03,Full-time,37.5,Remote,N,108290,105070,0,N,N,N,N,N,108290,N,Y,Y,2,2166,0,2166,0,0,,0,21648
+E0241,Professional/Technical,Female,White,41,N,2025-01-23,1.94,Full-time,37.5,Seattle,N,107380,104820,0,N,N,N,N,N,107380,N,Y,N,0,0,0,0,0,0,,0,0
+E0242,Professional/Technical,Male,White,45,N,2022-04-15,4.71,Full-time,40,Remote,N,149630,142810,0,N,N,N,N,Y,149630,N,Y,Y,6,8978,0,5985,0,0,,0,47662
+E0243,Professional/Technical,Male,Hispanic or Latino,33,N,2023-02-24,3.85,Full-time,40,Seattle,N,145060,138930,0,N,N,N,N,Y,145060,N,Y,N,0,0,0,0,0,0,,0,13695
+E0244,Professional/Technical,Female,Asian,48,N,2018-06-03,8.58,Full-time,40,Remote,N,97140,91740,0,N,N,N,N,N,97140,N,Y,N,0,0,0,0,0,0,,0,19435
+E0245,Professional/Technical,Male,Two or More Races,55,N,2025-06-20,1.53,Full-time,42,Seattle,N,134850,128460,0,N,N,N,N,N,134850,N,Y,N,0,0,0,0,0,0,,0,0
+E0246,Professional/Technical,Male,White,47,N,2025-10-13,1.22,Full-time,40,Austin HQ,N,159360,155820,0,N,N,N,N,Y,159360,N,Y,N,0,0,0,0,0,0,,0,0
+E0247,Administrative,Female,White,41,N,2011-11-11,15.14,Full-time,37.5,Remote,N,69350,66320,0,N,N,N,N,N,69350,N,Y,Y,2,1387,0,1387,0,0,,0,158614
+E0248,Professional/Technical,Female,White,52,N,2025-12-23,1.02,Full-time,40,Seattle,N,97120,92110,0,N,N,N,N,N,97120,N,Y,N,0,0,0,0,0,0,,0,1630
+E0249,Hourly Operations,Female,White,60,N,2023-10-22,3.19,Full-time,40,Remote,N,42630,40710,0,N,N,N,N,N,42630,N,Y,N,0,0,0,0,0,0,,0,2048
+E0250,Professional/Technical,Male,Hispanic or Latino,51,N,2022-12-28,4.01,Full-time,40,Austin HQ,N,116730,110590,0,N,N,N,N,N,116730,N,Y,N,0,0,0,0,0,0,,0,4756
+E0251,Hourly Operations,Male,Black or African American,33,N,2024-01-14,2.96,Full-time,40,Austin HQ,N,39830,38510,0,N,N,N,N,N,39830,N,Y,N,0,0,0,0,0,0,,0,0
+E0252,Administrative,Female,White,38,N,2026-12-13,0.05,Full-time,40,Remote,N,75760,71640,0,N,N,N,N,N,75760,N,Y,N,0,0,0,0,0,0,,0,0
+E0253,Supervisor,Female,Black or African American,52,N,2022-01-12,4.97,Full-time,40,Seattle,N,79240,77060,0,N,N,N,N,N,79240,N,Y,N,0,0,0,0,0,0,,0,0
+E0254,Professional/Technical,Male,White,42,Y,2010-09-22,16.27,Full-time,40,Austin HQ,N,129310,122350,0,N,N,N,N,N,129310,N,Y,N,0,0,0,0,0,0,,0,32563
+E0255,Professional/Technical,Female,White,46,N,2026-10-14,0.21,Full-time,40,Seattle,N,121960,118460,0,N,N,N,N,N,121960,N,Y,N,0,0,0,0,0,0,,0,0
+E0256,Professional/Technical,Male,White,35,N,2026-06-05,0.57,Full-time,37.5,Austin HQ,N,126040,119190,0,N,N,N,N,N,126040,N,Y,N,0,0,0,0,0,0,,0,0
+E0257,Professional/Technical,Female,White,39,N,2020-08-03,6.41,Full-time,40,Austin HQ,N,149530,141440,0,N,N,N,N,Y,149530,N,Y,N,0,0,0,0,0,0,,0,0
+E0258,Professional/Technical,Female,White,37,N,2022-12-27,4.01,Full-time,40,Seattle,N,117890,113740,0,N,N,N,N,N,117890,N,Y,Y,3,3537,0,3537,0,0,,0,34244
+E0259,Hourly Operations,Male,White,41,N,2025-06-28,1.51,Full-time,40,Seattle,N,61030,58340,0,N,N,N,N,N,61030,N,Y,N,0,0,0,0,0,0,,0,1590
+E0260,Professional/Technical,Male,White,22,N,2023-04-08,3.73,Full-time,40,Seattle,N,111660,105990,0,N,N,N,N,N,111660,N,Y,N,0,0,0,0,0,0,,0,11182
+E0261,Hourly Operations,Female,Other (AIAN/NHPI),62,N,2018-03-15,8.8,Full-time,40,Seattle,N,34940,33350,0,N,N,N,N,N,34940,N,Y,N,0,0,0,0,0,0,,0,0
+E0262,Hourly Operations,Female,White,51,N,2025-04-04,1.74,Full-time,40,Austin HQ,N,41480,39850,0,N,N,N,N,N,41480,N,Y,N,0,0,0,0,0,0,,0,0
+E0263,Supervisor,Female,White,33,N,2016-07-22,10.44,Full-time,40,Austin HQ,N,90380,88130,0,N,N,N,N,N,90380,N,Y,Y,3,2711,0,2711,0,0,,0,81929
+E0264,Hourly Operations,Female,White,21,N,2024-01-01,3,Part-time,23,Seattle,N,22020,20940,0,N,N,N,N,N,22020,N,Y,N,0,0,0,0,0,0,,0,0
+E0265,Hourly Operations,Female,Hispanic or Latino,66,N,2024-07-21,2.44,Full-time,40,Austin HQ,N,49460,47570,0,N,N,N,N,N,49460,N,Y,Y,3,1484,0,1484,0,0,,0,8542
+E0266,Professional/Technical,Female,White,33,N,2021-07-21,5.45,Full-time,40,Austin HQ,N,118710,115420,0,N,N,N,N,N,118710,N,Y,Y,2,2374,0,2374,0,0,,0,57956
+E0267,Supervisor,Male,White,51,N,2024-04-17,2.7,Full-time,40,Seattle,N,109020,103210,0,N,N,N,N,N,109020,N,Y,Y,2,2180,0,2180,0,0,,0,38207
+E0268,Professional/Technical,Female,White,37,N,2026-03-24,0.77,Full-time,40,Austin HQ,N,178930,173130,0,N,N,Y,N,Y,178930,N,Y,Y,13.69,24500,0,7157,0,0,,0,15010
+E0269,Professional/Technical,Female,White,56,N,2026-01-13,0.96,Full-time,40,Seattle,N,139790,135360,0,N,N,N,N,Y,139790,N,Y,Y,3,4194,0,4194,0,0,,0,7871
+E0270,Professional/Technical,Female,White,41,N,2019-11-30,7.09,Full-time,40,Seattle,N,135480,129720,0,N,N,N,N,N,135480,N,Y,Y,3,4064,0,4064,0,0,,0,53194
+E0271,Hourly Operations,Male,Black or African American,40,N,2019-02-22,7.85,Full-time,40,Seattle,N,40500,38810,0,N,N,N,N,N,40500,N,Y,N,0,0,0,0,0,0,,0,0
+E0272,Professional/Technical,Female,White,34,N,2025-06-11,1.56,Full-time,40,Seattle,N,142960,137830,0,N,N,N,N,Y,142960,N,Y,Y,1,1430,0,1430,0,0,,0,22203
+E0273,Hourly Operations,Female,Black or African American,35,Y,2023-07-19,3.45,Part-time,24,Austin HQ,N,22720,21960,0,N,N,N,N,N,22720,N,Y,N,0,0,0,0,0,0,,0,1237
+E0274,Administrative,Male,White,48,N,2026-03-13,0.8,Full-time,42,Remote,N,77750,75630,0,N,N,N,N,N,77750,N,Y,Y,2,1555,0,1555,0,0,,0,6823
+E0275,Professional/Technical,Male,White,42,N,2012-06-01,14.58,Full-time,42,Remote,N,146760,142430,0,N,N,N,N,Y,146760,N,Y,N,0,0,0,0,0,0,,0,27500
+E0276,Executive,Female,White,46,N,2016-10-03,10.24,Full-time,42,Austin HQ,N,452790,440540,0,Y,N,Y,Y,Y,360000,N,Y,N,0,0,0,0,0,0,,0,60708
+E0277,Professional/Technical,Male,Asian,41,N,2017-09-24,9.27,Full-time,40,Remote,N,140150,133860,0,N,N,N,N,Y,140150,N,Y,N,0,0,0,0,0,0,,0,19588
+E0278,Senior Management,Male,White,58,N,2025-12-09,1.06,Full-time,40,Seattle,N,238180,230810,0,N,N,Y,N,Y,238180,N,Y,Y,10.29,24500,8000,9527,17000,0,,0,21957
+E0279,Professional/Technical,Male,White,28,N,2024-05-28,2.59,Full-time,37.5,Seattle,N,125610,120890,0,N,N,N,N,N,125610,N,Y,Y,2,2512,0,2512,0,0,,0,37468
+E0280,Professional/Technical,Male,White,38,N,2025-05-25,1.6,Full-time,40,Seattle,N,174220,165120,0,N,N,Y,N,Y,174220,N,Y,Y,14.06,24500,0,6969,12000,0,,0,21126
+E0281,Professional/Technical,Male,Hispanic or Latino,51,N,2022-09-09,4.31,Full-time,40,Remote,N,138500,132390,0,N,N,N,N,Y,138500,N,Y,N,0,0,0,0,0,0,,0,8469
+E0282,Professional/Technical,Male,White,48,N,2026-12-13,0.05,Full-time,40,Remote,N,157730,150860,0,N,N,N,N,Y,157730,N,Y,Y,1,1577,0,1577,0,0,,0,1617
+E0283,Administrative,Female,Asian,38,N,2026-11-15,0.13,Full-time,40,Remote,N,48210,47090,0,N,N,N,N,N,48210,N,Y,Y,1,482,0,482,0,0,,0,1380
+E0284,Professional/Technical,Female,White,36,N,2021-02-07,5.89,Full-time,37.5,Seattle,N,150180,146530,0,N,N,N,N,Y,150180,N,Y,Y,1,1502,0,1502,0,0,,0,42516
+E0285,Professional/Technical,Female,Black or African American,26,N,2023-02-09,3.89,Full-time,40,Seattle,N,165430,156920,0,N,N,N,N,Y,165430,N,Y,Y,3,4963,0,4963,0,0,,0,83610
+E0286,Professional/Technical,Male,White,42,N,2024-06-25,2.52,Full-time,40,Remote,N,136280,131500,0,N,N,N,N,N,136280,N,Y,N,0,0,0,0,0,0,,0,0
+E0287,Supervisor,Female,White,34,N,2010-12-31,16,Full-time,40,Seattle,N,77680,75930,0,N,N,N,N,N,77680,N,Y,N,0,0,0,0,0,0,,0,0
+E0288,Senior Management,Male,White,50,Y,2018-06-06,8.57,Full-time,40,Seattle,N,220690,208220,0,N,N,Y,N,Y,220690,N,Y,Y,11.1,24500,8000,8828,10000,0,,0,129394
+E0289,Professional/Technical,Male,Black or African American,30,Y,2020-03-18,6.79,Full-time,40,Remote,N,113040,110520,0,N,N,N,N,N,113040,N,Y,N,0,0,0,0,0,0,,0,7657
+E0290,Hourly Operations,Male,Black or African American,25,N,2026-05-26,0.6,Full-time,42,Remote,N,42620,40370,0,N,N,N,N,N,42620,N,Y,N,0,0,0,0,0,0,,0,0
+E0291,Professional/Technical,Male,White,45,N,2005-04-20,21.7,Full-time,40,Seattle,N,104180,99290,0,N,N,N,N,N,104180,N,Y,Y,1,1042,0,1042,0,0,,0,485170
+E0292,Professional/Technical,Female,White,37,N,2026-11-09,0.14,Full-time,42,Austin HQ,N,99280,95130,0,N,N,N,N,N,99280,N,Y,Y,3,2978,0,2978,0,0,,0,1163
+E0293,Professional/Technical,Male,White,40,N,2021-05-28,5.59,Full-time,40,Austin HQ,N,140870,133360,0,N,N,N,N,Y,140870,N,Y,N,0,0,0,0,0,0,,0,0
+E0294,Professional/Technical,Male,White,28,N,2025-12-28,1.01,Full-time,40,Austin HQ,N,106710,103930,0,N,N,N,N,N,106710,N,Y,N,0,0,0,0,0,0,,0,0
+E0295,Hourly Operations,Female,Black or African American,34,N,2026-11-05,0.15,Full-time,37.5,Seattle,N,36440,35070,0,N,N,N,N,N,36440,N,Y,N,0,0,0,0,0,0,,0,252
+E0296,Senior Management,Male,Black or African American,38,N,2026-02-10,0.89,Full-time,40,Seattle,N,195270,188150,0,N,N,Y,N,Y,195270,N,Y,Y,12.55,24500,0,7811,0,0,,0,14172
+E0297,Supervisor,Male,Hispanic or Latino,35,N,2026-05-23,0.61,Full-time,40,Seattle,N,94710,91070,0,N,N,N,N,N,94710,N,Y,N,0,0,0,0,0,0,,0,0
+E0298,Hourly Operations,Female,White,35,N,2025-11-22,1.11,Full-time,40,Austin HQ,N,45080,43770,0,N,N,N,N,N,45080,N,Y,N,0,0,0,0,0,0,,0,0
+E0299,Administrative,Female,White,51,N,2026-06-23,0.52,Full-time,40,Seattle,N,75730,73420,0,N,N,N,N,N,75730,N,Y,Y,1,757,0,757,0,0,,0,3276
+E0300,Administrative,Male,Black or African American,55,N,2026-11-02,0.16,Full-time,37.5,Austin HQ,N,48710,47420,0,N,N,N,N,N,48710,N,Y,N,0,0,0,0,0,0,,0,0
+E0301,Administrative,Female,Hispanic or Latino,31,N,2024-05-15,2.63,Full-time,37.5,Austin HQ,N,70650,67480,0,N,N,N,N,N,70650,N,Y,Y,3,2120,0,2120,0,0,,0,19161
+E0302,Hourly Operations,Male,Black or African American,25,N,2023-07-19,3.45,Full-time,40,Seattle,N,45660,44450,0,N,N,N,N,N,45660,N,Y,Y,3,1370,0,1370,0,0,,0,27040
+E0303,Administrative,Female,White,35,N,2020-02-23,6.85,Full-time,42,Austin HQ,N,67000,64960,0,N,N,N,N,N,67000,N,Y,Y,3,2010,0,2010,0,0,,0,22893
+E0304,Administrative,Female,Hispanic or Latino,32,N,2022-03-16,4.79,Full-time,42,Remote,N,65870,62960,0,N,N,N,N,N,65870,N,Y,N,0,0,0,0,0,0,,0,5596
+E0305,Professional/Technical,Female,White,39,N,2024-05-31,2.58,Full-time,40,Seattle,N,141980,135520,0,N,N,N,N,Y,141980,N,Y,N,0,0,0,0,0,0,,0,4383
+E0306,Senior Management,Male,White,47,N,2015-09-07,11.32,Full-time,42,Remote,N,222670,210590,0,N,N,Y,N,Y,222670,N,Y,Y,11,24500,0,8907,12000,0,,0,466073
+E0307,Administrative,Female,White,45,N,2025-01-04,1.99,Full-time,40,Austin HQ,N,80720,78280,0,N,N,N,N,N,80720,N,Y,Y,3,2422,0,2422,0,0,,0,6191
+E0308,Professional/Technical,Female,White,42,N,2026-12-13,0.05,Full-time,40,Austin HQ,N,108860,105020,0,N,N,N,N,N,108860,N,Y,N,0,0,0,0,0,0,,0,112
+E0309,Senior Management,Male,White,52,N,2006-02-25,20.85,Full-time,40,Remote,N,258220,252740,0,N,N,Y,N,Y,258220,N,Y,Y,9.49,24500,8000,10329,6000,0,,0,705355
+E0310,Administrative,Female,Hispanic or Latino,44,N,2019-05-29,7.59,Full-time,37.5,Remote,N,63080,60230,0,N,N,N,N,N,63080,N,Y,N,0,0,0,0,0,0,,0,7352
+E0311,Hourly Operations,Male,Black or African American,56,N,2024-11-15,2.12,Full-time,40,Seattle,N,37470,35600,0,N,N,N,N,N,37470,N,Y,N,0,0,0,0,0,0,,0,716
+E0312,Professional/Technical,Male,White,39,Y,2012-04-10,14.72,Full-time,40,Seattle,N,95300,93150,0,N,N,N,N,N,95300,N,Y,Y,2,1906,0,1906,0,0,,0,175019
+E0313,Professional/Technical,Male,White,28,Y,2019-04-05,7.74,Full-time,42,Seattle,N,142100,137990,0,N,N,N,N,Y,142100,N,Y,N,0,0,0,0,0,0,,0,38109
+E0314,Senior Management,Female,Two or More Races,39,N,2022-05-31,4.59,Full-time,42,Remote,N,226140,217990,0,N,N,Y,N,Y,226140,N,Y,Y,10.83,24500,0,9046,14000,0,,0,202825
+E0315,Hourly Operations,Female,White,39,N,2022-11-29,4.09,Full-time,40,Austin HQ,N,58150,54980,0,N,N,N,N,N,58150,N,Y,N,0,0,0,0,0,0,,0,6899
+E0316,Administrative,Male,Black or African American,54,N,1995-06-10,31.56,Full-time,42,Remote,N,65650,64060,0,N,N,N,N,N,65650,N,Y,N,0,0,0,0,0,0,,0,0
+E0317,Administrative,Female,White,46,N,2026-08-31,0.33,Full-time,40,Seattle,N,46970,44590,0,N,N,N,N,N,46970,N,Y,N,0,0,0,0,0,0,,0,0
+E0318,Professional/Technical,Male,Black or African American,53,N,2015-06-08,11.56,Full-time,37.5,Seattle,N,163320,156030,0,N,N,N,N,Y,163320,N,Y,N,0,0,0,0,0,0,,0,0
+E0319,Senior Management,Female,White,46,N,2011-12-29,15.01,Full-time,40,Seattle,N,159490,155030,0,N,N,N,N,Y,159490,N,Y,Y,6,9569,0,6380,0,0,,0,274193
+E0320,Professional/Technical,Female,White,38,N,2025-09-01,1.33,Full-time,42,Seattle,N,106460,101510,0,N,N,N,N,N,106460,N,Y,N,0,0,0,0,0,0,,0,0
+E0321,Executive,Male,White,53,N,2023-03-01,3.84,Full-time,42,Seattle,N,459420,438610,0,Y,N,Y,Y,Y,360000,N,Y,Y,6.81,24500,8000,14400,11000,0,,0,467154
+E0322,Supervisor,Male,Hispanic or Latino,56,Y,2025-10-04,1.24,Full-time,37.5,Austin HQ,N,64840,63090,0,N,N,N,N,N,64840,N,Y,Y,2,1297,0,1297,0,0,,0,4801
+E0323,Executive,Male,White,50,N,2016-12-12,10.05,Full-time,37.5,Remote,N,465320,445460,0,Y,N,Y,Y,Y,360000,N,Y,Y,6.81,24500,8000,14400,0,0,,0,443484
+E0324,Professional/Technical,Female,White,41,N,2020-10-05,6.24,Full-time,40,Seattle,N,131720,129090,0,N,N,N,N,N,131720,N,Y,N,0,0,0,0,0,0,,0,24119
+E0325,Professional/Technical,Female,Black or African American,18,N,2026-12-13,0.05,Full-time,40,Austin HQ,N,121450,114760,0,N,N,N,N,N,121450,N,Y,Y,1,1214,0,1214,0,0,,0,453
+E0326,Administrative,Female,White,48,Y,2019-02-25,7.85,Full-time,37.5,Austin HQ,N,62780,61120,0,N,N,N,N,N,62780,N,Y,Y,4,2511,0,2511,0,0,,0,75483
+E0327,Executive,Male,White,51,N,2022-02-08,4.89,Full-time,42,Seattle,N,342470,333180,0,Y,N,Y,Y,Y,342470,N,Y,Y,7.15,24500,8000,13699,14000,0,,0,144917
+E0328,Hourly Operations,Male,Hispanic or Latino,18,N,2026-12-13,0.05,Full-time,37.5,Austin HQ,N,67340,65880,0,N,N,N,N,N,67340,N,Y,N,0,0,0,0,0,0,,0,24
+E0329,Professional/Technical,Male,White,53,N,2025-08-22,1.36,Full-time,40,Remote,N,101140,97090,0,N,N,N,N,N,101140,N,Y,N,0,0,0,0,0,0,,0,2192
+E0330,Administrative,Male,White,54,N,2024-08-25,2.35,Full-time,40,Austin HQ,N,63940,61570,0,N,N,N,N,N,63940,N,Y,N,0,0,0,0,0,0,,0,0
+E0331,Hourly Operations,Male,White,35,N,2023-09-15,3.29,Full-time,40,Austin HQ,N,29530,28150,0,N,N,N,N,N,29530,N,Y,N,0,0,0,0,0,0,,0,3821
+E0332,Professional/Technical,Male,Asian,44,N,2026-01-02,0.99,Full-time,40,Remote,N,117660,114160,0,N,N,N,N,N,117660,N,Y,Y,3,3530,0,3530,0,0,,0,8902
+E0333,Administrative,Female,Black or African American,45,N,2026-01-27,0.93,Full-time,42,Remote,N,71700,68980,0,N,N,N,N,N,71700,N,Y,Y,2,1434,0,1434,0,0,,0,7506
+E0334,Supervisor,Male,White,37,N,2016-04-14,10.71,Full-time,37.5,Austin HQ,N,91400,88650,0,N,N,N,N,N,91400,N,Y,N,0,0,0,0,0,0,,0,16213
+E0335,Administrative,Male,Hispanic or Latino,18,N,2026-12-13,0.05,Full-time,40,Seattle,N,59930,57950,0,N,N,N,N,N,59930,N,Y,N,0,0,0,0,0,0,,0,108
+E0336,Professional/Technical,Male,Hispanic or Latino,56,N,2024-10-09,2.23,Full-time,40,Austin HQ,N,143130,136260,0,N,N,N,N,Y,143130,N,Y,N,0,0,0,0,0,0,,0,0
+E0337,Hourly Operations,Male,White,33,N,2022-06-07,4.57,Full-time,37.5,Austin HQ,N,42590,41050,0,N,N,N,N,N,42590,N,Y,Y,2,852,0,852,0,0,,0,23331
+E0338,Professional/Technical,Male,White,39,N,2026-02-06,0.9,Full-time,42,Austin HQ,N,114900,108980,0,N,N,N,N,N,114900,N,Y,Y,1,1149,0,1149,0,0,,0,11838
+E0339,Hourly Operations,Male,White,51,N,2024-02-24,2.85,Full-time,40,Seattle,N,43190,42250,0,N,N,N,N,N,43190,N,Y,N,0,0,0,0,0,0,,0,1895
+E0340,Hourly Operations,Male,Hispanic or Latino,33,N,2024-01-10,2.97,Full-time,42,Austin HQ,N,61760,59170,0,N,N,N,N,N,61760,N,Y,Y,2,1235,0,1235,0,0,,0,20218
+E0341,Professional/Technical,Male,Other (AIAN/NHPI),30,N,2014-12-31,12,Full-time,40,Seattle,N,180390,174580,0,N,N,Y,N,Y,180390,N,Y,Y,13.58,24500,0,7216,0,0,,0,102024
+E0342,Professional/Technical,Female,White,36,N,2023-07-14,3.47,Full-time,42,Seattle,N,98020,93940,0,N,N,N,N,N,98020,N,Y,Y,2,1960,0,1960,0,0,,0,34206
+E0343,Hourly Operations,Female,Asian,18,N,2026-12-13,0.05,Part-time,22,Seattle,N,17860,17270,0,N,N,N,N,N,17860,N,Y,Y,1,179,0,179,0,0,,0,132
+E0344,Administrative,Male,Asian,34,N,2017-07-29,9.42,Full-time,40,Seattle,N,40570,38600,0,N,N,N,N,N,40570,N,Y,Y,6,2434,0,1623,0,0,,0,156401
+E0345,Professional/Technical,Male,Hispanic or Latino,39,N,2014-12-01,12.08,Full-time,40,Remote,N,149060,144820,0,N,N,N,N,Y,149060,N,Y,Y,2,2981,0,2981,0,0,,0,367303
+E0346,Administrative,Female,Hispanic or Latino,45,Y,2023-06-06,3.57,Full-time,40,Seattle,N,61750,59140,0,N,N,N,N,N,61750,N,Y,Y,5,3088,0,2470,0,0,,0,9083
+E0347,Professional/Technical,Male,White,47,N,2023-07-16,3.46,Full-time,37.5,Seattle,N,133910,128720,0,N,N,N,N,N,133910,N,Y,Y,3,4017,0,4017,0,0,,0,60913
+E0348,Hourly Operations,Female,Asian,21,N,2024-01-01,3,Full-time,42,Remote,N,35990,35260,0,N,N,N,N,N,35990,N,Y,N,0,0,0,0,0,0,,0,0
+E0349,Professional/Technical,Female,White,43,N,2018-03-06,8.82,Full-time,40,Remote,N,118640,111990,0,N,N,N,N,N,118640,N,Y,N,0,0,0,0,0,0,,0,0
+E0350,Administrative,Female,White,54,N,2020-12-08,6.06,Full-time,40,Remote,N,48500,46350,0,N,N,N,N,N,48500,N,Y,N,0,0,0,0,0,0,,0,3995
+E0351,Hourly Operations,Male,Black or African American,27,N,2022-09-24,4.27,Full-time,40,Remote,N,46570,44820,0,N,N,N,N,N,46570,N,Y,Y,2,931,0,931,0,0,,0,31224
+E0352,Hourly Operations,Male,Black or African American,34,N,2023-11-17,3.12,Part-time,17,Seattle,N,20140,19250,0,N,N,N,N,N,20140,N,Y,Y,2,403,0,403,0,0,,0,11278
+E0353,Professional/Technical,Male,White,38,N,2017-05-07,9.65,Full-time,40,Austin HQ,N,130680,127530,0,N,N,N,N,N,130680,N,Y,N,0,0,0,0,0,0,,0,17728
+E0354,Supervisor,Female,White,50,N,2023-02-02,3.91,Full-time,40,Remote,N,68130,66780,0,N,N,N,N,N,68130,N,Y,N,0,0,0,0,0,0,,0,0
+E0355,Supervisor,Male,White,40,N,2019-05-28,7.59,Full-time,37.5,Austin HQ,N,98810,95310,0,N,N,N,N,N,98810,N,Y,N,0,0,0,0,0,0,,0,0
+E0356,Senior Management,Female,White,34,N,2010-12-31,16,Full-time,40,Remote,N,296800,288850,0,N,N,Y,N,Y,296800,N,Y,Y,8.25,24500,0,11872,6000,0,,0,548013
+E0357,Professional/Technical,Male,White,34,N,2010-12-31,16,Full-time,37.5,Remote,N,123920,120460,0,N,N,N,N,N,123920,N,Y,N,0,0,0,0,0,0,,0,0
+E0358,Executive,Male,White,60,N,2020-11-06,6.15,Full-time,40,Remote,N,454640,435200,0,Y,N,Y,Y,Y,360000,N,Y,Y,6.81,24500,11250,14400,0,0,,0,406005
+E0359,Supervisor,Male,Hispanic or Latino,26,N,2026-05-30,0.59,Full-time,37.5,Seattle,N,87240,85460,0,N,N,N,N,N,87240,N,Y,N,0,0,0,0,0,0,,0,620
+E0360,Hourly Operations,Male,Hispanic or Latino,56,N,2023-05-28,3.59,Full-time,42,Remote,N,41370,40230,0,N,N,N,N,N,41370,N,Y,N,0,0,0,0,0,0,,0,1662
+E0361,Professional/Technical,Male,Asian,34,N,2023-09-23,3.27,Full-time,40,Austin HQ,N,144190,137860,0,N,N,N,N,Y,144190,N,Y,Y,2,2884,0,2884,0,0,,0,33032
+E0362,Professional/Technical,Female,Two or More Races,43,N,2024-08-25,2.35,Full-time,40,Austin HQ,N,115590,110790,0,N,N,N,N,N,115590,N,Y,Y,2,2312,0,2312,0,0,,0,77466
+E0363,Professional/Technical,Female,Asian,29,N,2023-07-21,3.45,Full-time,42,Remote,N,104720,98870,0,N,N,N,N,N,104720,N,Y,Y,4,4189,0,4189,0,0,,0,14910
+E0364,Administrative,Female,White,38,N,2020-07-23,6.44,Full-time,42,Austin HQ,N,71480,69020,0,N,N,N,N,N,71480,N,Y,Y,3,2144,0,2144,0,0,,0,34497
+E0365,Administrative,Female,White,23,N,2022-06-11,4.56,Full-time,40,Seattle,N,80370,77800,0,N,N,N,N,N,80370,N,Y,N,0,0,0,0,0,0,,0,0
+E0366,Professional/Technical,Male,Asian,37,N,2023-05-22,3.61,Full-time,37.5,Seattle,N,121330,116680,0,N,N,N,N,N,121330,N,Y,N,0,0,0,0,0,0,,0,0
+E0367,Hourly Operations,Male,Asian,49,N,2024-01-29,2.92,Full-time,40,Seattle,N,59600,57990,0,N,N,N,N,N,59600,N,Y,N,0,0,0,0,0,0,,0,0
+E0368,Hourly Operations,Male,Hispanic or Latino,34,N,2026-11-29,0.09,Full-time,40,Austin HQ,N,48590,46490,0,N,N,N,N,N,48590,N,Y,Y,1,486,0,486,0,0,,0,499
+E0369,Hourly Operations,Female,White,50,N,2020-01-08,6.98,Full-time,40,Seattle,N,50460,47800,0,N,N,N,N,N,50460,N,Y,N,0,0,0,0,0,0,,0,0
+E0370,Professional/Technical,Male,White,37,N,2022-08-01,4.42,Full-time,40,Remote,N,146190,143320,0,N,N,N,N,Y,146190,N,Y,Y,3,4386,0,4386,0,0,,0,72852
+E0371,Professional/Technical,Female,White,36,N,2024-06-18,2.54,Full-time,37.5,Remote,N,122120,117140,0,N,N,N,N,N,122120,N,Y,N,0,0,0,0,0,0,,0,0
+E0372,Hourly Operations,Female,White,49,N,2023-04-26,3.68,Full-time,40,Seattle,N,48880,47820,0,N,N,N,N,N,48880,N,Y,N,0,0,0,0,0,0,,0,0
+E0373,Supervisor,Female,Hispanic or Latino,40,N,2022-02-08,4.89,Full-time,40,Austin HQ,N,104500,102390,0,N,N,N,N,N,104500,N,Y,Y,3,3135,0,3135,0,0,,0,32235
+E0374,Hourly Operations,Male,White,41,N,2016-01-26,10.93,Full-time,37.5,Remote,N,45630,43980,0,N,N,N,N,N,45630,N,Y,Y,4,1825,0,1825,0,0,,0,162761
+E0375,Professional/Technical,Male,White,42,N,2024-06-18,2.54,Full-time,40,Remote,N,122300,117630,0,N,N,N,N,N,122300,N,Y,Y,3,3669,0,3669,0,0,,0,30765
+E0376,Professional/Technical,Male,White,45,N,2018-06-20,8.53,Full-time,42,Remote,N,116140,110850,0,N,N,N,N,N,116140,N,Y,N,0,0,0,0,0,0,,0,0
+E0377,Supervisor,Male,Hispanic or Latino,36,N,2010-12-02,16.08,Full-time,40,Remote,N,90810,88040,0,N,N,N,N,N,90810,N,Y,N,0,0,0,0,0,0,,0,26359
+E0378,Supervisor,Female,Black or African American,40,N,2023-10-17,3.21,Full-time,40,Austin HQ,N,128260,125490,0,N,N,N,N,N,128260,N,Y,N,0,0,0,0,0,0,,0,0
+E0379,Professional/Technical,Female,White,34,N,2023-04-09,3.73,Full-time,37.5,Seattle,N,116440,110780,0,N,N,N,N,N,116440,N,Y,N,0,0,0,0,0,0,,0,9489
+E0380,Administrative,Female,Hispanic or Latino,45,Y,2025-08-21,1.36,Full-time,40,Seattle,N,79760,76830,0,N,N,N,N,N,79760,N,Y,Y,3,2393,0,2393,0,0,,0,13189
+E0381,Hourly Operations,Male,Hispanic or Latino,25,N,2025-09-15,1.29,Full-time,42,Remote,N,43870,41520,0,N,N,N,N,N,43870,N,Y,N,0,0,0,0,0,0,,0,0
+E0382,Hourly Operations,Female,Black or African American,18,N,2026-12-13,0.05,Full-time,40,Seattle,N,31770,30730,0,N,N,N,N,N,31770,N,Y,N,0,0,0,0,0,0,,0,33
+E0383,Hourly Operations,Male,Hispanic or Latino,33,N,2024-04-01,2.75,Full-time,37.5,Austin HQ,N,56900,54400,0,N,N,N,N,N,56900,N,Y,N,0,0,0,0,0,0,,0,3348
+E0384,Supervisor,Male,White,34,N,2023-11-19,3.12,Full-time,37.5,Seattle,N,101780,96120,0,N,N,N,N,N,101780,N,Y,N,0,0,0,0,0,0,,0,0
+E0385,Professional/Technical,Male,Two or More Races,20,N,2024-12-31,2,Full-time,40,Austin HQ,N,151060,142910,0,N,N,N,N,Y,151060,N,Y,Y,2,3021,0,3021,0,0,,0,29626
+E0386,Professional/Technical,Male,White,26,N,2024-12-02,2.08,Full-time,42,Austin HQ,N,122060,116090,0,N,N,N,N,N,122060,N,Y,N,0,0,0,0,0,0,,0,12189
+E0387,Professional/Technical,Female,Black or African American,43,N,2024-04-25,2.68,Full-time,40,Remote,N,146020,141300,0,N,N,N,N,Y,146020,N,Y,Y,2,2920,0,2920,0,0,,0,56257
+E0388,Administrative,Female,Hispanic or Latino,49,N,2020-12-15,6.04,Full-time,40,Austin HQ,N,46510,44140,0,N,N,N,N,N,46510,N,Y,Y,3,1395,0,1395,0,0,,0,18425
+E0389,Supervisor,Male,Hispanic or Latino,28,N,2024-03-14,2.8,Full-time,40,Remote,N,109180,103460,0,N,N,N,N,N,109180,N,Y,N,0,0,0,0,0,0,,0,0
+E0390,Professional/Technical,Female,White,19,N,2026-05-08,0.65,Full-time,42,Remote,N,137280,131440,0,N,N,N,N,Y,137280,N,Y,N,0,0,0,0,0,0,,0,0
+E0391,Administrative,Female,White,62,Y,2023-11-11,3.14,Full-time,40,Remote,N,74030,71670,0,N,N,N,N,N,74030,N,Y,N,0,0,0,0,0,0,,0,0
+E0392,Hourly Operations,Female,Hispanic or Latino,37,N,2026-02-25,0.85,Part-time,16,Remote,N,16940,16370,0,N,N,N,N,N,16940,N,Y,N,0,0,0,0,0,0,,0,0
+E0393,Professional/Technical,Female,White,41,N,2023-03-25,3.77,Full-time,40,Remote,N,169760,165250,0,N,N,Y,N,Y,169760,N,Y,Y,14.43,24500,0,6790,0,0,,0,26261
+E0394,Professional/Technical,Male,White,36,N,2016-02-23,10.85,Full-time,40,Austin HQ,N,144350,139020,0,N,N,N,N,Y,144350,N,Y,N,0,0,0,0,0,0,,0,0
+E0395,Hourly Operations,Female,Asian,37,N,2018-10-18,8.2,Part-time,17,Austin HQ,N,21200,20660,0,N,N,N,N,N,21200,N,Y,N,0,0,0,0,0,0,,0,0
+E0396,Supervisor,Male,White,55,N,2019-08-13,7.38,Full-time,42,Remote,N,74730,72700,0,N,N,N,N,N,74730,N,Y,Y,4,2989,0,2989,0,0,,0,65927
+E0397,Administrative,Female,White,36,N,2022-10-18,4.2,Full-time,40,Austin HQ,N,56610,54300,0,N,N,N,N,N,56610,N,Y,Y,1,566,0,566,0,0,,0,32535
+E0398,Professional/Technical,Female,White,44,Y,2017-02-09,9.89,Full-time,42,Austin HQ,N,190550,181770,0,N,N,Y,N,Y,190550,N,Y,Y,12.86,24500,0,7622,0,0,,0,253121
+E0399,Professional/Technical,Male,White,43,Y,2024-10-13,2.21,Full-time,40,Austin HQ,N,128720,123330,0,N,N,N,N,N,128720,N,Y,Y,1,1287,0,1287,0,0,,0,20030
+E0400,Hourly Operations,Male,White,21,N,2025-05-06,1.65,Full-time,40,Seattle,N,40830,39080,0,N,N,N,N,N,40830,N,Y,N,0,0,0,0,0,0,,0,4397
+E0401,Hourly Operations,Female,Black or African American,44,N,2023-11-09,3.14,Full-time,37.5,Austin HQ,N,53420,52090,0,N,N,N,N,N,53420,N,Y,N,0,0,0,0,0,0,,0,0
+E0402,Administrative,Female,White,50,N,2026-02-02,0.91,Full-time,40,Seattle,N,52860,51060,0,N,N,N,N,N,52860,N,Y,N,0,0,0,0,0,0,,0,580
+E0403,Professional/Technical,Male,Asian,28,N,2016-12-31,10,Full-time,42,Austin HQ,N,145500,138760,0,N,N,N,N,Y,145500,N,Y,N,0,0,0,0,0,0,,0,15964
+E0404,Hourly Operations,Male,Two or More Races,35,N,2023-04-17,3.71,Full-time,40,Austin HQ,N,31230,30560,0,N,N,N,N,N,31230,N,Y,Y,6,1874,0,1249,0,0,,0,8908
+E0405,Professional/Technical,Male,Other (AIAN/NHPI),30,N,2024-09-25,2.26,Full-time,37.5,Remote,N,100630,97170,0,N,N,N,N,N,100630,N,Y,N,0,0,0,0,0,0,,0,0
+E0406,Executive,Male,White,62,N,2011-01-02,15.99,Full-time,37.5,Remote,N,337910,321280,0,Y,N,Y,Y,Y,337910,N,Y,Y,7.25,24500,11250,13516,19000,0,,0,512446
+E0407,Professional/Technical,Female,White,63,N,2022-07-04,4.49,Full-time,40,Austin HQ,N,104060,100970,0,N,N,N,N,N,104060,N,Y,N,0,0,0,0,0,0,,0,0
+E0408,Hourly Operations,Male,Black or African American,30,N,2015-03-17,11.79,Full-time,42,Seattle,N,36860,34960,0,N,N,N,N,N,36860,N,Y,N,0,0,0,0,0,0,,0,5644
+E0409,Professional/Technical,Male,Other (AIAN/NHPI),46,N,2024-01-09,2.98,Full-time,40,Austin HQ,N,141380,134610,0,N,N,N,N,Y,141380,N,Y,Y,1,1414,0,1414,0,0,,0,21575
+E0410,Administrative,Female,White,31,N,2021-06-25,5.52,Full-time,40,Remote,N,72680,70170,0,N,N,N,N,N,72680,N,Y,Y,2,1454,0,1454,0,0,,0,16067
+E0411,Administrative,Female,White,57,N,2025-10-30,1.17,Full-time,42,Austin HQ,N,64900,62310,0,N,N,N,N,N,64900,N,Y,Y,1,649,0,649,0,0,,0,9578
+E0412,Hourly Operations,Female,White,35,N,2022-07-20,4.45,Full-time,40,Remote,N,33120,31440,0,N,N,N,N,N,33120,N,Y,N,0,0,0,0,0,0,,0,0
+E0413,Hourly Operations,Female,Black or African American,24,N,2020-12-31,6,Part-time,19,Remote,N,23120,22370,0,N,N,N,N,N,23120,N,Y,N,0,0,0,0,0,0,,0,1945
+E0414,Administrative,Female,Black or African American,56,N,2011-03-11,15.81,Full-time,40,Austin HQ,N,60750,59240,0,N,N,N,N,N,60750,N,Y,Y,3,1822,0,1822,0,0,,0,168300
+E0415,Supervisor,Male,White,50,N,2015-03-15,11.8,Full-time,40,Remote,N,99420,97320,0,N,N,N,N,N,99420,N,Y,N,0,0,0,0,0,0,,0,24480
+E0416,Professional/Technical,Male,White,36,N,2025-04-02,1.75,Full-time,42,Seattle,N,112660,110060,0,N,N,N,N,N,112660,N,Y,N,0,0,0,0,0,0,,0,1181
+E0417,Hourly Operations,Male,White,39,N,2022-07-23,4.44,Seasonal,39,Austin HQ,N,39390,37770,0,N,N,N,N,N,39390,N,Y,Y,3,1182,0,1182,0,0,,0,24551
+E0418,Hourly Operations,Female,White,18,N,2026-12-13,0.05,Full-time,40,Austin HQ,N,38110,36440,0,N,N,N,N,N,38110,N,Y,Y,1,381,0,381,0,0,,0,563
+E0419,Administrative,Female,White,28,N,2024-10-16,2.21,Full-time,42,Seattle,N,57690,55610,0,N,N,N,N,N,57690,N,Y,N,0,0,0,0,0,0,,0,0
+E0420,Hourly Operations,Female,Hispanic or Latino,27,N,2025-10-17,1.2,Full-time,42,Austin HQ,N,40180,38760,0,N,N,N,N,N,40180,N,Y,N,0,0,0,0,0,0,,0,0
+E0421,Professional/Technical,Female,White,42,N,2022-02-08,4.89,Full-time,42,Seattle,N,131200,125090,0,N,N,N,N,N,131200,N,Y,Y,3,3936,0,3936,0,0,,0,86663
+E0422,Hourly Operations,Female,Hispanic or Latino,25,N,2025-02-13,1.88,Full-time,40,Austin HQ,N,46620,44270,0,N,N,N,N,N,46620,N,Y,N,0,0,0,0,0,0,,0,0
+E0423,Hourly Operations,Male,Other (AIAN/NHPI),28,N,2026-10-18,0.2,Full-time,40,Austin HQ,N,39310,38530,0,N,N,N,N,N,39310,N,Y,N,0,0,0,0,0,0,,0,109
+E0424,Professional/Technical,Male,Asian,32,N,2025-06-22,1.52,Full-time,37.5,Remote,N,137420,129790,0,N,N,N,N,Y,137420,N,Y,N,0,0,0,0,0,0,,0,0
+E0425,Hourly Operations,Female,Hispanic or Latino,40,N,2026-11-26,0.1,Full-time,40,Remote,N,39650,38500,0,N,N,N,N,N,39650,N,Y,Y,2,793,0,793,0,0,,0,403
+E0426,Hourly Operations,Male,Black or African American,32,N,2023-11-07,3.15,Full-time,40,Seattle,N,49080,46580,0,N,N,N,N,N,49080,N,Y,N,0,0,0,0,0,0,,0,0
+E0427,Professional/Technical,Female,Hispanic or Latino,49,N,2021-09-13,5.3,Full-time,40,Seattle,N,105430,102370,0,N,N,N,N,N,105430,N,Y,N,0,0,0,0,0,0,,0,12211
+E0428,Professional/Technical,Female,Asian,24,N,2020-12-31,6,Full-time,40,Seattle,N,169210,165570,0,N,N,Y,N,Y,169210,N,Y,Y,14.48,24500,0,6768,0,0,,0,249784
+E0429,Professional/Technical,Male,Asian,46,N,2026-08-01,0.42,Full-time,42,Austin HQ,N,134070,130680,0,N,N,N,N,N,134070,N,Y,Y,2,2681,0,2681,0,0,,0,2227
+E0430,Professional/Technical,Male,White,49,N,2017-09-09,9.31,Full-time,40,Seattle,N,118500,113450,0,N,N,N,N,N,118500,N,Y,Y,5,5925,0,4740,0,0,,0,101843
+E0431,Senior Management,Female,White,61,N,2022-04-08,4.73,Full-time,42,Seattle,N,259570,247140,0,N,N,Y,N,Y,259570,N,Y,N,0,0,0,0,0,0,,0,0
+E0432,Senior Management,Female,White,44,N,2020-05-10,6.64,Full-time,40,Seattle,N,254030,245070,0,N,N,Y,N,Y,254030,N,Y,Y,9.64,24500,0,10161,0,0,,0,238780
+E0433,Supervisor,Female,White,48,N,2023-09-09,3.31,Full-time,40,Austin HQ,N,96790,93400,0,N,N,N,N,N,96790,N,Y,Y,3,2904,0,2904,0,0,,0,10927
+E0434,Professional/Technical,Female,White,46,N,2019-04-15,7.71,Full-time,40,Austin HQ,N,135530,130800,0,N,N,N,N,N,135530,N,Y,Y,3,4066,0,4066,0,0,,0,92885
+E0435,Administrative,Female,White,33,N,2016-06-05,10.57,Full-time,40,Austin HQ,N,56040,53340,0,N,N,N,N,N,56040,N,Y,Y,5,2802,0,2242,0,0,,0,38805
+E0436,Senior Management,Male,White,39,N,2013-01-22,13.94,Full-time,40,Remote,N,227590,221270,0,N,N,Y,N,Y,227590,N,Y,Y,10,22759,0,9104,10000,0,,0,253128
+E0437,Administrative,Female,White,53,N,2024-02-25,2.85,Full-time,37.5,Remote,N,66930,64070,0,N,N,N,N,N,66930,N,Y,Y,3,2008,0,2008,0,0,,0,35132
+E0438,Administrative,Female,Hispanic or Latino,34,N,2013-08-31,13.33,Full-time,37.5,Seattle,N,56020,53680,0,N,N,N,N,N,56020,N,Y,N,0,0,0,0,0,0,,0,0
+E0439,Hourly Operations,Female,Black or African American,26,N,2021-12-07,5.07,Full-time,42,Austin HQ,N,45970,44880,0,N,N,N,N,N,45970,N,Y,N,0,0,0,0,0,0,,0,4654
+E0440,Professional/Technical,Male,White,63,N,2017-02-26,9.84,Full-time,40,Austin HQ,N,143740,140220,0,N,N,N,N,Y,143740,N,Y,N,0,0,0,0,0,0,,0,60669
+E0441,Professional/Technical,Female,White,43,N,2018-11-10,8.14,Full-time,37.5,Remote,N,124350,117340,0,N,N,N,N,N,124350,N,Y,Y,2,2487,0,2487,0,0,,0,121968
+E0442,Professional/Technical,Male,White,53,N,2022-02-14,4.88,Full-time,40,Seattle,N,102380,99790,0,N,N,N,N,N,102380,N,Y,N,0,0,0,0,0,0,,0,9978
+E0443,Professional/Technical,Female,Black or African American,52,N,2016-03-22,10.78,Full-time,40,Seattle,N,92230,87910,0,N,N,N,N,N,92230,N,Y,N,0,0,0,0,0,0,,0,0
+E0444,Professional/Technical,Female,White,56,N,2024-03-29,2.76,Full-time,42,Seattle,N,196640,192060,0,N,N,Y,N,Y,196640,N,Y,N,0,0,0,0,0,0,,0,0
+E0445,Professional/Technical,Male,Hispanic or Latino,23,N,2022-03-28,4.76,Full-time,42,Remote,N,137400,132380,0,N,N,N,N,Y,137400,N,Y,N,0,0,0,0,0,0,,0,0
+E0446,Professional/Technical,Male,Black or African American,42,N,2026-04-07,0.73,Full-time,40,Remote,N,147330,142400,0,N,N,N,N,Y,147330,N,Y,N,0,0,0,0,0,0,,0,1354
+E0447,Supervisor,Male,White,43,N,2020-12-03,6.08,Full-time,42,Seattle,N,101140,96070,0,N,N,N,N,N,101140,N,Y,N,0,0,0,0,0,0,,0,0
+E0448,Professional/Technical,Male,Black or African American,49,N,2025-05-12,1.64,Full-time,40,Austin HQ,N,138780,131570,0,N,N,N,N,Y,138780,N,Y,N,0,0,0,0,0,0,,0,2803
+E0449,Professional/Technical,Male,White,44,N,2010-05-04,16.66,Full-time,40,Austin HQ,N,148560,145490,0,N,N,N,N,Y,148560,N,Y,N,0,0,0,0,0,0,,0,0
+E0450,Professional/Technical,Male,White,29,N,2024-05-31,2.58,Full-time,42,Seattle,N,105010,100510,0,N,N,N,N,N,105010,N,Y,N,0,0,0,0,0,0,,0,0
+E0451,Hourly Operations,Male,Asian,32,N,2023-12-11,3.06,Full-time,40,Remote,N,50060,48680,0,N,N,N,N,N,50060,N,Y,Y,1,501,0,501,0,0,,0,11583
+E0452,Professional/Technical,Female,White,40,N,2021-08-31,5.33,Full-time,37.5,Remote,N,105140,101720,0,N,N,N,N,N,105140,N,Y,N,0,0,0,0,0,0,,0,8391
+E0453,Professional/Technical,Female,White,40,Y,2019-09-28,7.26,Full-time,42,Austin HQ,N,123680,120290,0,N,N,N,N,N,123680,N,Y,N,0,0,0,0,0,0,,0,11580
+E0454,Professional/Technical,Male,White,33,N,2026-02-26,0.84,Full-time,40,Remote,N,114490,110020,0,N,N,N,N,N,114490,N,Y,N,0,0,0,0,0,0,,0,1106
+E0455,Professional/Technical,Male,White,37,N,2024-12-08,2.06,Full-time,40,Seattle,N,126210,122500,0,N,N,N,N,N,126210,N,Y,Y,6,7573,0,5048,0,0,,0,29764
+E0456,Professional/Technical,Female,Asian,36,N,2024-11-04,2.15,Full-time,40,Austin HQ,N,107210,104900,0,N,N,N,N,N,107210,N,Y,N,0,0,0,0,0,0,,0,0
+E0457,Senior Management,Female,White,56,N,2018-04-04,8.74,Full-time,40,Seattle,N,222500,210280,0,N,N,Y,N,Y,222500,N,Y,Y,11.01,24500,8000,8900,0,0,,0,204203
+E0458,Professional/Technical,Male,Hispanic or Latino,34,N,2025-07-21,1.45,Full-time,40,Austin HQ,N,125760,120400,0,N,N,N,N,N,125760,N,Y,Y,1,1258,0,1258,0,0,,0,15594
+E0459,Supervisor,Female,Black or African American,47,N,2016-09-15,10.29,Full-time,40,Austin HQ,N,84590,82520,0,N,N,N,N,N,84590,N,Y,Y,2,1692,0,1692,0,0,,0,162036
+E0460,Hourly Operations,Female,White,29,N,2025-03-27,1.76,Full-time,42,Austin HQ,N,40300,39280,0,N,N,N,N,N,40300,N,Y,N,0,0,0,0,0,0,,0,775
+E0461,Professional/Technical,Female,Asian,34,N,2011-04-10,15.73,Full-time,37.5,Austin HQ,N,129150,125970,0,N,N,N,N,N,129150,N,Y,Y,2,2583,0,2583,0,0,,0,222247
+E0462,Professional/Technical,Male,White,43,N,2012-12-04,14.07,Full-time,40,Seattle,N,118010,112900,0,N,N,N,N,N,118010,N,Y,Y,3,3540,0,3540,0,0,,0,193317
+E0463,Professional/Technical,Female,Hispanic or Latino,38,N,2016-09-19,10.28,Full-time,37.5,Austin HQ,N,100970,96370,0,N,N,N,N,N,100970,N,Y,N,0,0,0,0,0,0,,0,20053
+E0464,Supervisor,Female,White,36,N,2012-06-25,14.52,Full-time,37.5,Austin HQ,N,88330,86000,0,N,N,N,N,N,88330,N,Y,Y,4,3533,0,3533,0,0,,0,116729
+E0465,Professional/Technical,Male,White,49,N,2005-04-17,21.71,Full-time,40,Seattle,N,143820,139730,0,N,N,N,N,Y,143820,N,Y,Y,1,1438,0,1438,0,0,,0,715742
+E0466,Professional/Technical,Female,White,23,N,2025-12-12,1.05,Full-time,40,Austin HQ,N,92400,88070,0,N,N,N,N,N,92400,N,Y,Y,5,4620,0,3696,0,0,,0,28145
+E0467,Professional/Technical,Female,Black or African American,58,N,2024-04-19,2.7,Full-time,40,Remote,N,93880,89290,0,N,N,N,N,N,93880,N,Y,Y,3,2816,0,2816,0,0,,0,22581
+E0468,Professional/Technical,Male,White,48,N,2013-09-01,13.33,Full-time,42,Remote,N,106730,103550,0,N,N,N,N,N,106730,N,Y,Y,2,2135,0,2135,0,0,,0,165112
+E0469,Supervisor,Male,Black or African American,44,N,2025-06-26,1.51,Full-time,40,Remote,N,90160,85960,0,N,N,N,N,N,90160,N,Y,Y,4,3606,0,3606,0,0,,0,22785
+E0470,Senior Management,Female,White,53,N,2015-10-22,11.19,Full-time,37.5,Austin HQ,N,224180,217910,0,N,N,Y,N,Y,224180,N,Y,Y,10.93,24500,8000,8967,0,0,,0,342264
+E0471,Hourly Operations,Male,Asian,38,N,2024-07-18,2.45,Full-time,40,Remote,N,59040,57250,0,N,N,N,N,N,59040,N,Y,N,0,0,0,0,0,0,,0,2791
+E0472,Professional/Technical,Female,Hispanic or Latino,46,N,2020-04-08,6.73,Full-time,37.5,Seattle,N,147630,140470,0,N,N,N,N,Y,147630,N,Y,Y,2,2953,0,2953,0,0,,0,178904
+E0473,Hourly Operations,Male,White,44,N,2024-01-06,2.98,Full-time,40,Seattle,N,49530,47970,0,N,N,N,N,N,49530,N,Y,N,0,0,0,0,0,0,,0,0
+E0474,Senior Management,Female,White,52,N,2014-05-19,12.62,Full-time,42,Seattle,N,266980,259480,0,N,N,Y,N,Y,266980,N,Y,Y,9.18,24500,8000,10679,12000,0,,0,272725
+E0475,Hourly Operations,Male,Hispanic or Latino,46,N,2024-02-03,2.91,Full-time,37.5,Remote,N,49780,48250,0,N,N,N,N,N,49780,N,Y,N,0,0,0,0,0,0,,0,3167
+E0476,Professional/Technical,Male,White,46,N,2023-02-17,3.87,Full-time,40,Remote,N,144750,137350,0,N,N,N,N,Y,144750,N,Y,N,0,0,0,0,0,0,,0,3659
+E0477,Senior Management,Male,White,39,Y,2020-04-21,6.69,Full-time,42,Remote,N,210310,204010,0,N,N,Y,N,Y,210310,N,Y,Y,10,21031,0,8412,16000,0,,0,286354
+E0478,Professional/Technical,Male,White,54,N,2023-01-11,3.97,Full-time,40,Seattle,N,85050,82930,0,N,N,N,N,N,85050,N,Y,N,0,0,0,0,0,0,,0,0
+E0479,Hourly Operations,Male,Hispanic or Latino,50,N,2025-11-30,1.08,Full-time,40,Austin HQ,N,38710,37480,0,N,N,N,N,N,38710,N,Y,N,0,0,0,0,0,0,,0,0
+E0480,Administrative,Female,White,35,N,2009-12-31,17,Full-time,40,Seattle,N,67900,66420,0,N,N,N,N,N,67900,N,Y,N,0,0,0,0,0,0,,0,25033
+E0481,Administrative,Male,White,70,N,2026-05-13,0.64,Full-time,37.5,Austin HQ,N,60000,57070,0,N,N,N,N,N,60000,N,Y,N,0,0,0,0,0,0,,0,628
+E0482,Administrative,Female,White,44,N,2026-01-01,1,Full-time,40,Austin HQ,N,52460,49730,0,N,N,N,N,N,52460,N,Y,N,0,0,0,0,0,0,,0,1262
+E0483,Executive,Male,Asian,44,N,2023-10-07,3.23,Full-time,40,Austin HQ,N,457100,434130,0,Y,N,Y,Y,Y,360000,N,Y,Y,6.81,24500,0,14400,0,0,,0,252218
+E0484,Senior Management,Female,White,55,N,2010-09-20,16.28,Full-time,40,Remote,N,264400,249670,0,N,N,Y,N,Y,264400,N,Y,Y,9.27,24500,8000,10576,12000,0,,0,487843
+E0485,Hourly Operations,Male,Hispanic or Latino,30,N,2023-03-09,3.81,Full-time,40,Austin HQ,N,41530,39630,0,N,N,N,N,N,41530,N,Y,N,0,0,0,0,0,0,,0,2649
+E0486,Hourly Operations,Female,Hispanic or Latino,34,N,2018-09-22,8.27,Full-time,40,Austin HQ,N,36720,35090,0,N,N,N,N,N,36720,N,Y,N,0,0,0,0,0,0,,0,0
+E0487,Supervisor,Female,Asian,18,N,2026-12-13,0.05,Full-time,37.5,Austin HQ,N,89880,86150,0,N,N,N,N,N,89880,N,Y,N,0,0,0,0,0,0,,0,0
+E0488,Professional/Technical,Male,White,51,N,2019-04-20,7.7,Full-time,40,Seattle,N,140990,136310,0,N,N,N,N,Y,140990,N,Y,Y,1,1410,0,1410,0,0,,0,127606
+E0489,Supervisor,Male,White,37,N,2016-01-14,10.96,Full-time,40,Austin HQ,N,90830,86830,0,N,N,N,N,N,90830,N,Y,Y,3,2725,0,2725,0,0,,0,60877
+E0490,Supervisor,Male,White,44,N,2024-03-06,2.82,Full-time,40,Seattle,N,79820,75770,0,N,N,N,N,N,79820,N,Y,Y,3,2395,0,2395,0,0,,0,10371
+E0491,Hourly Operations,Male,White,28,N,2026-05-30,0.59,Full-time,40,Austin HQ,N,27160,26110,0,N,N,N,N,N,27160,N,Y,N,0,0,0,0,0,0,,0,291
+E0492,Supervisor,Male,White,56,N,2018-07-17,8.46,Full-time,37.5,Seattle,N,64120,62480,0,N,N,N,N,N,64120,N,Y,Y,3,1924,0,1924,0,0,,0,47770
+E0493,Administrative,Female,White,34,N,2010-12-31,16,Full-time,40,Seattle,N,70630,69210,0,N,N,N,N,N,70630,N,Y,Y,2,1413,0,1413,0,0,,0,244571
+E0494,Professional/Technical,Female,White,51,N,2025-11-17,1.12,Full-time,40,Seattle,N,114360,109400,0,N,N,N,N,N,114360,N,Y,Y,3,3431,0,3431,0,0,,0,12047
+E0495,Administrative,Female,Black or African American,48,Y,2020-09-07,6.31,Full-time,37.5,Austin HQ,N,65870,62380,0,N,N,N,N,N,65870,N,Y,N,0,0,0,0,0,0,,0,0
+E0496,Professional/Technical,Female,Asian,34,N,2023-10-02,3.25,Full-time,42,Seattle,N,171040,163760,0,N,N,Y,N,Y,171040,N,Y,Y,14.32,24500,0,6842,8000,0,,0,57285
+E0497,Hourly Operations,Male,Two or More Races,62,N,2026-03-24,0.77,Full-time,40,Remote,N,46430,44410,0,N,N,N,N,N,46430,N,Y,N,0,0,0,0,0,0,,0,0
+E0498,Administrative,Male,Asian,45,N,2023-02-02,3.91,Full-time,37.5,Seattle,N,47090,46080,0,N,N,N,N,N,47090,N,Y,Y,6,2825,0,1884,0,0,,0,21321
+E0499,Senior Management,Female,Two or More Races,55,N,2005-03-19,21.79,Full-time,40,Seattle,N,258210,251460,0,N,N,Y,N,Y,258210,N,Y,Y,9.49,24500,8000,10328,0,0,,0,515964
+E0500,Hourly Operations,Female,White,43,N,2025-01-13,1.96,Full-time,37.5,Austin HQ,N,39490,38430,0,N,N,N,N,N,39490,N,Y,N,0,0,0,0,0,0,,0,1314
