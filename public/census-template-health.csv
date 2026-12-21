@@ -1,0 +1,26 @@
+Employee_ID,Job_Class,Gender,Race_Ethnicity,Age,Disability_Self_ID,Hire_Date,Years_of_Service,Employment_Status,Hours_Per_Week,Location,Union_CBA,Compensation_2026,Compensation_2025,Ownership_Pct,Officer,Family_of_5pct_Owner,HCE,Key_Employee,HCI_105h,Excludable_105h,HCE_125,Eligible,Plan_Option,Coverage_Tier,Total_Premium_$,Employer_Premium_$,Employee_Premium_$,Employer_HSA_$,FSA_Election_$,Enrolled,Cafeteria_NonTaxable_$
+E0001,Hourly Operations,Male,Black or African American,26,N,2026-03-12,0.8,Full-time,40,Plant 1,N,41110,38850,0,N,N,N,N,N,Y,N,Y,PPO,Employee + Spouse,18860,12259,6601,0,0,Y,12259
+E0002,Hourly Operations,Female,White,29,N,2026-10-27,0.18,Full-time,42,Plant 1,N,34730,33010,0,N,N,N,N,N,Y,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0003,Professional/Technical,Male,White,27,N,2017-12-31,9,Full-time,40,Plant 2,N,113310,108500,0,N,N,N,N,Y,N,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,1200,Y,8190
+E0004,Senior Management,Female,White,65,N,1985-12-19,41.03,Full-time,40,Plant 1,N,197790,192590,1.5,Y,N,Y,Y,Y,N,Y,Y,,,0,0,0,0,2750,N,2750
+E0005,Administrative,Male,White,70,N,2017-05-14,9.63,Full-time,37.5,Plant 1,N,50930,48740,0,N,Y,Y,N,N,N,N,Y,,,0,0,0,0,0,N,0
+E0006,Professional/Technical,Male,White,39,Y,2009-08-19,17.37,Full-time,40,Plant 1,N,124160,120650,0,N,N,N,N,Y,N,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0007,Administrative,Female,Black or African American,58,N,2026-09-25,0.27,Full-time,40,Plant 2,N,58200,56280,0,N,N,N,N,N,Y,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0008,Supervisor,Female,White,43,N,2025-11-15,1.13,Full-time,40,HQ,N,92180,87650,0,N,N,N,N,Y,Y,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0009,Hourly Operations,Male,White,36,N,2024-10-23,2.19,Part-time,20,HQ,N,23890,22740,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0010,Professional/Technical,Male,White,31,N,2026-06-01,0.58,Full-time,40,Plant 1,N,104660,101800,0,N,N,N,N,Y,Y,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0011,Supervisor,Male,White,58,N,2017-10-30,9.17,Full-time,40,Plant 1,N,64830,62590,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Family,23010,14956,8054,1500,0,Y,16456
+E0012,Hourly Operations,Female,White,42,N,2026-11-23,0.1,Full-time,40,Plant 2,N,35810,33890,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0013,Hourly Operations,Male,White,38,N,2021-10-22,5.19,Full-time,37.5,HQ,N,44900,42480,0,N,N,N,N,N,N,N,Y,PPO,Family,27140,17641,9499,0,0,Y,17641
+E0014,Hourly Operations,Female,Hispanic or Latino,25,N,2020-01-01,7,Full-time,37.5,HQ,N,35810,34060,0,N,N,N,N,N,N,N,Y,,,0,0,0,0,2750,N,2750
+E0015,Hourly Operations,Male,Two or More Races,27,N,2026-06-16,0.54,Part-time,29,Plant 2,N,21260,20820,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0016,Executive,Male,White,51,N,2019-08-31,7.33,Full-time,42,Plant 2,N,396580,382140,22,Y,N,Y,Y,Y,N,Y,Y,,,0,0,0,0,0,N,0
+E0017,Hourly Operations,Female,Hispanic or Latino,33,N,2021-07-02,5.5,Full-time,37.5,Plant 2,N,34010,32310,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0018,Hourly Operations,Male,White,41,N,2010-02-13,16.88,Full-time,37.5,Plant 2,N,41170,39720,0,N,N,N,N,N,N,N,Y,PPO,Employee Only,9200,7360,1840,0,0,Y,7360
+E0019,Administrative,Female,White,18,N,2026-12-13,0.05,Full-time,42,HQ,N,46220,44740,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0020,Administrative,Female,White,27,N,2017-12-31,9,Full-time,40,HQ,N,50130,48420,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0021,Hourly Operations,Male,White,38,N,2026-11-28,0.09,Full-time,37.5,HQ,N,31140,30450,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0
+E0022,Executive,Male,White,53,N,2026-08-23,0.36,Full-time,40,HQ,N,341080,325920,12,Y,N,Y,Y,Y,Y,Y,Y,PPO,Family,27140,17641,9499,0,600,Y,18241
+E0023,Administrative,Female,Hispanic or Latino,48,Y,2022-03-31,4.75,Full-time,37.5,Plant 1,N,63490,61590,0,N,N,N,N,N,N,N,Y,HDHP/HSA,Employee Only,7800,6240,1560,750,0,Y,6990
+E0024,Professional/Technical,Female,White,30,N,2024-09-26,2.26,Full-time,40,Plant 1,N,115850,112280,0,N,N,N,N,Y,Y,N,Y,HDHP/HSA,Employee + Child(ren),14040,9126,4914,1500,0,Y,10626
+E0025,Hourly Operations,Female,Hispanic or Latino,41,N,2015-09-14,11.3,Part-time,25,HQ,N,27580,26910,0,N,N,N,N,N,Y,N,N,,,0,0,0,0,0,N,0

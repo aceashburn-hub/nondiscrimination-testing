@@ -1,0 +1,26 @@
+Employee_ID,Job_Class,Gender,Race_Ethnicity,Age,Disability_Self_ID,Hire_Date,Years_of_Service,Employment_Status,Hours_Per_Week,Location,Union_CBA,Compensation_2026,Compensation_2025,Ownership_Pct,Officer,Family_of_5pct_Owner,HCE,Key_Employee,HCI_105h,Plan_Comp_401a17,Excludable_410b,Eligible,Participating,Deferral_Pct_Elected,Elective_Deferral_$,Catch_Up_$,Employer_Match_$,After_Tax_$,SH_Nonelective_$,PS_Allocation_Group,Profit_Sharing_$,Account_Balance_12_31_2025
+E0001,Hourly Operations,Male,Hispanic or Latino,44,N,2025-09-01,1.33,Full-time,37.5,Columbus,N,33670,32150,0,N,N,N,N,N,33670,N,Y,N,0,0,0,0,0,0,,0,527
+E0002,Senior Management,Male,White,49,N,2011-07-05,15.49,Full-time,40,Dallas,N,201850,195050,1.5,Y,N,Y,Y,Y,201850,N,Y,Y,5,10092,0,5046,0,0,,0,151505
+E0003,Senior Management,Female,Hispanic or Latino,53,N,2012-02-10,14.89,Full-time,40,Columbus,N,230460,223790,1.5,Y,N,Y,Y,Y,230460,N,Y,Y,5,11523,0,5762,0,0,,0,399893
+E0004,Hourly Operations,Male,Hispanic or Latino,26,N,2023-07-09,3.48,Full-time,40,Columbus,Y,41320,39790,0,N,N,N,N,N,41320,Y,N,N,0,0,0,0,0,0,,0,0
+E0005,Hourly Operations,Female,White,18,N,2026-12-13,0.05,Full-time,37.5,Memphis HQ,N,49970,47200,0,N,N,N,N,N,49970,Y,N,N,0,0,0,0,0,0,,0,0
+E0006,Hourly Operations,Female,Hispanic or Latino,22,N,2022-12-31,4,Full-time,40,Memphis HQ,Y,42150,41220,0,N,N,N,N,N,42150,Y,N,N,0,0,0,0,0,0,,0,0
+E0007,Hourly Operations,Male,Hispanic or Latino,32,N,2023-12-25,3.02,Full-time,37.5,Dallas,N,33200,31620,0,N,N,N,N,N,33200,N,Y,Y,3,996,0,498,0,0,,0,14487
+E0008,Hourly Operations,Male,Other (AIAN/NHPI),44,N,2022-04-15,4.71,Full-time,40,Dallas,N,48920,46360,0,N,N,N,N,N,48920,N,Y,N,0,0,0,0,0,0,,0,6125
+E0009,Professional/Technical,Male,White,39,N,2012-11-21,14.11,Full-time,40,Memphis HQ,N,82500,79740,0,N,N,N,N,N,82500,N,Y,N,0,0,0,0,0,0,,0,10176
+E0010,Administrative,Female,White,53,N,2018-06-07,8.57,Full-time,40,Columbus,N,54600,53210,0,N,Y,Y,N,N,54600,N,Y,Y,5,2730,0,1365,0,0,,0,117474
+E0011,Hourly Operations,Male,Black or African American,28,N,2026-04-15,0.71,Full-time,40,Columbus,N,30040,28790,0,N,N,N,N,N,30040,N,Y,N,0,0,0,0,0,0,,0,302
+E0012,Supervisor,Female,Black or African American,53,N,1992-01-01,35,Full-time,40,Dallas,N,85980,83410,0,N,N,N,N,N,85980,N,Y,Y,3,2579,0,1290,0,0,,0,405481
+E0013,Administrative,Female,Hispanic or Latino,29,N,2016-01-01,11,Full-time,42,Memphis HQ,N,50670,47970,0,N,N,N,N,N,50670,N,Y,Y,6,3040,0,1520,0,0,,0,93569
+E0014,Hourly Operations,Male,Black or African American,48,N,2023-06-08,3.56,Full-time,37.5,Dallas,N,46370,44830,0,N,N,N,N,N,46370,N,Y,Y,3,1391,0,696,0,0,,0,10955
+E0015,Hourly Operations,Female,Asian,35,N,2026-02-07,0.9,Full-time,42,Memphis HQ,Y,33570,32470,0,N,N,N,N,N,33570,Y,N,N,0,0,0,0,0,0,,0,0
+E0016,Supervisor,Male,Hispanic or Latino,27,N,2017-12-31,9,Full-time,40,Memphis HQ,N,89780,86440,0,N,N,N,N,Y,89780,N,Y,Y,6,5387,0,2693,0,0,,0,52235
+E0017,Professional/Technical,Male,White,29,N,2016-01-01,11,Full-time,37.5,Memphis HQ,N,100240,96890,0,N,N,N,N,Y,100240,N,Y,Y,3,3007,0,1504,0,0,,0,76057
+E0018,Professional/Technical,Female,White,27,N,2017-12-31,9,Full-time,40,Memphis HQ,N,138200,131790,0,N,N,N,N,Y,138200,N,Y,Y,4,5528,0,2764,0,0,,0,59076
+E0019,Professional/Technical,Female,White,49,N,2018-07-12,8.47,Full-time,37.5,Dallas,N,98520,93020,0,N,N,N,N,Y,98520,N,Y,Y,6,5911,0,2956,0,0,,0,51445
+E0020,Professional/Technical,Male,White,34,N,2023-10-10,3.23,Full-time,40,Dallas,N,129090,125710,0,N,N,N,N,Y,129090,N,Y,Y,5,6454,0,3227,0,0,,0,31965
+E0021,Hourly Operations,Male,Black or African American,28,N,2025-11-14,1.13,Full-time,40,Columbus,N,39350,37760,0,N,N,N,N,N,39350,N,Y,Y,5,1968,0,984,0,0,,0,3083
+E0022,Senior Management,Male,Two or More Races,50,N,2025-05-15,1.63,Full-time,40,Columbus,N,185030,174640,0,Y,N,Y,N,Y,185030,N,Y,Y,8,14802,0,5551,0,0,,0,26505
+E0023,Supervisor,Male,White,34,N,2022-12-22,4.02,Full-time,40,Columbus,N,63610,61500,0,N,N,N,N,N,63610,N,Y,Y,3,1908,0,954,0,0,,0,52339
+E0024,Administrative,Male,White,46,N,2026-09-30,0.25,Full-time,42,Columbus,N,66810,64070,0,N,N,N,N,N,66810,Y,N,N,0,0,0,0,0,0,,0,0
+E0025,Hourly Operations,Male,Hispanic or Latino,41,N,2026-06-20,0.53,Part-time,25,Columbus,N,25420,24550,0,N,N,N,N,N,25420,N,Y,Y,6,1525,0,762,0,0,,0,950

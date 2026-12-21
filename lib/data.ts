@@ -16,10 +16,13 @@ export const db = () => (url && key ? (client ??= createClient(url, key, { auth:
 const DIR = join(process.cwd(), "data", "plans");
 let cache: Plan[] | null = null;
 
+// Retirement plans first, then health, each by id.
+const byKind = (a: Plan, b: Plan) => (a.kind === b.kind ? a.id.localeCompare(b.id) : a.kind === "retirement" ? -1 : 1);
+
 async function samplePlans(): Promise<Plan[]> {
   if (cache) return cache;
   const files = (await readdir(DIR)).filter((f) => f.endsWith(".json")).sort();
-  cache = await Promise.all(files.map(async (f) => JSON.parse(await readFile(join(DIR, f), "utf8")) as Plan));
+  cache = (await Promise.all(files.map(async (f) => JSON.parse(await readFile(join(DIR, f), "utf8")) as Plan))).sort(byKind);
   return cache;
 }
 
@@ -41,7 +44,7 @@ export async function listPlans(sessionId?: string): Promise<Plan[]> {
   q = sessionId ? q.or(`source.eq.sample,session_id.eq.${sessionId}`) : q.eq("source", "sample");
   const { data, error } = await q;
   if (error || !data?.length) return samplePlans();
-  return (data as PlanRowDb[]).map(fromDb);
+  return (data as PlanRowDb[]).map(fromDb).sort(byKind);
 }
 
 export async function getPlan(id: string, sessionId?: string): Promise<Plan | undefined> {
