@@ -42,7 +42,7 @@ The engine is checked against the sample answer key: `npm test` runs 87 expected
 - **Colors and type:** edit the variables at the top of `app/globals.css`.
 - **Demo documents:** put files in `public/documents/` and list them in `content/documents.json`.
 - **Navigation:** edit `NAV` in `components/AppShell.tsx`.
-- **AI model or effort:** `MODEL` and `EFFORT` in `lib/ai.ts`.
+- **AI model or effort:** `MEMO` (advisor, Claude Opus 5.5) and `ASK` (questions, Claude Haiku 5.5 at low effort) in `lib/ai.ts`.
 
 ## Run locally
 

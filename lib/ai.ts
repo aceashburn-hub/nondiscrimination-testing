@@ -6,9 +6,13 @@ import { money } from "@/components/ui";
 
 // Claude writes the advisor memo and answers questions. It only ever sees computed
 // test results and priced fixes, never the employee census.
-// Change the model or effort here; nothing else in the app names them.
-export const MODEL = "claude-opus-5-5";
-const EFFORT = "medium" as const;
+// Change a model or effort in MEMO or ASK below; nothing else in the app names them.
+type Route = { model: string; effort: "low" | "medium" | "high"; maxTokens: number; fallbacks: boolean };
+/** Advisor memo: the most capable model, run rarely and on demand. */
+export const MEMO: Route = { model: "claude-opus-5-5", effort: "medium", maxTokens: 16000, fallbacks: true };
+/** Ask: the cheapest current model at low effort, with a short answer cap, to keep token use down.
+ *  Haiku has no server-side refusal fallback, so none is requested. */
+export const ASK: Route = { model: "claude-haiku-5-5", effort: "low", maxTokens: 2000, fallbacks: false };
 
 const SYSTEM = `You are ParityIQ's benefits compliance analyst. You explain nondiscrimination test results for 401(k) and health plans to HR leaders and executives.
 Rules:
@@ -34,15 +38,14 @@ export function resultsContext(plans: Plan[], runs: PlanRun[]) {
 const adviceText = (a: Advice[]) =>
   a.map((x) => `${x.testName} (${x.status}): ${x.summary}\n${x.fixes.map((f) => `  - ${f.title}: cost ${f.cost != null ? money(f.cost) : "design change"}; affects ${f.affects}; result ${f.outcome}. ${f.detail}`).join("\n")}`).join("\n\n");
 
-async function ask(context: string, question: string): Promise<string> {
+async function ask(route: Route, context: string, question: string): Promise<string> {
   const client = new Anthropic();
   const params = {
-    model: MODEL,
-    max_tokens: 16000,
-    betas: ["server-side-fallback-2026-07-01"],
-    fallbacks: "default",
+    model: route.model,
+    max_tokens: route.maxTokens,
+    ...(route.fallbacks ? { betas: ["server-side-fallback-2026-07-01"], fallbacks: "default" } : {}),
     thinking: { type: "adaptive" },
-    output_config: { effort: EFFORT },
+    output_config: { effort: route.effort },
     system: [
       { type: "text", text: SYSTEM },
       { type: "text", text: `Current results, plan year 2026:\n\n${context}`, cache_control: { type: "ephemeral" } },
@@ -67,7 +70,7 @@ export async function advisorMemo(plan: Plan, run: PlanRun, advice: Advice[], ct
   if (!advice.length) return { text: `${plan.name} passes every counted test, so no corrective action is needed.`, ai: false };
   if (!hasAI()) return { text: fallbackMemo(plan, advice), ai: false };
   try {
-    const text = await ask(ctx, `Write a short advisor memo for ${plan.name} (plan ${plan.id}) to its CFO. Recommend which fix to make this year and what to change for next year, and why. Use these engine-priced options:\n\n${adviceText(advice)}`);
+    const text = await ask(MEMO, ctx, `Write a short advisor memo for ${plan.name} (plan ${plan.id}) to its CFO. Recommend which fix to make this year and what to change for next year, and why. Use these engine-priced options:\n\n${adviceText(advice)}`);
     return { text, ai: true };
   } catch (e) {
     return { text: `${friendly(e)}\n\n${fallbackMemo(plan, advice)}`, ai: false };
@@ -77,7 +80,7 @@ export async function advisorMemo(plan: Plan, run: PlanRun, advice: Advice[], ct
 export async function answer(question: string, ctx: string, scope?: string) {
   if (!hasAI()) return { text: "AI answers are switched off on this deployment (no ANTHROPIC_API_KEY). Every number is still on the plan reports and the Compare page.", ai: false };
   try {
-    return { text: await ask(ctx, scope ? `Question about plan ${scope}: ${question}` : question), ai: true };
+    return { text: await ask(ASK, ctx, scope ? `Question about plan ${scope}: ${question}` : question), ai: true };
   } catch (e) {
     return { text: friendly(e), ai: false };
   }
