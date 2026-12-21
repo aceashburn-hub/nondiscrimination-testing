@@ -1,0 +1,698 @@
+[
+ {
+  "planId": "R1",
+  "test": "ADP (IRC 401(k)(3), current-year testing)",
+  "metric": 5.31,
+  "nhce": 3.56,
+  "limit": 5.56,
+  "result": "PASS"
+ },
+ {
+  "planId": "R1",
+  "test": "ACP (IRC 401(m))",
+  "metric": 2.45,
+  "nhce": 1.62,
+  "limit": 3.24,
+  "result": "PASS"
+ },
+ {
+  "planId": "R1",
+  "test": "Coverage - Ratio Percentage (IRC 410(b))",
+  "metric": 100,
+  "nhce": 99.7,
+  "limit": 70,
+  "result": "PASS"
+ },
+ {
+  "planId": "R1",
+  "test": "402(g) deferral limit (excl. catch-up)",
+  "metric": null,
+  "nhce": null,
+  "limit": 24500,
+  "result": "PASS"
+ },
+ {
+  "planId": "R1",
+  "test": "415(c) annual additions",
+  "metric": null,
+  "nhce": null,
+  "limit": 72000,
+  "result": "PASS"
+ },
+ {
+  "planId": "R1",
+  "test": "Top-heavy (IRC 416) - key employee share of balances",
+  "metric": 20.7,
+  "nhce": null,
+  "limit": 60,
+  "result": "Not top-heavy"
+ },
+ {
+  "planId": "R2",
+  "test": "ADP (IRC 401(k)(3), current-year testing)",
+  "metric": 9.43,
+  "nhce": 1.12,
+  "limit": 2.23,
+  "result": "FAIL"
+ },
+ {
+  "planId": "R2",
+  "test": "ACP (IRC 401(m))",
+  "metric": 6.14,
+  "nhce": 1.04,
+  "limit": 2.08,
+  "result": "FAIL"
+ },
+ {
+  "planId": "R2",
+  "test": "Coverage - Ratio Percentage (IRC 410(b))",
+  "metric": 100,
+  "nhce": 100,
+  "limit": 70,
+  "result": "PASS"
+ },
+ {
+  "planId": "R2",
+  "test": "402(g) deferral limit (excl. catch-up)",
+  "metric": null,
+  "nhce": null,
+  "limit": 24500,
+  "result": "PASS"
+ },
+ {
+  "planId": "R2",
+  "test": "415(c) annual additions",
+  "metric": null,
+  "nhce": null,
+  "limit": 72000,
+  "result": "PASS"
+ },
+ {
+  "planId": "R2",
+  "test": "Top-heavy (IRC 416) - key employee share of balances",
+  "metric": 30.8,
+  "nhce": null,
+  "limit": 60,
+  "result": "Not top-heavy"
+ },
+ {
+  "planId": "R3",
+  "test": "ADP (IRC 401(k)(3), current-year testing)",
+  "metric": 6.84,
+  "nhce": 2.95,
+  "limit": 4.95,
+  "result": "EXEMPT (safe harbor)"
+ },
+ {
+  "planId": "R3",
+  "test": "ACP (IRC 401(m))",
+  "metric": 3.79,
+  "nhce": 2.29,
+  "limit": 4.29,
+  "result": "EXEMPT (safe harbor)"
+ },
+ {
+  "planId": "R3",
+  "test": "Coverage - Ratio Percentage (IRC 410(b))",
+  "metric": 100,
+  "nhce": 99.2,
+  "limit": 70,
+  "result": "PASS"
+ },
+ {
+  "planId": "R3",
+  "test": "402(g) deferral limit (excl. catch-up)",
+  "metric": null,
+  "nhce": null,
+  "limit": 24500,
+  "result": "PASS"
+ },
+ {
+  "planId": "R3",
+  "test": "415(c) annual additions",
+  "metric": null,
+  "nhce": null,
+  "limit": 72000,
+  "result": "PASS"
+ },
+ {
+  "planId": "R3",
+  "test": "Top-heavy (IRC 416) - key employee share of balances",
+  "metric": 16.1,
+  "nhce": null,
+  "limit": 60,
+  "result": "Not top-heavy"
+ },
+ {
+  "planId": "R4",
+  "test": "ADP (IRC 401(k)(3), current-year testing)",
+  "metric": 10,
+  "nhce": 4.67,
+  "limit": 6.67,
+  "result": "EXEMPT (safe harbor)"
+ },
+ {
+  "planId": "R4",
+  "test": "ACP (IRC 401(m))",
+  "metric": 0,
+  "nhce": 0,
+  "limit": 0,
+  "result": "N/A (no match or after-tax)"
+ },
+ {
+  "planId": "R4",
+  "test": "Coverage - Ratio Percentage (IRC 410(b))",
+  "metric": 100,
+  "nhce": 100,
+  "limit": 70,
+  "result": "PASS"
+ },
+ {
+  "planId": "R4",
+  "test": "402(g) deferral limit (excl. catch-up)",
+  "metric": null,
+  "nhce": null,
+  "limit": 24500,
+  "result": "PASS"
+ },
+ {
+  "planId": "R4",
+  "test": "415(c) annual additions",
+  "metric": null,
+  "nhce": null,
+  "limit": 72000,
+  "result": "PASS"
+ },
+ {
+  "planId": "R4",
+  "test": "Top-heavy (IRC 416) - key employee share of balances",
+  "metric": 39.5,
+  "nhce": null,
+  "limit": 60,
+  "result": "Not top-heavy"
+ },
+ {
+  "planId": "R4",
+  "test": "401(a)(4) gateway (min allocation)",
+  "metric": 15,
+  "nhce": 3,
+  "limit": 5,
+  "result": "FAIL"
+ },
+ {
+  "planId": "R4",
+  "test": "401(a)(4) general test - rate groups (simplified EBAR)",
+  "metric": null,
+  "nhce": null,
+  "limit": 70,
+  "result": "FAIL (ABT may apply)"
+ },
+ {
+  "planId": "R5",
+  "test": "ADP (IRC 401(k)(3), current-year testing)",
+  "metric": 3.8,
+  "nhce": 1.99,
+  "limit": 3.98,
+  "result": "PASS"
+ },
+ {
+  "planId": "R5",
+  "test": "ACP (IRC 401(m))",
+  "metric": 0.95,
+  "nhce": 0.5,
+  "limit": 0.99,
+  "result": "PASS"
+ },
+ {
+  "planId": "R5",
+  "test": "Coverage - Ratio Percentage (IRC 410(b))",
+  "metric": 100,
+  "nhce": 68.5,
+  "limit": 70,
+  "result": "FAIL (run Average Benefit Test)"
+ },
+ {
+  "planId": "R5",
+  "test": "402(g) deferral limit (excl. catch-up)",
+  "metric": null,
+  "nhce": null,
+  "limit": 24500,
+  "result": "PASS"
+ },
+ {
+  "planId": "R5",
+  "test": "415(c) annual additions",
+  "metric": null,
+  "nhce": null,
+  "limit": 72000,
+  "result": "PASS"
+ },
+ {
+  "planId": "R5",
+  "test": "Top-heavy (IRC 416) - key employee share of balances",
+  "metric": 77.5,
+  "nhce": null,
+  "limit": 60,
+  "result": "TOP-HEAVY - min contribution FAIL"
+ },
+ {
+  "planId": "R5",
+  "test": "Disparate impact (eligibility): Sex - Female",
+  "metric": 0.6256,
+  "nhce": null,
+  "limit": 0.8,
+  "result": "FLAG (<0.80)"
+ },
+ {
+  "planId": "R5",
+  "test": "Disparate impact (eligibility): Race/Ethnicity - Black or African American",
+  "metric": 0.5667,
+  "nhce": null,
+  "limit": 0.8,
+  "result": "FLAG (<0.80)"
+ },
+ {
+  "planId": "R5",
+  "test": "Disparate impact (eligibility): Race/Ethnicity - Hispanic or Latino",
+  "metric": 0.5955,
+  "nhce": null,
+  "limit": 0.8,
+  "result": "FLAG (<0.80)"
+ },
+ {
+  "planId": "R5",
+  "test": "Disparate impact (eligibility): Age - Under 40",
+  "metric": 0.5819,
+  "nhce": null,
+  "limit": 0.8,
+  "result": "FLAG (<0.80)"
+ },
+ {
+  "planId": "H1",
+  "test": "105(h)",
+  "metric": null,
+  "nhce": null,
+  "limit": null,
+  "result": "N/A (fully insured)"
+ },
+ {
+  "planId": "H1",
+  "test": "125(g)(1) Eligibility (indicative ratio %)",
+  "metric": 85.6,
+  "nhce": null,
+  "limit": 70,
+  "result": "PASS"
+ },
+ {
+  "planId": "H1",
+  "test": "125(b)(1) Contributions & benefits (employer share of premium by tier)",
+  "metric": null,
+  "nhce": null,
+  "limit": null,
+  "result": "PASS"
+ },
+ {
+  "planId": "H1",
+  "test": "125(b)(2) Key employee concentration (<=25%)",
+  "metric": 4.7,
+  "nhce": null,
+  "limit": 25,
+  "result": "PASS"
+ },
+ {
+  "planId": "H1",
+  "test": "HSA comparability (IRC 4980G) - same $ within FT/PT x coverage tier",
+  "metric": 0,
+  "nhce": null,
+  "limit": 0,
+  "result": "PASS"
+ },
+ {
+  "planId": "H2",
+  "test": "105(h) Eligibility - OVERALL (passes if any one test below is met)",
+  "metric": 65.6,
+  "nhce": null,
+  "limit": 70,
+  "result": "FAIL"
+ },
+ {
+  "planId": "H2",
+  "test": "105(h) Eligibility - 70% test",
+  "metric": 65.6,
+  "nhce": null,
+  "limit": 70,
+  "result": "FAIL"
+ },
+ {
+  "planId": "H2",
+  "test": "105(h) Eligibility - 70%/80% test",
+  "metric": 80.1,
+  "nhce": null,
+  "limit": 80,
+  "result": "FAIL"
+ },
+ {
+  "planId": "H2",
+  "test": "105(h) Eligibility - nondiscriminatory classification (indicative ratio %)",
+  "metric": 50.3,
+  "nhce": null,
+  "limit": 70,
+  "result": "REVIEW"
+ },
+ {
+  "planId": "H2",
+  "test": "105(h) Benefits test (plan design)",
+  "metric": null,
+  "nhce": null,
+  "limit": null,
+  "result": "FAIL"
+ },
+ {
+  "planId": "H2",
+  "test": "125(g)(1) Eligibility (indicative ratio %)",
+  "metric": 46,
+  "nhce": null,
+  "limit": 70,
+  "result": "REVIEW"
+ },
+ {
+  "planId": "H2",
+  "test": "125(b)(1) Contributions & benefits (employer share of premium by tier)",
+  "metric": null,
+  "nhce": null,
+  "limit": null,
+  "result": "FAIL"
+ },
+ {
+  "planId": "H2",
+  "test": "125(b)(2) Key employee concentration (<=25%)",
+  "metric": 16.5,
+  "nhce": null,
+  "limit": 25,
+  "result": "PASS"
+ },
+ {
+  "planId": "H2",
+  "test": "HSA comparability (IRC 4980G)",
+  "metric": null,
+  "nhce": null,
+  "limit": null,
+  "result": "N/A"
+ },
+ {
+  "planId": "H2",
+  "test": "Design review: Executive plan eligibility by job class",
+  "metric": null,
+  "nhce": null,
+  "limit": null,
+  "result": "FLAG"
+ },
+ {
+  "planId": "H2",
+  "test": "Design review: Exclusion of administrative and hourly lab staff",
+  "metric": null,
+  "nhce": null,
+  "limit": null,
+  "result": "FLAG"
+ },
+ {
+  "planId": "H2",
+  "test": "Disparate impact (Eligibility): Race/Ethnicity - Black or African American",
+  "metric": 0.375,
+  "nhce": null,
+  "limit": 0.8,
+  "result": "FLAG (<0.80)"
+ },
+ {
+  "planId": "H2",
+  "test": "Disparate impact (Eligibility): Race/Ethnicity - Hispanic or Latino",
+  "metric": 0.4884,
+  "nhce": null,
+  "limit": 0.8,
+  "result": "FLAG (<0.80)"
+ },
+ {
+  "planId": "H2",
+  "test": "Disparate impact (Eligibility): Age - Under 40",
+  "metric": 0.5392,
+  "nhce": null,
+  "limit": 0.8,
+  "result": "FLAG (<0.80)"
+ },
+ {
+  "planId": "H2",
+  "test": "Disparate impact (Enrollment (of eligible)): Race/Ethnicity - Hispanic or Latino",
+  "metric": 0.6667,
+  "nhce": null,
+  "limit": 0.8,
+  "result": "FLAG (<0.80)"
+ },
+ {
+  "planId": "H3",
+  "test": "105(h)",
+  "metric": null,
+  "nhce": null,
+  "limit": null,
+  "result": "N/A (fully insured)"
+ },
+ {
+  "planId": "H3",
+  "test": "125(g)(1) Eligibility (indicative ratio %)",
+  "metric": 69.6,
+  "nhce": null,
+  "limit": 70,
+  "result": "REVIEW"
+ },
+ {
+  "planId": "H3",
+  "test": "125(b)(1) Contributions & benefits (employer share of premium by tier)",
+  "metric": null,
+  "nhce": null,
+  "limit": null,
+  "result": "PASS"
+ },
+ {
+  "planId": "H3",
+  "test": "125(b)(2) Key employee concentration (<=25%)",
+  "metric": 2.9,
+  "nhce": null,
+  "limit": 25,
+  "result": "PASS"
+ },
+ {
+  "planId": "H3",
+  "test": "HSA comparability (IRC 4980G) - same $ within FT/PT x coverage tier",
+  "metric": 4,
+  "nhce": null,
+  "limit": 0,
+  "result": "FAIL"
+ },
+ {
+  "planId": "H3",
+  "test": "Design review: Differential HSA by job class",
+  "metric": null,
+  "nhce": null,
+  "limit": null,
+  "result": "FLAG"
+ },
+ {
+  "planId": "H4",
+  "test": "105(h)",
+  "metric": null,
+  "nhce": null,
+  "limit": null,
+  "result": "N/A (fully insured)"
+ },
+ {
+  "planId": "H4",
+  "test": "125(g)(1) Eligibility (indicative ratio %)",
+  "metric": 95.3,
+  "nhce": null,
+  "limit": 70,
+  "result": "PASS"
+ },
+ {
+  "planId": "H4",
+  "test": "125(b)(1) Contributions & benefits (employer share of premium by tier)",
+  "metric": null,
+  "nhce": null,
+  "limit": null,
+  "result": "PASS"
+ },
+ {
+  "planId": "H4",
+  "test": "125(b)(2) Key employee concentration (<=25%)",
+  "metric": 1.2,
+  "nhce": null,
+  "limit": 25,
+  "result": "PASS"
+ },
+ {
+  "planId": "H4",
+  "test": "HSA comparability (IRC 4980G)",
+  "metric": null,
+  "nhce": null,
+  "limit": null,
+  "result": "N/A"
+ },
+ {
+  "planId": "H4",
+  "test": "Design review: Gender-affirming care exclusion",
+  "metric": null,
+  "nhce": null,
+  "limit": null,
+  "result": "FLAG"
+ },
+ {
+  "planId": "H4",
+  "test": "Design review: Age-based preventive cost sharing (65+)",
+  "metric": null,
+  "nhce": null,
+  "limit": null,
+  "result": "FLAG"
+ },
+ {
+  "planId": "H4",
+  "test": "Design review: PT visit cap for age 60+",
+  "metric": null,
+  "nhce": null,
+  "limit": null,
+  "result": "FLAG"
+ },
+ {
+  "planId": "H4",
+  "test": "Design review: Adverse tiering of HIV / MS / hepatitis C drugs",
+  "metric": null,
+  "nhce": null,
+  "limit": null,
+  "result": "FLAG"
+ },
+ {
+  "planId": "H4",
+  "test": "Design review: Mental health visit cap (MHPAEA)",
+  "metric": null,
+  "nhce": null,
+  "limit": null,
+  "result": "FLAG"
+ },
+ {
+  "planId": "H4",
+  "test": "Design review: Pregnancy exclusion for dependent children",
+  "metric": null,
+  "nhce": null,
+  "limit": null,
+  "result": "FLAG"
+ },
+ {
+  "planId": "H4",
+  "test": "Design review: Wellness incentive size / design (BMI, tobacco, genetic questionnaire)",
+  "metric": null,
+  "nhce": null,
+  "limit": null,
+  "result": "FLAG"
+ },
+ {
+  "planId": "H4",
+  "test": "Disparate impact (Enrollment (of eligible)): Race/Ethnicity - Two or More Races",
+  "metric": 0.6,
+  "nhce": null,
+  "limit": 0.8,
+  "result": "FLAG (<0.80)"
+ },
+ {
+  "planId": "H5",
+  "test": "105(h) Eligibility - OVERALL (passes if any one test below is met)",
+  "metric": 71.1,
+  "nhce": null,
+  "limit": 70,
+  "result": "PASS"
+ },
+ {
+  "planId": "H5",
+  "test": "105(h) Eligibility - 70% test",
+  "metric": 71.1,
+  "nhce": null,
+  "limit": 70,
+  "result": "PASS"
+ },
+ {
+  "planId": "H5",
+  "test": "105(h) Eligibility - 70%/80% test",
+  "metric": 77.6,
+  "nhce": null,
+  "limit": 80,
+  "result": "FAIL"
+ },
+ {
+  "planId": "H5",
+  "test": "105(h) Eligibility - nondiscriminatory classification (indicative ratio %)",
+  "metric": 55.4,
+  "nhce": null,
+  "limit": 70,
+  "result": "REVIEW"
+ },
+ {
+  "planId": "H5",
+  "test": "105(h) Benefits test (plan design)",
+  "metric": null,
+  "nhce": null,
+  "limit": null,
+  "result": "PASS"
+ },
+ {
+  "planId": "H5",
+  "test": "125(g)(1) Eligibility (indicative ratio %)",
+  "metric": 46.2,
+  "nhce": null,
+  "limit": 70,
+  "result": "REVIEW"
+ },
+ {
+  "planId": "H5",
+  "test": "125(b)(1) Contributions & benefits (employer share of premium by tier)",
+  "metric": null,
+  "nhce": null,
+  "limit": null,
+  "result": "PASS"
+ },
+ {
+  "planId": "H5",
+  "test": "125(b)(2) Key employee concentration (<=25%)",
+  "metric": 4.3,
+  "nhce": null,
+  "limit": 25,
+  "result": "PASS"
+ },
+ {
+  "planId": "H5",
+  "test": "HSA comparability (IRC 4980G)",
+  "metric": null,
+  "nhce": null,
+  "limit": null,
+  "result": "N/A"
+ },
+ {
+  "planId": "H5",
+  "test": "Design review: Age-banded employer subsidy",
+  "metric": null,
+  "nhce": null,
+  "limit": null,
+  "result": "FLAG"
+ },
+ {
+  "planId": "H5",
+  "test": "Disparate impact (Eligibility): Race/Ethnicity - Black or African American",
+  "metric": 0.6562,
+  "nhce": null,
+  "limit": 0.8,
+  "result": "FLAG (<0.80)"
+ },
+ {
+  "planId": "H5",
+  "test": "Disparate impact (Eligibility): Race/Ethnicity - Hispanic or Latino",
+  "metric": 0.6,
+  "nhce": null,
+  "limit": 0.8,
+  "result": "FLAG (<0.80)"
+ }
+]
