@@ -8,8 +8,8 @@ import { money } from "@/components/ui";
 // test results and priced fixes, never the employee census.
 // Change a model or effort in MEMO or ASK below; nothing else in the app names them.
 type Route = { model: string; effort: "low" | "medium" | "high"; maxTokens: number; fallbacks: boolean };
-/** Advisor memo: the most capable model, run rarely and on demand. */
-export const MEMO: Route = { model: "claude-opus-5-5", effort: "medium", maxTokens: 16000, fallbacks: true };
+/** Advisor memo: the cheapest current model too, with room for a longer memo. */
+export const MEMO: Route = { model: "claude-haiku-5-5", effort: "low", maxTokens: 4000, fallbacks: false };
 /** Ask: the cheapest current model at low effort, with a short answer cap, to keep token use down.
  *  Haiku has no server-side refusal fallback, so none is requested. */
 export const ASK: Route = { model: "claude-haiku-5-5", effort: "low", maxTokens: 2000, fallbacks: false };
