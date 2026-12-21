@@ -12,7 +12,7 @@ export const dynamic = "force-static";
 
 const SOURCES = ["CSV", "Excel", "Payroll export", "HRIS export", "Recordkeeper file", "Postgres"];
 const TRUST = [
-  ["Synthetic demo data", "No real employee is in this demo."],
+  ["Privacy by design", "Employees are tracked by ID only. No names or SSNs are needed."],
   ["Encrypted in transit and at rest", "TLS everywhere, encrypted database storage."],
   ["Row-level security", "Each workspace sees only its own plans."],
   ["No census sent to AI", "The advisor sees computed results only."],
@@ -43,7 +43,7 @@ export default async function Landing() {
               <a key={l} href={h} style={{ color: "#CBD5E1" }}>{l}</a>
             ))}
           </div>
-          <Link href="/app" className="btn">Live demo</Link>
+          <Link href="/app" className="btn">Launch</Link>
         </nav>
       </header>
 
@@ -58,10 +58,10 @@ export default async function Landing() {
               ParityIQ runs {REGISTRY.length} IRS and fairness tests across 401(k) and health plans, prices every corrective option, and answers questions in plain English.
             </p>
             <div style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
-              <Link href="/app" className="btn" style={{ padding: "12px 20px", fontSize: 15 }}>Open the live demo →</Link>
+              <Link href="/app" className="btn" style={{ padding: "12px 20px", fontSize: 15 }}>Launch ParityIQ →</Link>
               <a href="#features" className="btn2" style={{ padding: "12px 20px", fontSize: 15, background: "transparent", color: "#fff", borderColor: "#334155" }}>How it works</a>
             </div>
-            <p style={{ fontSize: 13, color: "#94A3B8", marginTop: 16 }}>No sign-up. Runs on {plans.length} synthetic sample plans.</p>
+            <p style={{ fontSize: 13, color: "#94A3B8", marginTop: 16 }}>No sign-up needed. {plans.length} plans loaded and ready to test.</p>
           </div>
           <HeroPreview plans={preview} tests={REGISTRY.length} />
         </div>
@@ -133,7 +133,7 @@ export default async function Landing() {
       <footer style={{ background: "#0F172A", color: "#94A3B8" }}>
         <div style={{ maxWidth: 1200, margin: "0 auto", padding: "28px 24px", display: "flex", flexWrap: "wrap", gap: 20, alignItems: "center", justifyContent: "space-between", fontSize: 13 }}>
           <Logo dark />
-          <span>Educational demo. Not legal or tax advice.</span>
+          <span>For informational purposes. Not legal or tax advice.</span>
         </div>
       </footer>
     </div>

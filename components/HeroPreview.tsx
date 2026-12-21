@@ -20,7 +20,7 @@ export function HeroPreview({ plans, tests }: { plans: P[]; tests: number }) {
   return (
     <div style={{ background: "#fff", color: "#0F172A", borderRadius: 12, border: "1px solid #334155", padding: 20, boxShadow: "0 24px 60px -30px rgba(79,70,229,.6)" }}>
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 10, flexWrap: "wrap" }}>
-        <div style={{ fontSize: 13, color: "#64748B" }}>Demo workspace · <span className="num">2026</span></div>
+        <div style={{ fontSize: 13, color: "#64748B" }}>Current plans · <span className="num">2026</span></div>
         <div role="group" aria-label="Plan type" style={{ display: "flex", border: "1px solid #E2E8F0", borderRadius: 8, padding: 2, background: "#F8FAFC" }}>
           {SEG.map(([v, l]) => (
             <button key={v} type="button" aria-pressed={f === v} onClick={() => setF(v)}

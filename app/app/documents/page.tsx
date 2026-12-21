@@ -10,8 +10,8 @@ export default async function Documents() {
     <>
       <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", gap: 16, alignItems: "center", marginBottom: 20 }}>
         <p style={{ fontSize: 14, color: "#475569", margin: 0, maxWidth: 760 }}>
-          The source files behind the demo: a plan summary, the census with expected results, and a census CSV for each plan, plus the answer key used to check the engine.
-          All employers and employees are fictitious. Upload any census CSV on <Link href="/app/add">Add plan</Link> to see it tested.
+          Source files for each current plan: a plan summary, the census with expected results, and a census CSV, plus the answer key used to check the engine.
+          All employers and employees in these files are fictitious. Upload any census CSV on <Link href="/app/add">Add plan</Link> to see it tested.
         </p>
         <a href={`/documents/${DOCS.bundle.file}`} download className="btn">Download all ({(DOCS.bundle.bytes / 1e6).toFixed(1)} MB)</a>
       </div>

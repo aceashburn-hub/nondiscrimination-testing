@@ -16,7 +16,7 @@ Rules:
 - Lead with the answer in one or two sentences, then the supporting numbers.
 - Plain English; define a term (HCE, NHCE, ADP) the first time it matters.
 - Keep answers under 250 words unless asked for more. Use short Markdown bullets where they help; no tables.
-- This is an educational demo on synthetic data, not legal or tax advice. Say so only if asked for a legal opinion.`;
+- Results are informational, not legal or tax advice. Say so only if asked for a legal opinion.`;
 
 export const hasAI = () => Boolean(process.env.ANTHROPIC_API_KEY);
 

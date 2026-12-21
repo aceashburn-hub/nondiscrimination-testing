@@ -19,7 +19,7 @@ const TITLES: [RegExp, string][] = [
   [/^\/app\/tests/, "Test library"],
   [/^\/app\/ask/, "Ask about your plans"],
   [/^\/app\/add/, "Add a plan"],
-  [/^\/app\/documents/, "Demo documents"],
+  [/^\/app\/documents/, "Plan documents"],
   [/^\/app/, "Overview"],
 ];
 const SEG = [["all", "All"], ["retirement", "Retirement"], ["health", "Health"]] as const;
@@ -51,7 +51,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         </Link>
         {open && (
           <div style={{ background: "var(--night2)", border: "1px solid var(--night3)", color: "#F1F5F9", borderRadius: 8, padding: "10px 12px", fontSize: 13, marginBottom: 18 }}>
-            <span style={{ display: "block", fontSize: 11, color: "#94A3B8" }}>Workspace</span>Demo plans · 2026
+            <span style={{ display: "block", fontSize: 11, color: "#94A3B8" }}>Workspace</span>Current plans · 2026
           </div>
         )}
         <nav aria-label="App" style={{ display: "flex", flexDirection: "column", gap: 2, flex: 1 }}>
